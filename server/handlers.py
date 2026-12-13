@@ -249,11 +249,11 @@ def open_spin(save, item_id):
             m["storage_state"] = 1
         won.append(m)
     galactic = spins.galactic_of(item_id, set(gamedata.DEX_SPECIES))
-    best = max(won, key=lambda m: (m["type"] == galactic, moga.species(m["type"])["rarity"]))
+    won.sort(key=lambda m: (m["type"] != galactic, -moga.species(m["type"])["rarity"]))  # best first, shown first
     if n > 1:
         moga_log = ", ".join(spins._name(m["type"]) for m in won)
         save.setdefault("spin_history", []).append({"item": int(item_id), "time": int(time.time()), "won": moga_log})
-    return moga.instance(best, save["team"].index(best["uid"]) + 1 if best["uid"] in save["team"] else 0)
+    return [moga.instance(m, save["team"].index(m["uid"]) + 1 if m["uid"] in save["team"] else 0) for m in won]
 
 def items_txt():
     """data/en/items.txt with live spin odds and counters (served by server.py)."""
@@ -320,10 +320,12 @@ def user_action(args):  # 6815: {"1": harvest, "2": [team ids], "3": water, "4":
             save["completed_tutorials"][name] = 1
         out["4"] = "ok"
     if "6" in req:  # open a paid Spin: {success: {uid: Moga}} (PurchaseShopRIGProcess)
-        prize = open_spin(save, req["6"][0])
-        if prize is None:
+        prizes = open_spin(save, req["6"][0])
+        if not prizes:
             return True, {"error": "No spin to open"}
-        out["success"] = {prize["id"]: prize}
+        # One prize: the client's own shape {uid: Moga}. Several (10-spin): {list: [...]}, which the patched
+        # client (patches/src/PurchaseShopRIGProcess.as) shows one screen at a time.
+        out["success"] = {"list": prizes} if len(prizes) > 1 else {prizes[0]["id"]: prizes[0]}
     if "9" in req:  # summon used from the bag: text "<item><rounds><summon>" (UsePurrcenaryProcess regex)
         sid, info = battle.activate_summon(save, req["9"][0])
         if sid is None:

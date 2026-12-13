@@ -242,6 +242,9 @@ which is ignored. `wiki/fetch_mgcc.py` saves its regions, quests and main-story 
     `MOGA.addPayDescription`. This is needed by the desktop player, which has no page; the browser works too.
   Rebuild = the earlier -replace command plus
   `alecmce.ui.AbstractAssetLoader patches\src\AbstractAssetLoader.as gaia.moga.shop.service.SetupStoreData patches\src\SetupStoreData.as`.
+  plus (2026-12-13, 10-spin prizes) `gaia.moga.shop.service.PurchaseShopRIGProcess patches\src\PurchaseShopRIGProcess.as
+  gaia.moga.shop.view.PurchaseShopRigPrizeMediator patches\src\PurchaseShopRigPrizeMediator.as`. Previous build:
+  patches/Main.before-10spin.swf.
 
 ## House damage rules (2026-12-13, replaces the old guessed formula)
 No source has the original formula, so these are our own rules. All numbers sit at the top of
@@ -333,3 +336,9 @@ recasting refreshes, and a new level replaces the old one. Debuff moves hit 80% 
   the full list is kept in save spin_history. Each 10-spin counts 10 toward the 75-spin guarantee.
 - The big Spin / Super Spin buttons asked for assets/ui/storeRIGPrize_-1.swf (StoreRIGEnum has no number for
   1578/1582); server.py serves storeRIGPrize_15.swf (Claws of Rage) for it.
+- 10-spin prizes one by one (client patch): the server answers a 10-spin open with {success: {list: [Moga, ...]}},
+  best first (a single spin keeps the client's own {uid: Moga}). Patched PurchaseShopRIGProcess reads the list:
+  the first prize is shown and named as before (and the home refresh brings all new Moga in); the others queue in
+  PurchaseShopRIGProcess.queue, each headed "Name  (n/10)". Patched PurchaseShopRigPrizeMediator shows the next one
+  when a prize screen closes; while prizes are left, the "spin again" buttons also just show the next one.
+  Only the first prize gets a naming prompt; the rest keep their species names.
