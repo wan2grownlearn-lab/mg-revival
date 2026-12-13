@@ -118,10 +118,10 @@ def slot_contents(type_id, zodiac_id, moga_level, used=None):
     phys, zod, buf = moves(type_id, zodiac_id, moga_level)
     out = {}
     out["1"] = _slot(phys["id"], 99, used, {
-        "zodiac_id": 0, "damage": 4 + 2 * phys["level"], "accuracy": 0.95,
+        "zodiac_id": 0, "damage": 6 + phys["level"], "accuracy": 0.95,  # house rule: power 7/8/9
         "equip_type": 1, "equip_sub_type": 1, "detail_bundle": {}})
     out["2"] = _slot(zod["id"], 5, used, {
-        "zodiac_id": int(zodiac_id), "damage": 6 + 3 * zod["level"], "accuracy": 0.85,
+        "zodiac_id": int(zodiac_id), "damage": 8 + 2 * zod["level"], "accuracy": 0.85,  # power 10/12/14
         "equip_type": 1, "equip_sub_type": 2, "detail_bundle": {}})
     out["3"] = _slot(buf["id"], 3, used, {
         "zodiac_id": 0, "damage": 0, "accuracy": 0.8,

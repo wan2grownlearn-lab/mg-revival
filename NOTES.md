@@ -242,3 +242,18 @@ which is ignored. `wiki/fetch_mgcc.py` saves its regions, quests and main-story 
     `MOGA.addPayDescription`. This is needed by the desktop player, which has no page; the browser works too.
   Rebuild = the earlier -replace command plus
   `alecmce.ui.AbstractAssetLoader patches\src\AbstractAssetLoader.as gaia.moga.shop.service.SetupStoreData patches\src\SetupStoreData.as`.
+
+## House damage rules (2026-12-13, replaces the old guessed formula)
+No source has the original formula, so these are our own rules. All numbers sit at the top of
+the damage section in `server/battle.py` (POWER_SCALE, STAT_EXP, ...), so they're easy to tune.
+- damage = (30 + 7 x attacker level) x move power / 30 x stat ratio x buffs x element x crit x random(85-100%)
+- Move power: physical 7 / 8 / 9 and zodiac 10 / 12 / 14 for tiers 1-3 (tier = 1 + level / 10, max 3). `server/attacks.py`.
+- Stat ratio = (attack / defense) ^ 0.35, kept between 0.6 and 1.7. It uses the client's Archetype x rarity stats,
+  so rarity and class matter, but no matchup is hopeless.
+- Buffs and debuffs multiply attack and defense directly (battle.EFFECTS, unchanged).
+- Element (zodiac moves only): x1.5 when strong, x0.67 when weak. Water > Fire > Air > Earth > Water.
+- Crit 10% (x1.5). Hit chance = the move's accuracy (95% physical, 85% zodiac) plus buffs, between 20% and 99%.
+- Result at equal level: about 4-5 basic hits to knock out an equal Balance Moga early on and about 3.5 from level 20
+  (zodiac moves about 1 hit fewer). Striker vs Striker is about 2-3 hits; Tank vs Tank about 6.
+  5 levels up = about 2.7 hits vs 6. Check: scratch scripts sim_damage.py / sim_battle.py (not kept).
+- The battle preview (estimates) uses the same function (`_damage_base`), so the numbers it shows match.

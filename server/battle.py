@@ -145,16 +145,49 @@ def _element(zid):
     return (int(zid) >> 1) % 4  # 1 fire, 2 earth, 3 air, 0 water
 
 
-BEATS = {0: 1, 1: 3, 3: 2, 2: 0}  # water > fire > air > earth > water (GUESS, same as gamedata)
+BEATS = {0: 1, 1: 3, 3: 2, 2: 0}  # water > fire > air > earth > water (house rule, same as gamedata)
+
+
+# ---------------------------------------------------------------- damage rules
+# HOUSE RULES (2026-12-13). The original damage formula is lost, so these are our own.
+# See NOTES.md "House damage rules". Tune the numbers here; everything else follows.
+#   damage = level scale x power / POWER_SCALE x stat ratio x buffs x element x crit x random
+POWER_SCALE = 30          # a move of power P takes about P/30 of an equal-level Moga's HP
+STAT_EXP = 0.35           # how much attack vs defense matters (0 = not at all, 1 = fully)
+STAT_MIN, STAT_MAX = 0.6, 1.7   # limits of the stat ratio, so no matchup is hopeless
+ELEMENT_STRONG, ELEMENT_WEAK = 1.5, 0.67   # zodiac moves only
+CRIT_CHANCE, CRIT_MULT = 0.10, 1.5
+RANDOM_MIN = 0.85         # each hit rolls 85-100% of its damage
+MIN_HIT, MAX_HIT = 0.20, 0.99   # hit chance limits after buffs
 
 
 def _zodiac_mult(att_zid, def_zid):
     a, d = _element(att_zid), _element(def_zid)
     if BEATS[a] == d:
-        return 1.5
+        return ELEMENT_STRONG
     if BEATS[d] == a:
-        return 0.5
+        return ELEMENT_WEAK
     return 1.0
+
+
+def _level_scale(level):
+    return 30 + 7 * level  # same growth as max HP, so fights take about as many hits at every level
+
+
+def _damage_base(att_type, att_level, def_type, def_level, slot, att_mods, def_mods):
+    """Damage before crit and the random roll, the element multiplier, and the hit chance."""
+    sp = slot["props"]
+    pa, pd = moga.props(att_type, att_level), moga.props(def_type, def_level)
+    zodiac = int(sp.get("equip_sub_type", 1)) == 2
+    atk = pa["zodiac_attack"] if zodiac else pa["physical_attack"]
+    dfn = pd["zodiac_defense"] if zodiac else pd["physical_defense"]
+    ratio = min(STAT_MAX, max(STAT_MIN, (atk / max(1, dfn)) ** STAT_EXP))
+    buffs = max(0.3, 1 + _stat(att_mods, "zatk" if zodiac else "patk")) \
+        / max(0.3, 1 + _stat(def_mods, "zdef" if zodiac else "pdef"))
+    elem = _zodiac_mult(pa["zodiac_id"], pd["zodiac_id"]) if zodiac else 1.0
+    base = _level_scale(att_level) * float(sp.get("damage", 5)) / POWER_SCALE * ratio * buffs * elem
+    acc = float(sp.get("accuracy", 0.9)) + _stat(att_mods, "acc") - _stat(def_mods, "dodge")
+    return base, elem, min(MAX_HIT, max(MIN_HIT, acc))
 
 
 # Buff/debuff effects. Names and ids come from the client's buffs.xml; the numbers are GUESSES.
@@ -221,23 +254,13 @@ def _battle_status(mods):
 
 def _hit(att_type, att_level, def_type, def_level, slot, att_mods, def_mods):
     """Resolve one damaging attack. Returns (damage, critical, miss)."""
-    sp = slot["props"]
-    acc = float(sp.get("accuracy", 0.9)) + _stat(att_mods, "acc") - _stat(def_mods, "dodge")
-    if random.random() > min(0.99, max(0.2, acc)):
+    dmg, _, acc = _damage_base(att_type, att_level, def_type, def_level, slot, att_mods, def_mods)
+    if random.random() > acc:
         return 0, 0, 1
-    pa, pd = moga.props(att_type, att_level), moga.props(def_type, def_level)
-    zodiac = int(sp.get("equip_sub_type", 1)) == 2
-    atk = pa["zodiac_attack"] if zodiac else pa["physical_attack"]
-    dfn = pd["zodiac_defense"] if zodiac else pd["physical_defense"]
-    atk *= max(0.3, 1 + _stat(att_mods, "zatk" if zodiac else "patk"))
-    dfn *= max(0.3, 1 + _stat(def_mods, "zdef" if zodiac else "pdef"))
-    dmg = float(sp.get("damage", 5)) * (1 + att_level * 0.15) * (atk + 1) / (dfn + 1)
-    if zodiac:
-        dmg *= _zodiac_mult(pa["zodiac_id"], pd["zodiac_id"])
-    dmg *= random.uniform(0.85, 1.0)
-    crit = 1 if random.random() < 0.1 else 0
+    dmg *= random.uniform(RANDOM_MIN, 1.0)
+    crit = 1 if random.random() < CRIT_CHANCE else 0
     if crit:
-        dmg *= 1.5
+        dmg *= CRIT_MULT
     return max(1, int(round(dmg))), crit, 0
 
 
@@ -327,17 +350,10 @@ def _award_xp(save, uid, amount):
 
 
 def _estimate(att_type, att_level, def_type, def_level, slot, att_mods, def_mods):
-    sp = slot["props"]
-    acc = float(sp.get("accuracy", 0.9)) + _stat(att_mods, "acc") - _stat(def_mods, "dodge")
-    pa, pd = moga.props(att_type, att_level), moga.props(def_type, def_level)
-    zodiac = int(sp.get("equip_sub_type", 1)) == 2
-    atk = (pa["zodiac_attack"] if zodiac else pa["physical_attack"]) * max(0.3, 1 + _stat(att_mods, "zatk" if zodiac else "patk"))
-    dfn = (pd["zodiac_defense"] if zodiac else pd["physical_defense"]) * max(0.3, 1 + _stat(def_mods, "zdef" if zodiac else "pdef"))
-    base = float(sp.get("damage", 5)) * (1 + att_level * 0.15) * (atk + 1) / (dfn + 1)
-    mult = _zodiac_mult(pa["zodiac_id"], pd["zodiac_id"]) if zodiac else 1.0
-    return {"chance": int(min(99, max(20, acc * 100))), "min_damage": max(1, int(base * mult * 0.85)),
-            "max_damage": max(1, int(round(base * mult))), "crit_chance": 10,
-            "zodiac_mod": {1.5: 0.5, 0.5: -0.5}.get(mult, 0)}
+    base, elem, acc = _damage_base(att_type, att_level, def_type, def_level, slot, att_mods, def_mods)
+    return {"chance": int(acc * 100), "min_damage": max(1, int(base * RANDOM_MIN)),
+            "max_damage": max(1, int(round(base))), "crit_chance": int(CRIT_CHANCE * 100),
+            "zodiac_mod": 0.5 if elem > 1 else -0.5 if elem < 1 else 0}
 
 
 def estimates(save, b):
