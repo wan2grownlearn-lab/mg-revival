@@ -10,7 +10,9 @@ import time
 import gamedata
 import battle
 import moga
+import neighbours
 import quests
+import spins
 import world
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -64,7 +66,8 @@ def app_vars():
         "user_birthday": "",
         "access_token": "",
         "permissions": {"data": [{}]},
-        "ab_test_group": {"intro_movie": "a"},
+        # super_rig "a" shows the shop's Super Spin button next to Spin (PurchaseShopRIGMediator).
+        "ab_test_group": {"intro_movie": "a", "super_rig": "a", "super_rig_text": "a"},
         "time_between_pvp_battles": 0,
         "realtime_pvp_potion_cap": "0",
         "realtime_pvp_min_level": "999",
@@ -111,8 +114,8 @@ def get_world_data(args):  # 6801
     return True, gamedata.world_data()
 
 
-def get_friends(args):  # 6806
-    return True, {"friends": {}}
+def get_friends(args):  # 6806: Nova is your neighbour (Bonus Attacks need at least one)
+    return True, {"friends": neighbours.friends()}
 
 
 def get_user_prefs(args):  # 6808
@@ -173,14 +176,23 @@ def get_collections(args):  # 6846
 # (store id, item id, how many per purchase, Moga Cash cost)
 # One unit per listing: the shop screen has its own quantity picker and doesn't show bundle sizes.
 SHOP = [(101, 6, 1, 2), (111, 4, 1, 5), (121, 54, 1, 2), (122, 58, 1, 4), (123, 60, 1, 8), (124, 62, 1, 12),
-        (131, 64, 1, 3), (141, 2, 1, 3), (151, 1576, 1, 10)]
+        (131, 64, 1, 3), (141, 2, 1, 3), (151, 1576, 1, 10),
+        (161, 110, 1, 20), (162, 112, 1, 20),  # summons: Claus, Dexter (10 battles each)
+        (171, spins.SPIN, 1, spins.COST[spins.SPIN]), (172, spins.SUPER_SPIN, 1, spins.COST[spins.SUPER_SPIN])] + \
+       [(181 + i, sid, 1, spins.SET_COST) for i, sid in enumerate(spins.SET_IDS)]  # the 16 themed spins
+# StoreModel item types: 2 item, 4 Moga spin (RIG), 7 summon.
+SPIN_ITEMS = {spins.SPIN, spins.SUPER_SPIN, *spins.SET_IDS}
+SHOP_TYPE = {110: 7, 112: 7, **{i: 4 for i in SPIN_ITEMS}}
 
 
 def get_store(args):  # 6803 -> {group: {storeId: StoreItemVO}}; the page's MOGA.addPayDescription hands it back
-    items = {str(sid): {"id": sid, "item_id": iid, "item_type": 2, "basic_cost": 0, "premium_cost": cost,
-                        "is_active": 1, "is_giftable": 0, "is_purchasable": 1, "settings_bundle": {},
-                        "cost_text": "", "props": {"quantity": qty, "detail_bundle": {}}}
-             for sid, iid, qty, cost in SHOP}
+    items = {}
+    for sid, iid, qty, cost in SHOP:
+        kind = SHOP_TYPE.get(iid, 2)
+        detail = {"amount": battle.SUMMON_ITEMS[iid][1]} if kind == 7 else {}  # summon length shown in the shop
+        items[str(sid)] = {"id": sid, "item_id": iid, "item_type": kind, "basic_cost": 0, "premium_cost": cost,
+                           "is_active": 1, "is_giftable": 0, "is_purchasable": 1, "settings_bundle": {},
+                           "cost_text": "", "props": {"quantity": qty, "detail_bundle": detail}}
     return True, {"items": items}
 
 
@@ -196,11 +208,36 @@ def make_purchase(args):  # 6820: [{"id": storeId, "type", "quantity"}] -> {succ
     if save.get("premium_currency", 0) < total:
         return True, {"error": "Not enough Moga Cash"}
     save["premium_currency"] -= total
-    inv = save.setdefault("inventory", {})
-    inv[str(iid)] = inv.get(str(iid), 0) + qty * count
+    if iid in SPIN_ITEMS:  # paid spins wait here until the client opens them (6815 "6")
+        paid = save.setdefault("spins", {})
+        paid[str(iid)] = paid.get(str(iid), 0) + count
+    else:
+        inv = save.setdefault("inventory", {})
+        inv[str(iid)] = inv.get(str(iid), 0) + qty * count
     write_save(save)
     return True, {"success": {"quantity": qty * count, "cost": total}}
 
+
+def open_spin(save, item_id):
+    """Turn one paid spin into a new Moga (spins.roll). Returns the Moga's client view, or None."""
+    paid = save.get("spins", {})
+    if paid.get(str(item_id), 0) <= 0:
+        return None
+    paid[str(item_id)] -= 1
+    t = spins.roll(save, item_id, set(gamedata.DEX_SPECIES))
+    level = max([5] + [m["level"] for m in save["monsters"].values()])  # arrives at your best Moga's level
+    uid = save["next_moga_uid"]
+    save["next_moga_uid"] += 1
+    m = {"uid": uid, "type": t, "name": spins._name(t), "level": level, "xp": moga.xp_for_level(level)}
+    save["monsters"][str(uid)] = m
+    if len(save["team"]) < 3:
+        save["team"].append(uid)
+    return moga.instance(m, save["team"].index(uid) + 1 if uid in save["team"] else 0)
+
+
+def items_txt():
+    """data/en/items.txt with live spin odds and counters (served by server.py)."""
+    return spins.items_txt(load_save(), set(gamedata.DEX_SPECIES))
 
 def get_dex(args):  # 6804: no args = whole Dex; or a list of species ids (PartialDexSetupProcess)
     save = load_save()
@@ -262,6 +299,16 @@ def user_action(args):  # 6815: {"1": harvest, "2": [team ids], "3": water, "4":
             name = TUTORIAL_FLAGS.get(str(t), str(t))
             save["completed_tutorials"][name] = 1
         out["4"] = "ok"
+    if "6" in req:  # open a paid Spin: {success: {uid: Moga}} (PurchaseShopRIGProcess)
+        prize = open_spin(save, req["6"][0])
+        if prize is None:
+            return True, {"error": "No spin to open"}
+        out["success"] = {prize["id"]: prize}
+    if "9" in req:  # summon used from the bag: text "<item><rounds><summon>" (UsePurrcenaryProcess regex)
+        sid, info = battle.activate_summon(save, req["9"][0])
+        if sid is None:
+            return True, {"error": info}
+        out["success"] = {"success": "Summon %d added %d battles to %d" % (sid, info, sid)}
     if "1" in req:
         out["1"] = {"whistles": 0}
     if "3" in req:
@@ -334,6 +381,8 @@ def _route(start, goal):
 
 
 def travel(args):  # 6802: [location_id] -> {success: {location, route, events, battle?}}
+    if len(args) > 1 and args[1]:  # [0, friendId]: visiting a neighbour's ranch (TravelToFriend)
+        return True, neighbours.visit(args[1]) or {"error": "No such neighbour"}
     loc = int(args[0]) if args else 0
     save = load_save()
     here = save.get("current_location", 0)

@@ -11,6 +11,7 @@ import re
 import time
 
 import moga
+import neighbours
 import quests
 import world
 
@@ -574,6 +575,80 @@ def _use_item(save, b, data):
                                                               "item_used": int(data.get("item_id", 4))}})
 
 
+# ---------------------------------------------------------------- summons and Bonus Attacks
+# Summons (client "purrcenaries", data/summons.txt): Claus (110) heals your Moga, Dexter (112) burns the
+# wild one but never knocks it out ("keeps them alive for capturing"). One acts after the wild Moga's
+# move each round, and one summon use lasts a number of battles. Amounts and lengths are house rules.
+SUMMONS = {110: "heal", 112: "burn"}
+SUMMON_ITEMS = {110: (110, 10), 112: (112, 10), 204: (110, 2), 206: (112, 2)}  # item: (summon, battles)
+SUMMON_SHARE = 0.15  # of the target's full HP, per round
+WHISTLE = "2"
+
+
+def active_summon(save):
+    for sid, left in save.get("active_mods", {}).items():
+        if int(sid) in SUMMONS and int(left) > 0:
+            return int(sid)
+    return None
+
+
+def activate_summon(save, item_id):
+    """Use a summon item. Returns (summon id, battles added), or (None, error text)."""
+    item_id = int(item_id)
+    if item_id not in SUMMON_ITEMS:
+        return None, "That item isn't a summon"
+    inv = save.setdefault("inventory", {})
+    if int(inv.get(str(item_id), 0)) <= 0:
+        return None, "You don't have that summon"
+    sid, battles = SUMMON_ITEMS[item_id]
+    mods = save.setdefault("active_mods", {})
+    for other in list(mods):  # one summon at a time (the client blocks a second one too)
+        if int(other) in SUMMONS and int(other) != sid:
+            mods.pop(other)
+    mods[str(sid)] = int(mods.get(str(sid), 0)) + battles
+    inv[str(item_id)] = int(inv[str(item_id)]) - 1
+    return sid, battles
+
+
+def _summon_act(b, me, me_id, w):
+    """This round's summon action (battle_result.summon), or None. Changes HP in place."""
+    sid = b.get("summon")
+    if not sid or me["hp"] <= 0 or w["hp"] <= 0:
+        return None
+    if SUMMONS[sid] == "burn":
+        target, m = w.get("uid", WILD_UID), w
+        old = w["hp"]
+        w["hp"] = max(1, old - max(1, int(moga.props(w["type"], w["level"])["hp"] * SUMMON_SHARE)))
+    else:
+        target, m = me_id, me
+        old = me["hp"]
+        cap = _hp_cap(me, b["mods"]["user"])
+        me["hp"] = max(old, min(cap, old + max(1, int(moga.props(me["type"], me["level"])["hp"] * SUMMON_SHARE))))
+    return {"type": sid, "effect": {"target_id": str(target), "old_hp": old, "new_hp": m["hp"]}}
+
+
+def _bonus_attack(save, b, uid):
+    """Whistle (6810 cmd 8): one of Nova's Moga makes a free hit at your Moga's level. It doesn't use up
+    your turn and never knocks the wild Moga out (the client shows no win screen after a friend's hit)."""
+    w, me = b["wild"], save["monsters"][uid]
+    inv = save.setdefault("inventory", {})
+    if int(inv.get(WHISTLE, 0)) <= 0:
+        return [{"battle_state": _state_block(save, b), "battle_result": {"error": "No whistles"}}]
+    inv[WHISTLE] = int(inv[WHISTLE]) - 1
+    me["hp"] = me.get("hp", moga.props(me["type"], me["level"])["hp"])
+    helper = random.choice(neighbours.nova_moga(me["level"]))
+    slot = _slots(helper["type"], helper["level"], None)["1"]
+    dmg, crit, miss = _hit(helper["type"], helper["level"], w["type"], w["level"], slot, {}, b["mods"]["wild"])
+    start = w["hp"]
+    w["hp"] = max(1, start - dmg)
+    um = {"friend_id": neighbours.NOVA_ID, "friend_monster": moga.instance(helper),
+          # The client plays this with one of YOUR Moga's moves (playerMonster.actions.getAction).
+          "attack": _slots(me["type"], me["level"], me.get("used"))["1"]["id"],
+          "damage": start - w["hp"], "critical": crit, "attack_miss": miss,
+          "round_start_hp": me["hp"], "round_start_opponent_hp": start}
+    return _response(save, b, {"success": 1, "user_monster": um, "whistle_lock": 1})
+
+
 def master_seed_cost(w):
     return 5 + 10 * moga.species(w["type"])["rarity"]  # GUESS
 
@@ -589,6 +664,10 @@ def _finish(save, b, result, won):
     """End the battle. A win (defeat or capture) counts as beating this stop, which unlocks the next."""
     if won and b["loc"] not in save.setdefault("battle_log", []):
         save["battle_log"].append(b["loc"])
+    if b.get("summon"):  # a summon lasts a number of battles
+        mods = save.setdefault("active_mods", {})
+        key = str(b["summon"])
+        mods[key] = max(0, int(mods.get(key, 1)) - 1)
     b["end"] = int(time.time() * 1000)
     out = _response(save, b, result)
     save.pop("battle", None)
@@ -623,6 +702,8 @@ def handle(save, args):
     if not b:
         return [{"battle_state": None, "battle_result": {"error": "no battle"}}]
     b.setdefault("mods", {"user": {}, "wild": {}})
+    if "summon" not in b:  # the summon active when the battle began fights in it
+        b["summon"] = active_summon(save)
     w = b["wild"]
     uid = str(data.get("monster_id") or b.get("active") or save["team"][0])
     if cmd in (9, 10):
@@ -630,8 +711,17 @@ def handle(save, args):
     if cmd == 1:
         b["active"] = uid
         return _response(save, b, {"success": 1, "user_monster": {"id": uid}})
+    if cmd == 5 and int(data.get("item_id", 0)) in SUMMON_ITEMS:  # summon called in mid-battle
+        sid, info = activate_summon(save, data["item_id"])
+        if sid is None:
+            return [{"battle_state": _state_block(save, b), "battle_result": {"error": info}}]
+        b["summon"] = sid
+        return _response(save, b, {"success": 1, "user_monster": {"purrcenary_used": sid, "rounds_added": info}})
     if cmd == 5:  # use an item: does not use up the turn (the client goes straight back to input)
         return _use_item(save, b, data)
+    if cmd == 8:  # Bonus Attack whistle: a free extra hit, once per turn
+        b["active"] = b.get("active") or uid
+        return _bonus_attack(save, b, str(b["active"]))
     if cmd == 6:  # tap out: monster_id is the Moga coming IN
         old = save["monsters"].get(str(b.get("active")))
         fainted = not old or old.get("hp", 1) <= 0
@@ -705,7 +795,6 @@ def handle(save, args):
             acted = True
     elif cmd == 6:  # voluntary switch: the enemy then attacks the new Moga
         um["tap_in"] = {"id": uid}
-    # whistles (8): not simulated yet; they just use up the turn
 
     if me["hp"] > 0 and w["hp"] > 0:
         _round_end(U, ulog)
@@ -728,6 +817,9 @@ def handle(save, args):
         _use(w, slot)
         nm.update(_act(W, U, slot, wlog))
         wild_acted = True
+    summon = _summon_act(b, me, uid, w)  # the client plays it after the wild move, before its round end
+    if summon:
+        result["summon"] = summon
     if me["hp"] > 0 and w["hp"] > 0:
         _round_end(W, wlog)
         if wild_acted and _gains_turn(W, wlog):

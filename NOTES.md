@@ -286,3 +286,34 @@ recasting refreshes, and a new level replaces the old one. Debuff moves hit 80% 
 - Fix: entrance pairs 26<->220 and 128<->190 (world.GATE_PAIRS) count as won in the user data's battle_log once
   BOTH ends are in location_log (walked through). A taxi ride to one end alone doesn't count, so the Citadel
   doesn't open early. Nothing is written to the save; wild battles at those stops still happen if fought.
+
+## Summons, Bonus Attacks, Nova, Moga Spins (2026-12-13)
+- Summons (client "purrcenaries"): Claus (item 110) heals your Moga, Dexter (112) burns the wild Moga but never
+  below 1 HP. 15% of the target's full HP, once per round, after the wild Moga's move (FightMediator.processSummons).
+  Full summon 10 battles, trials 204/206 2 battles (house numbers). One summon at a time.
+  Use from the bag: 6815 {"9":[item]} -> {success:{success:"Summon <id> added <n> battles to <id>"}}
+  (UsePurrcenaryProcess regex). In battle: 6810 cmd 5 -> user_monster {purrcenary_used, rounds_added}.
+  Each round: battle_result.summon {type, effect {target_id, old_hp, new_hp}}. Battles left: save active_mods,
+  sent as user.active_mods {summonId: battles}; counted down when a battle ends. Shop: 20 Moga Cash each.
+- Neighbour: Nova (client FriendsModel.NOVA_ID 100001591722543), server/neighbours.py. 6806 lists her; visiting her
+  ranch is 6802 [0, friendId] -> {success:{friend_detail:{ranch, user, decorations}}} (TravelToFriend). Her Moga
+  (Ninetails, Kraken, Seraph, Lainedeer, Yoake, Creamaranian) are a house choice; ids 990001+.
+- Bonus Attack (whistle, 6810 cmd 8; needs a neighbour, so it was greyed out before): one of Nova's Moga, at your
+  Moga's level, hits once with its first move. Uses a whistle, not your turn; once per turn (whistle_lock).
+  Never knocks the wild Moga out: the client plays no win screen after a friend's hit (FightMediator.friendHelp).
+  Reply: user_monster {friend_id, friend_monster, attack (one of YOUR Moga's move ids: the client looks it up there),
+  damage, critical, attack_miss, round_start_hp, round_start_opponent_hp}.
+- Moga Spins, server/spins.py: the shop's Spin tab lists the 16 themed spin sets (items 10003-10033, artwork
+  assets/items/rig1-16.swf), 15 Moga Cash each. Prizes per set = the 5 Moga in misc.txt RIG_PROMO_n, matched by name
+  in monsters.xml, first one = the set's Galactic. Odds 0.1 / 1.5 / 4 / 7.5 / 10%, rest a random Common-Rare Moga;
+  Galactic guaranteed on the 75th spin without one, counter per set (save spin_counts), reset on a Galactic.
+  Odds and the guarantee follow a recording of the original Spin tab (youtube 9ZL3A5inzVE, 1:54).
+  The big Spin / Super Spin buttons (1578 / 1582, 15 / 50 MC, the client's own prices) spin Claws of Rage; Super Spin
+  gives only its 5 named Moga (5 / 15 / 25 / 25 / 30%). The super_rig feature flag (appvars) shows that button.
+  Flow: 6820 buy (server keeps the paid spin in save spins) -> 6815 {"6":[item]} -> {success:{uid: Moga}};
+  the new Moga comes at your best Moga's level and joins the team if there's room.
+  Descriptions with odds and "Your spins: n/75" are written into data/en/items.txt as the server sends it (not
+  cached); the client reads it once at start, so the counter updates when the game is reloaded.
+  1578 / 1582 get item entries there too (the original items.txt lacks them).
+- Checked by simulation (copy of the save): shop, buying, spins and odds, guarantee, summons in and out of battle,
+  whistles, Nova list and visit, 500 buff battles. Not yet tried in the game window.

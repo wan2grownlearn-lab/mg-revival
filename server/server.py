@@ -45,8 +45,10 @@ def reload_if_changed():
     import world
     import quests
     import battle
+    import neighbours
+    import spins
     changed = False
-    for mod in (attacks, world, moga, gamedata, quests, battle, handlers):
+    for mod in (attacks, world, moga, neighbours, spins, gamedata, quests, battle, handlers):
         mt = os.path.getmtime(mod.__file__)
         if _mtimes.get(mod.__name__, mt) != mt or changed:
             importlib.reload(mod)
@@ -56,6 +58,7 @@ def reload_if_changed():
 
 CACHED_PREFIXES = ("/assets/", "/images/", "/data/")       # game files: kept for a week
 REVALIDATE_PREFIXES = ("/Main.swf", "/ruffle/")             # may be updated: browser checks (cheap 304) each load
+ITEMS_TXT = "/data/en/items.txt"                            # rewritten per request (spins.items_txt), never cached
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -77,7 +80,8 @@ class Handler(SimpleHTTPRequestHandler):
         # Game files never change: let the browser keep them, so battles and screens don't re-download the
         # same pictures and sounds every time. Our own pages and all server replies stay uncached.
         path = urllib.parse.urlsplit(self.path).path
-        cacheable = self.command == "GET" and path.startswith(CACHED_PREFIXES) and not self.path.startswith("/appvars")
+        cacheable = (self.command == "GET" and path.startswith(CACHED_PREFIXES) and not self.path.startswith("/appvars")
+                     and path != ITEMS_TXT)
         if cacheable:
             self.send_header("Cache-Control", "public, max-age=604800, immutable")
         elif self.command == "GET" and path.startswith(REVALIDATE_PREFIXES):
@@ -100,6 +104,11 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path.startswith("/appvars"):
             reload_if_changed()
             return self._send(200, json.dumps(handlers.app_vars()).encode(), "application/json")
+        if urllib.parse.urlsplit(self.path).path == ITEMS_TXT:  # spin odds and counters are filled in live
+            reload_if_changed()
+            with GSI_LOCK:
+                body = handlers.items_txt()
+            return self._send(200, body.encode("utf-8"), "text/plain; charset=utf-8")
         return super().do_GET()
 
     def do_POST(self):

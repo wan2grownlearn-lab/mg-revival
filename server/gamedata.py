@@ -94,8 +94,12 @@ def ranch(save):
     }
 
 
+TRIAL_OF = {"204": 110, "206": 112}  # summon trials (Claus, Dexter) top up the full summon
+
+
 def inventory(save):
-    return {str(k): {"quantity": int(q), "props": {"detail_bundle": {}}}
+    return {str(k): {"quantity": int(q),
+                     "props": {"detail_bundle": {"compatible": [TRIAL_OF[str(k)]]} if str(k) in TRIAL_OF else {}}}
             for k, q in save.get("inventory", {}).items()}
 
 
@@ -120,7 +124,7 @@ def user_data(save):
             "gcash_conversion_rate": 1,
             "zodiac": save["zodiac"],
             "has_shared": True,
-            "active_mods": {},
+            "active_mods": save.get("active_mods", {}),  # {summonId: battles left} (PlayerModel.resetMods)
             "completed_tutorials": save["completed_tutorials"],
             "preferences": {},
             "current_location": save["current_location"],
