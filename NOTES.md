@@ -247,6 +247,18 @@ which is ignored. `wiki/fetch_mgcc.py` saves its regions, quests and main-story 
   patches/Main.before-10spin.swf.
   Build with AbstractAssetLoader.noprobe.as: AbstractAssetLoader.as also carries a temporary diagnostic probe
   (posts the whole display list to /clientlog every few seconds), which makes the game hang.
+- Slowdown after a few battles (2026-12-14). Ruffle never frees weak-keyed `Dictionary(true)` entries
+  (a test with 200 throwaway sprites kept all 200), so anything stored in one stays alive for good.
+  - AbstractAssetLoader.noprobe.as: the pause-off-screen logic kept every paused asset in a static
+    dictionary, which kept old screens alive. Each paused asset now carries its own resume listener, and the
+    waiting list only holds items for a few frames. Content that loads while off-screen (the battle
+    "Share Highlight" overlay, the capture dialog) is also paused once it has stayed off-screen for 48 frames.
+    Before, it kept animating forever, about 20 more clips per battle.
+  - `patches/src/Injector.as` (SwiftSuspenders, MIT): removed the "already injected" guard. It remembered
+    every command, mediator and view ever injected in a weak dictionary.
+  Rebuild adds `org.swiftsuspenders.Injector patches\src\Injector.as`. Previous build: patches/Main.before-leakfix.swf.
+  Test-browser frame rate: before, 6 fps dropping to 3 by battle 2 (measured with a heavier probe); after,
+  27 fps in battle 1 and 25-26 in battle 2, then around 20 (that browser pane is a noisy, throttled test).
 
 ## House damage rules (2026-12-13, replaces the old guessed formula)
 No source has the original formula, so these are our own rules. All numbers sit at the top of

@@ -41,13 +41,14 @@ package alecmce.ui
       // many behind (battle call-outs, attack effects, dialogs). Each battle added more until the frame rate
       // collapsed. Two frames after an animation leaves the screen, pause whatever is still moving in it;
       // resume exactly those parts if the game puts it back on screen.
-      private static var _offPending:Dictionary = new Dictionary(true);
-      
-      private static var _frozen:Dictionary = new Dictionary(true);
+      // Content that finishes loading while off screen (e.g. the battle "highlight" overlay, which is only drawn
+      // into a picture and never shown) gets the same treatment if it is still off screen ~2 seconds later.
+      // Ruffle does not free weak Dictionary keys, so nothing here may keep a lasting global reference: the
+      // waiting list only holds an item for those few frames, and each paused asset carries its own resume
+      // listener (a global list of paused assets kept every old screen alive and slowed the game per battle).
+      private static var _pending:Array = [];
       
       private static var _ticker:Shape;
-      
-      private static var _pendingCount:int = 0;
       
       public function AbstractAssetLoader(param1:String, param2:Sprite = null, param3:int = 3)
       {
@@ -164,17 +165,21 @@ package alecmce.ui
          {
             return;
          }
-         param1.addEventListener(Event.REMOVED_FROM_STAGE,onContentRemoved,false,0,true);
-         param1.addEventListener(Event.ADDED_TO_STAGE,onContentAdded,false,0,true);
+         param1.addEventListener(Event.REMOVED_FROM_STAGE,onContentRemoved);
+         param1.addEventListener(Event.ADDED_TO_STAGE,onContentAdded);
+         if(param1.stage == null)
+         {
+            markPending(param1,48);
+         }
       }
       
-      private static function snapshot(param1:DisplayObject, param2:Dictionary) : void
+      private static function snapshot(param1:DisplayObject, param2:Array) : void
       {
          var _loc3_:int = 0;
          var _loc4_:MovieClip = param1 as MovieClip;
          if(Boolean(_loc4_) && _loc4_.totalFrames > 1)
          {
-            param2[_loc4_] = _loc4_.currentFrame;
+            param2.push(_loc4_,_loc4_.currentFrame);
          }
          var _loc5_:DisplayObjectContainer = param1 as DisplayObjectContainer;
          if(_loc5_)
@@ -196,15 +201,41 @@ package alecmce.ui
       
       private static function onContentRemoved(param1:Event) : void
       {
-         var _loc2_:DisplayObject = param1.currentTarget as DisplayObject;
-         if(!_loc2_ || _frozen[_loc2_] != null)
+         markPending(param1.currentTarget as DisplayObject,2);
+      }
+      
+      private static function pendingIndex(param1:DisplayObject) : int
+      {
+         var _loc2_:int = 0;
+         while(_loc2_ < _pending.length)
+         {
+            if(_pending[_loc2_].d == param1)
+            {
+               return _loc2_;
+            }
+            _loc2_++;
+         }
+         return -1;
+      }
+      
+      private static function markPending(param1:DisplayObject, param2:int) : void
+      {
+         if(!param1)
          {
             return;
          }
-         var _loc3_:Dictionary = new Dictionary(true);
-         snapshot(_loc2_,_loc3_);
-         _offPending[_loc2_] = {"frames":_loc3_,"ticks":0};
-         ++_pendingCount;
+         var _loc3_:Array = [];
+         snapshot(param1,_loc3_);
+         var _loc4_:Object = {"d":param1,"frames":_loc3_,"ticks":0,"need":param2};
+         var _loc5_:int = pendingIndex(param1);
+         if(_loc5_ >= 0)
+         {
+            _pending[_loc5_] = _loc4_;
+         }
+         else
+         {
+            _pending.push(_loc4_);
+         }
          if(!_ticker)
          {
             _ticker = new Shape();
@@ -219,71 +250,71 @@ package alecmce.ui
       {
          var _loc2_:Object = null;
          var _loc3_:DisplayObject = null;
-         var _loc4_:Object = null;
-         var _loc5_:Object = null;
+         var _loc4_:Array = null;
+         var _loc5_:Array = null;
          var _loc6_:MovieClip = null;
-         var _loc7_:Array = null;
+         var _loc7_:int = 0;
          var _loc8_:Array = [];
-         for(_loc2_ in _offPending)
+         for each(_loc2_ in _pending)
          {
-            _loc3_ = _loc2_ as DisplayObject;
-            _loc4_ = _offPending[_loc2_];
+            _loc3_ = _loc2_.d as DisplayObject;
             if(!_loc3_ || _loc3_.stage != null)
             {
-               _loc8_.push(_loc2_);
+               continue;
             }
-            else if(++_loc4_.ticks >= 2)
+            if(++_loc2_.ticks < _loc2_.need)
             {
-               _loc7_ = [];
-               for(_loc5_ in _loc4_.frames)
-               {
-                  _loc6_ = _loc5_ as MovieClip;
-                  if(Boolean(_loc6_) && _loc6_.currentFrame != _loc4_.frames[_loc5_])
-                  {
-                     _loc6_.stop();
-                     _loc7_.push(_loc6_);
-                  }
-               }
-               if(_loc7_.length)
-               {
-                  _frozen[_loc3_] = _loc7_;
-               }
                _loc8_.push(_loc2_);
+               continue;
+            }
+            _loc4_ = _loc2_.frames as Array;
+            _loc5_ = [];
+            _loc7_ = 0;
+            while(_loc7_ < _loc4_.length)
+            {
+               _loc6_ = _loc4_[_loc7_] as MovieClip;
+               if(Boolean(_loc6_) && _loc6_.currentFrame != _loc4_[_loc7_ + 1])
+               {
+                  _loc6_.stop();
+                  _loc5_.push(_loc6_);
+               }
+               _loc7_ += 2;
+            }
+            if(_loc5_.length)
+            {
+               _loc3_.addEventListener(Event.ADDED_TO_STAGE,resumer(_loc3_,_loc5_));
             }
          }
-         for each(_loc2_ in _loc8_)
+         _pending = _loc8_;
+         if(_pending.length == 0)
          {
-            delete _offPending[_loc2_];
-            --_pendingCount;
-         }
-         if(_pendingCount <= 0)
-         {
-            _pendingCount = 0;
             _ticker.removeEventListener(Event.ENTER_FRAME,onTick);
          }
       }
       
+      private static function resumer(param1:DisplayObject, param2:Array) : Function
+      {
+         var d:DisplayObject = param1;
+         var paused:Array = param2;
+         var fn:Function = function(param1:Event):void
+         {
+            var _loc2_:MovieClip = null;
+            d.removeEventListener(Event.ADDED_TO_STAGE,fn);
+            for each(_loc2_ in paused)
+            {
+               _loc2_.play();
+            }
+            paused = null;
+         };
+         return fn;
+      }
+      
       private static function onContentAdded(param1:Event) : void
       {
-         var _loc3_:MovieClip = null;
-         var _loc2_:DisplayObject = param1.currentTarget as DisplayObject;
-         if(!_loc2_)
+         var _loc2_:int = pendingIndex(param1.currentTarget as DisplayObject);
+         if(_loc2_ >= 0)
          {
-            return;
-         }
-         if(_offPending[_loc2_] != null)
-         {
-            delete _offPending[_loc2_];
-            --_pendingCount;
-         }
-         var _loc4_:Array = _frozen[_loc2_] as Array;
-         if(_loc4_)
-         {
-            delete _frozen[_loc2_];
-            for each(_loc3_ in _loc4_)
-            {
-               _loc3_.play();
-            }
+            _pending.splice(_loc2_,1);
          }
       }
       
