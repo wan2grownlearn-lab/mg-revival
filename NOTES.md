@@ -241,10 +241,12 @@ which is ignored. `wiki/fetch_mgcc.py` saves its regions, quests and main-story 
   - `patches/src/SetupStoreData.as`: the shop reads its item list directly instead of going through the page's
     `MOGA.addPayDescription`. This is needed by the desktop player, which has no page; the browser works too.
   Rebuild = the earlier -replace command plus
-  `alecmce.ui.AbstractAssetLoader patches\src\AbstractAssetLoader.as gaia.moga.shop.service.SetupStoreData patches\src\SetupStoreData.as`.
+  `alecmce.ui.AbstractAssetLoader patches\src\AbstractAssetLoader.noprobe.as gaia.moga.shop.service.SetupStoreData patches\src\SetupStoreData.as`.
   plus (2026-12-13, 10-spin prizes) `gaia.moga.shop.service.PurchaseShopRIGProcess patches\src\PurchaseShopRIGProcess.as
   gaia.moga.shop.view.PurchaseShopRigPrizeMediator patches\src\PurchaseShopRigPrizeMediator.as`. Previous build:
   patches/Main.before-10spin.swf.
+  Build with AbstractAssetLoader.noprobe.as: AbstractAssetLoader.as also carries a temporary diagnostic probe
+  (posts the whole display list to /clientlog every few seconds), which makes the game hang.
 
 ## House damage rules (2026-12-13, replaces the old guessed formula)
 No source has the original formula, so these are our own rules. All numbers sit at the top of
