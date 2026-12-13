@@ -20,6 +20,10 @@ HOME = 0
 # Links between zones and from home, not drawn on the maps. Client: 26 = cave gate, 128 = citadel gate;
 # Pueblonia opens after Lombard's Rafting Inc. (90, at the end of the river); its Cat Taxi stop is 96.
 EXTRA_LINKS = [(0, 2), (90, 96), (26, 220), (128, 190)]
+# Zone entrances on both sides. Clicking one moves you straight into the other map (the client skips the
+# battle there), so they count as cleared once you've walked through, i.e. both ends visited (gamedata.user_data).
+# Otherwise the next stop stays locked. (A taxi ride to one end alone doesn't count.)
+GATE_PAIRS = {26: 220, 220: 26, 128: 190, 190: 128}
 ZONE_NAMES = {2: "Sunshire", 4: "Pueblonia", 6: "Citadel of Prophecy", 8: "Spiral Cave"}
 ZONE_LEVELS = {2: (1, 16), 4: (16, 35), 6: (30, 35), 8: (6, 14)}
 # Zone entry points (taxi stops). GUESS: the lowest node id in each map.

@@ -278,3 +278,11 @@ recasting refreshes, and a new level replaces the old one. Debuff moves hit 80% 
   result_type 1 damage / 2 heal / 4 apply buff / 5 turn, applies_to = whose HP or turn, recipient 1 = own effect),
   so the game shows the real animations (damage/heal numbers, "lose turn", "gain turn").
 - Checked by simulation only (every effect fires, 500 random battles, no errors). Not yet watched in the game window.
+
+## Zone entrances (2026-12-13)
+- Clicking Spiral Cave (26) moves the client straight into the cave map at 220 without fighting the battle the
+  server offered at 26 (gsi.log: travel 26 then 220 three seconds later, no 6810). Every stop requires a win at its
+  parent, so 220 (parent 26) and the rest of the cave stayed locked.
+- Fix: entrance pairs 26<->220 and 128<->190 (world.GATE_PAIRS) count as won in the user data's battle_log once
+  BOTH ends are in location_log (walked through). A taxi ride to one end alone doesn't count, so the Citadel
+  doesn't open early. Nothing is written to the save; wild battles at those stops still happen if fought.

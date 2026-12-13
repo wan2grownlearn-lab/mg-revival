@@ -133,7 +133,11 @@ def user_data(save):
         "open_zones": [2, 4, 6, 8],
         "whistle_assists": {},
         "location_log": by_zone(save["location_log"]),
-        "battle_log": by_zone(save["battle_log"]),
+        # Zone entrances count as cleared once walked through (both ends visited): the client jumps
+        # through them without a battle, so they could never be won.
+        "battle_log": by_zone(save["battle_log"] + [g for g, other in sorted(world.GATE_PAIRS.items())
+                                                    if g in save["location_log"] and other in save["location_log"]
+                                                    and g not in save["battle_log"]]),
     }
 
 
