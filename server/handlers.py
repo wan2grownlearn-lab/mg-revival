@@ -16,7 +16,7 @@ import spins
 import world
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SAVE_PATH = os.path.join(HERE, "save.json")
+SAVE_PATH = os.environ.get("MG_SAVE") or os.path.join(HERE, "save.json")  # MG_SAVE: test copy
 USER_ID = "1"
 
 

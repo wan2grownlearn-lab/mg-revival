@@ -348,3 +348,13 @@ recasting refreshes, and a new level replaces the old one. Debuff moves hit 80% 
   too). The patched client adds the pity line ("Galactic pity: n/75", or that it reset on a Galactic) under each
   prize's message, and writes the fresh shop texts into its item list (descriptions: {itemId: text}), so the shop
   tiles show the current count without reloading. Previous build: patches/Main.before-pity.swf.
+
+### Summons stuck on "loading" with some Moga (2026-12-13)
+- Cause: data/attacks.txt moves whose TEXT name has no entry in data/en/attacks.txt (10 of them, e.g. Archaeon's
+  Petrifying Reach 4832) are dropped by the client's AttackData. A Moga with one crashes the battle screen while it
+  labels its attack buttons (AttackButton.set attack, null data) - no move buttons, and every queued battle action
+  after that (summon activation, etc.) waits forever. Old bug, not from the client patches.
+- Fix: server/movetext.py; server.py serves /data/en/attacks.txt with plain generated entries for the missing
+  names, uncached. Needs a server restart (new route). play.html's data version tag is now "local2" so browsers
+  drop their week-long cached copy of the old file (the desktop player has no such cache).
+- Testing: MG_SAVE / MG_LOG / MG_PORT env vars run a second server on a save copy without touching the real one.

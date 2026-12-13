@@ -65,7 +65,7 @@ fetch("/appvars").then(function (r) { return r.json(); }).then(function (vars) {
     // ?swf=MainProbe.swf loads a test build instead of the normal game.
     url: "/" + (new URLSearchParams(location.search).get("swf") || "Main.swf"),
     allowScriptAccess: true,
-    parameters: { v: "local", appVars: JSON.stringify(vars) }
+    parameters: { v: "local2", appVars: JSON.stringify(vars) }
   });
 });
 </script>

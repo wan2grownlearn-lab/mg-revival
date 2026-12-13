@@ -18,10 +18,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 import handlers  # noqa: E402
+import movetext  # noqa: E402
 
 GAME_DIR = os.path.join(os.path.dirname(HERE), "monster galaxy complete assets", "completo")
 STATIC_DIR = os.path.join(HERE, "static")
-LOG_PATH = os.path.join(HERE, "gsi.log")
+LOG_PATH = os.environ.get("MG_LOG") or os.path.join(HERE, "gsi.log")  # MG_LOG: separate log for a test copy
 PORT = int(os.environ.get("MG_PORT", "8000"))
 
 
@@ -48,7 +49,7 @@ def reload_if_changed():
     import neighbours
     import spins
     changed = False
-    for mod in (attacks, world, moga, neighbours, spins, gamedata, quests, battle, handlers):
+    for mod in (movetext, attacks, world, moga, neighbours, spins, gamedata, quests, battle, handlers):
         mt = os.path.getmtime(mod.__file__)
         if _mtimes.get(mod.__name__, mt) != mt or changed:
             importlib.reload(mod)
@@ -59,6 +60,7 @@ def reload_if_changed():
 CACHED_PREFIXES = ("/assets/", "/images/", "/data/")       # game files: kept for a week
 REVALIDATE_PREFIXES = ("/Main.swf", "/ruffle/")             # may be updated: browser checks (cheap 304) each load
 ITEMS_TXT = "/data/en/items.txt"                            # rewritten per request (spins.items_txt), never cached
+ATTACKS_TXT = "/data/en/attacks.txt"                        # + text for moves that lack it (movetext.py), never cached
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -83,7 +85,7 @@ class Handler(SimpleHTTPRequestHandler):
         # same pictures and sounds every time. Our own pages and all server replies stay uncached.
         path = urllib.parse.urlsplit(self.path).path
         cacheable = (self.command == "GET" and path.startswith(CACHED_PREFIXES) and not self.path.startswith("/appvars")
-                     and path != ITEMS_TXT)
+                     and path not in (ITEMS_TXT, ATTACKS_TXT))
         if cacheable:
             self.send_header("Cache-Control", "public, max-age=604800, immutable")
         elif self.command == "GET" and path.startswith(REVALIDATE_PREFIXES):
@@ -111,6 +113,9 @@ class Handler(SimpleHTTPRequestHandler):
             with GSI_LOCK:
                 body = handlers.items_txt()
             return self._send(200, body.encode("utf-8"), "text/plain; charset=utf-8")
+        if urllib.parse.urlsplit(self.path).path == ATTACKS_TXT:  # moves without text crash the battle screen
+            reload_if_changed()
+            return self._send(200, sys.modules["movetext"].attacks_txt().encode("utf-8"), "text/plain; charset=utf-8")
         return super().do_GET()
 
     def do_POST(self):
