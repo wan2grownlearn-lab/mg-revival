@@ -1,0 +1,4674 @@
+{
+ "2": {
+  "name": "Care Package",
+  "type": 3,
+  "goals": {
+   "2": [
+    94
+   ]
+  },
+  "locations": [
+   94
+  ],
+  "reward": {
+   "i": {
+    "4": 2,
+    "6": 2
+   },
+   "c": 1
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/care-package.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/2"
+ },
+ "4": {
+  "name": "The Meaning of Friendship",
+  "type": 1,
+  "goals": {
+   "190": 1
+  },
+  "locations": [
+   220,
+   222
+  ],
+  "reward": {
+   "i": {
+    "4": 2,
+    "6": 2
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/meaning-of-friendship.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/4"
+ },
+ "6": {
+  "name": "Forest Run",
+  "type": 3,
+  "goals": {
+   "2": [
+    22
+   ]
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "8": {
+  "name": "Light Shellstone Lighthouse",
+  "type": 1,
+  "goals": {
+   "78": 1
+  },
+  "locations": [
+   48,
+   50,
+   52,
+   54
+  ],
+  "reward": {
+   "i": {
+    "4": 2,
+    "6": 2
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/light-shellstone-lighthouse.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/8"
+ },
+ "10": {
+  "name": "Purple Pincers",
+  "type": 1,
+  "goals": {
+   "104": 1,
+   "100": 1
+  },
+  "locations": [
+   34,
+   36,
+   38,
+   40,
+   42,
+   44,
+   46
+  ],
+  "reward": {
+   "i": {
+    "4": 2,
+    "6": 2
+   },
+   "c": 6
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/purple-pincers.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/10"
+ },
+ "12": {
+  "name": "Incriminating Photos",
+  "type": 1,
+  "goals": {
+   "224": 1
+  },
+  "locations": [
+   26,
+   224
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/incriminating-photos.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/12"
+ },
+ "14": {
+  "name": "Poetry in Motion",
+  "type": 1,
+  "goals": {
+   "232": 1
+  },
+  "locations": [
+   64
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/poetry-in-motion.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/14"
+ },
+ "16": {
+  "name": "Windhym Welcome",
+  "type": 3,
+  "goals": {
+   "2": [
+    80
+   ]
+  },
+  "locations": [
+   80
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   },
+   "c": 1
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/windhym-welcome.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/16"
+ },
+ "18": {
+  "name": "Bruno's Beast",
+  "type": 4,
+  "goals": {
+   "234": 1
+  },
+  "locations": [
+   84
+  ],
+  "reward": {
+   "i": {
+    "4": 3,
+    "6": 2
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/brunos-beast.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/18"
+ },
+ "20": {
+  "name": "To Adventure and Beyond!",
+  "type": 3,
+  "goals": {
+   "2": [
+    90
+   ]
+  },
+  "locations": [
+   90
+  ],
+  "reward": {
+   "i": {
+    "6": 2,
+    "4": 1
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/20"
+ },
+ "22": {
+  "name": "Find CORTEX",
+  "type": 5,
+  "goals": {
+   "4": [
+    188
+   ]
+  },
+  "locations": [
+   188
+  ],
+  "reward": {
+   "i": {
+    "4": 5,
+    "6": 5
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/find-cortex.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/22"
+ },
+ "24": {
+  "name": "Get Gertrude's Chocolates",
+  "type": 1,
+  "goals": {
+   "128": 1
+  },
+  "locations": [
+   6
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/get-gertrudes-chocolates.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/24"
+ },
+ "26": {
+  "name": "Defeat Sheepguy",
+  "type": 5,
+  "goals": {
+   "2": [
+    28
+   ]
+  },
+  "locations": [
+   28
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/defeat-sheepguy.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/26"
+ },
+ "28": {
+  "name": "Defeat Leonard",
+  "type": 5,
+  "goals": {
+   "2": [
+    88
+   ]
+  },
+  "locations": [
+   88
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   },
+   "c": 5
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/defeat-leonard.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/28"
+ },
+ "30": {
+  "name": "Find Nova",
+  "type": 3,
+  "goals": {
+   "2": [
+    4
+   ]
+  },
+  "locations": [
+   4
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/30"
+ },
+ "32": {
+  "name": "Capture Beefee",
+  "type": 4,
+  "goals": {
+   "202": 1
+  },
+  "locations": [
+   2
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capture-beefee.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/32"
+ },
+ "34": {
+  "name": "Help Out",
+  "type": 3,
+  "goals": {
+   "2": [
+    10
+   ]
+  },
+  "locations": [
+   10
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 1
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/help-out.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/34"
+ },
+ "36": {
+  "name": "Defeat Owlreed",
+  "type": 1,
+  "goals": {
+   "88": 1
+  },
+  "locations": [
+   8
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/defeat-owlreed.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/36"
+ },
+ "38": {
+  "name": "Find the Soldier",
+  "type": 3,
+  "goals": {
+   "2": [
+    24
+   ]
+  },
+  "locations": [
+   24
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 1
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/find-soldier.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/38"
+ },
+ "40": {
+  "name": "Kill 5 Trolos",
+  "type": 1,
+  "goals": {
+   "112": 5
+  },
+  "locations": [
+   12,
+   24,
+   18
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/kill-5-trolos.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/40"
+ },
+ "42": {
+  "name": "Find the Shady Tamer",
+  "type": 3,
+  "goals": {
+   "2": [
+    68
+   ]
+  },
+  "locations": [
+   68
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/find-shady-tamer.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/42"
+ },
+ "44": {
+  "name": "Find Coldbear",
+  "type": 4,
+  "goals": {
+   "244": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/44"
+ },
+ "46": {
+  "name": "Find Lainedeer",
+  "type": 4,
+  "goals": {
+   "246": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "4": 2
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/46"
+ },
+ "48": {
+  "name": "Find Bruno",
+  "type": 3,
+  "goals": {
+   "4": [
+    110
+   ]
+  },
+  "locations": [
+   110
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 1
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/find-bruno.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/48"
+ },
+ "50": {
+  "name": "Save Bruno",
+  "type": 1,
+  "goals": {
+   "130": 1
+  },
+  "locations": [
+   100
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/save-bruno.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/50"
+ },
+ "52": {
+  "name": "Family Jewels",
+  "type": 3,
+  "goals": {
+   "4": [
+    106
+   ]
+  },
+  "locations": [
+   106,
+   108,
+   110,
+   112,
+   114
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/52"
+ },
+ "54": {
+  "name": "Souper Saver",
+  "type": 3,
+  "goals": {
+   "4": [
+    112
+   ]
+  },
+  "locations": [
+   112,
+   114,
+   116
+  ],
+  "reward": {
+   "i": {
+    "4": 1,
+    "2": 3
+   },
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/54"
+ },
+ "56": {
+  "name": "Capture Chamepo",
+  "type": 4,
+  "goals": {
+   "110": 1
+  },
+  "locations": [
+   124
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capture-chamepo.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/56"
+ },
+ "58": {
+  "name": "Capture Hammerdog",
+  "type": 4,
+  "goals": {
+   "102": 1
+  },
+  "locations": [
+   116
+  ],
+  "reward": {
+   "i": {
+    "6": 1,
+    "2": 3
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capture-hammerdog.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/58"
+ },
+ "60": {
+  "name": "The Oracle",
+  "type": 3,
+  "goals": {
+   "6": [
+    190
+   ]
+  },
+  "locations": [
+   190
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/60"
+ },
+ "62": {
+  "name": "The Princess and the Purse",
+  "type": 5,
+  "goals": {
+   "4": [
+    136
+   ]
+  },
+  "locations": [
+   136
+  ],
+  "reward": {
+   "i": {
+    "2": 1
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/princess-and-purse.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/62"
+ },
+ "64": {
+  "name": "Find the Thief",
+  "type": 5,
+  "goals": {
+   "4": [
+    134
+   ]
+  },
+  "locations": [
+   134
+  ],
+  "reward": {
+   "i": {
+    "6": 1,
+    "4": 1,
+    "2": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/find-thief.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/64"
+ },
+ "66": {
+  "name": "Lost Treasure",
+  "type": 5,
+  "goals": {
+   "4": [
+    134
+   ]
+  },
+  "locations": [
+   134,
+   136,
+   138,
+   140
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/lost-treasure.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/66"
+ },
+ "68": {
+  "name": "Save the Kitty",
+  "type": 5,
+  "goals": {
+   "4": [
+    142
+   ]
+  },
+  "locations": [
+   142
+  ],
+  "reward": {
+   "i": {
+    "6": 1,
+    "4": 2
+   },
+   "c": 2
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/save-kitty.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/68"
+ },
+ "70": {
+  "name": "The First Guard",
+  "type": 5,
+  "goals": {
+   "4": [
+    150
+   ]
+  },
+  "locations": [
+   150
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/first-guard.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/70"
+ },
+ "72": {
+  "name": "The Second Guard",
+  "type": 5,
+  "goals": {
+   "4": [
+    152
+   ]
+  },
+  "locations": [
+   152
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/second-guard.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/72"
+ },
+ "74": {
+  "name": "Defeat the Sultan",
+  "type": 5,
+  "goals": {
+   "4": [
+    154
+   ]
+  },
+  "locations": [
+   154
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/defeat-sultan.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/74"
+ },
+ "76": {
+  "name": "Brain Candy",
+  "type": 5,
+  "goals": {
+   "4": [
+    144
+   ]
+  },
+  "locations": [
+   144,
+   146,
+   148
+  ],
+  "reward": {
+   "i": {
+    "6": 1,
+    "4": 1,
+    "2": 1
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/brain-candy.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/76"
+ },
+ "78": {
+  "name": "Crab Dinner",
+  "type": 5,
+  "goals": {
+   "4": [
+    156
+   ]
+  },
+  "locations": [
+   156
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/crab-dinner.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/78"
+ },
+ "80": {
+  "name": "Dungeness Showdown",
+  "type": 4,
+  "goals": {
+   "226": 1
+  },
+  "locations": [
+   156
+  ],
+  "reward": {
+   "i": {
+    "6": 1,
+    "2": 3
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/80"
+ },
+ "82": {
+  "name": "Bog Clean-up",
+  "type": 4,
+  "goals": {
+   "170": 1
+  },
+  "locations": [
+   168
+  ],
+  "reward": {
+   "i": {
+    "4": 1,
+    "2": 3
+   },
+   "c": 5
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/bog-cleanup.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/82"
+ },
+ "84": {
+  "name": "Defeat Sandman",
+  "type": 5,
+  "goals": {
+   "4": [
+    102
+   ]
+  },
+  "locations": [
+   102
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/84"
+ },
+ "86": {
+  "name": "Talk To Pierce",
+  "type": 3,
+  "goals": {
+   "4": [
+    178
+   ]
+  },
+  "locations": [
+   178
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/86"
+ },
+ "88": {
+  "name": "Impress the Tough Guys",
+  "type": 5,
+  "goals": {
+   "4": [
+    156
+   ]
+  },
+  "locations": [
+   156
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/impress-tough-guys.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/88"
+ },
+ "92": {
+  "name": "Capture Lepus",
+  "type": 4,
+  "goals": {
+   "248": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/92"
+ },
+ "94": {
+  "name": "Turn the Tide",
+  "type": 1,
+  "goals": {
+   "248": 5
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/94"
+ },
+ "96": {
+  "name": "Capture War Lepus",
+  "type": 4,
+  "goals": {
+   "250": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 5
+   },
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/96"
+ },
+ "102": {
+  "name": "Capture Lambo",
+  "type": 4,
+  "goals": {
+   "116": 1
+  },
+  "locations": [
+   2
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   }
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capture-lambo.html"
+ },
+ "104": {
+  "name": "Capture Dinho",
+  "type": 4,
+  "goals": {
+   "180": 1
+  },
+  "locations": [
+   2
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   }
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capture-dinho.html"
+ },
+ "106": {
+  "name": "Capture Wasabee",
+  "type": 4,
+  "goals": {
+   "128": 1
+  },
+  "locations": [
+   6
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   }
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capture-wasabee.html"
+ },
+ "108": {
+  "name": "Capture Chuuchilla",
+  "type": 3,
+  "goals": {
+   "2": [
+    10
+   ]
+  },
+  "locations": [
+   10
+  ],
+  "reward": {
+   "i": {
+    "2": 5
+   }
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capture-chuuchilla.html"
+ },
+ "110": {
+  "name": "Capture Munninn",
+  "type": 3,
+  "goals": {
+   "2": [
+    8
+   ]
+  },
+  "locations": [
+   8
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-munninn-black-gold-quest.html"
+ },
+ "112": {
+  "name": "Capture Alyx",
+  "type": 4,
+  "goals": {
+   "140": 1
+  },
+  "locations": [
+   4,
+   24,
+   18
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-alyx-black-gold-quest.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/112"
+ },
+ "114": {
+  "name": "Capture Nar",
+  "type": 3,
+  "goals": {
+   "2": [
+    26
+   ]
+  },
+  "locations": [
+   14,
+   26
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-nar-black-gold-quest.html"
+ },
+ "116": {
+  "name": "Capture Colibri",
+  "type": 4,
+  "goals": {
+   "152": 1
+  },
+  "locations": [
+   12,
+   18
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-colibri.html"
+ },
+ "118": {
+  "name": "Capture A.C.",
+  "type": 3,
+  "goals": {
+   "2": [
+    12
+   ]
+  },
+  "locations": [
+   12
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-ac-ac-black-gold-quest.html"
+ },
+ "120": {
+  "name": "Capture Trolo",
+  "type": 4,
+  "goals": {
+   "112": 1
+  },
+  "locations": [
+   24,
+   18,
+   22,
+   20
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-trolo-black-gold-quest-10.html"
+ },
+ "122": {
+  "name": "Capture Peascorp",
+  "type": 4,
+  "goals": {
+   "188": 1
+  },
+  "locations": [
+   18
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-peascorp-black-gold-quest.html"
+ },
+ "124": {
+  "name": "Capture Owlreed",
+  "type": 4,
+  "goals": {
+   "88": 1
+  },
+  "locations": [
+   18,
+   24,
+   22
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-owlreed-black-gold-quest-12.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/124"
+ },
+ "126": {
+  "name": "Capture Munyu",
+  "type": 3,
+  "goals": {
+   "2": [
+    32
+   ]
+  },
+  "locations": [
+   30,
+   28,
+   32
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-munyu-black-gold-quest-13.html"
+ },
+ "128": {
+  "name": "Capture Meh",
+  "type": 3,
+  "goals": {
+   "2": [
+    28
+   ]
+  },
+  "locations": [
+   28
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-meh-black-gold-quest-14.html"
+ },
+ "130": {
+  "name": "Capture Leif",
+  "type": 3,
+  "goals": {
+   "2": [
+    30
+   ]
+  },
+  "locations": [
+   30
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-leif-black-gold-quest-15.html"
+ },
+ "132": {
+  "name": "Capture Mimple",
+  "type": 3,
+  "goals": {
+   "2": [
+    68
+   ]
+  },
+  "locations": [
+   32,
+   68
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-mimple-black-gold-quest-16.html"
+ },
+ "134": {
+  "name": "Capture Messi",
+  "type": 3,
+  "goals": {
+   "2": [
+    32
+   ]
+  },
+  "locations": [
+   28,
+   30,
+   32
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-messi-black-gold-quest-17.html"
+ },
+ "136": {
+  "name": "Capture Siri",
+  "type": 4,
+  "goals": {
+   "212": 1
+  },
+  "locations": [
+   70,
+   74
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-siri-black-gold-quest-18.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/136"
+ },
+ "138": {
+  "name": "Capture Barnetta",
+  "type": 3,
+  "goals": {
+   "2": [
+    80
+   ]
+  },
+  "locations": [
+   70,
+   72,
+   80
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-barnetta-black-gold-quest-19.html"
+ },
+ "140": {
+  "name": "Capture Nomy",
+  "type": 3,
+  "goals": {
+   "2": [
+    80
+   ]
+  },
+  "locations": [
+   74,
+   70,
+   72,
+   80
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-nomy-black-gold-quest-20.html"
+ },
+ "142": {
+  "name": "Capture Starpops",
+  "type": 3,
+  "goals": {
+   "2": [
+    80
+   ]
+  },
+  "locations": [
+   78,
+   70,
+   80
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-starpops-black-gold-quest-21.html"
+ },
+ "144": {
+  "name": "Capture Melodee",
+  "type": 3,
+  "goals": {
+   "2": [
+    74
+   ]
+  },
+  "locations": [
+   70,
+   74
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-melodee-black-gold-quest-22.html"
+ },
+ "146": {
+  "name": "Capture Crabao",
+  "type": 3,
+  "goals": {
+   "2": [
+    38
+   ]
+  },
+  "locations": [
+   36,
+   34,
+   38
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-crabao-black-gold-quest-23.html"
+ },
+ "148": {
+  "name": "Capture Weeplet",
+  "type": 4,
+  "goals": {
+   "162": 1
+  },
+  "locations": [
+   54,
+   40,
+   42
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-weeplet-black-gold-quest-24.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/148"
+ },
+ "150": {
+  "name": "Capture Anee",
+  "type": 3,
+  "goals": {
+   "2": [
+    52
+   ]
+  },
+  "locations": [
+   38,
+   52
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-anee.html"
+ },
+ "152": {
+  "name": "Capture Boogaleef",
+  "type": 3,
+  "goals": {
+   "2": [
+    50
+   ]
+  },
+  "locations": [
+   44,
+   50
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-boogaleef-black-gold-quest-26.html"
+ },
+ "154": {
+  "name": "Capture Leviathan",
+  "type": 3,
+  "goals": {
+   "2": [
+    46
+   ]
+  },
+  "locations": [
+   46
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-leviathan-black-gold-quest-27.html"
+ },
+ "156": {
+  "name": "Capture Staryak",
+  "type": 3,
+  "goals": {
+   "2": [
+    32
+   ]
+  },
+  "locations": [
+   30,
+   32
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-staryak-black-gold-quest-28.html"
+ },
+ "158": {
+  "name": "Capture Booly",
+  "type": 3,
+  "goals": {
+   "2": [
+    70
+   ]
+  },
+  "locations": [
+   76,
+   70
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-booly-black-gold-quest-29.html"
+ },
+ "160": {
+  "name": "Capture Pudgy",
+  "type": 4,
+  "goals": {
+   "92": 1
+  },
+  "locations": [
+   28
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-pudgy-black-gold-quest-30.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/160"
+ },
+ "162": {
+  "name": "Capture Smok",
+  "type": 3,
+  "goals": {
+   "2": [
+    70
+   ]
+  },
+  "locations": [
+   74,
+   70
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-smok-black-gold-quest-31.html"
+ },
+ "164": {
+  "name": "Capture Peafyx",
+  "type": 3,
+  "goals": {
+   "2": [
+    70
+   ]
+  },
+  "locations": [
+   82,
+   70
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-peafyx-black-gold-quest-32.html"
+ },
+ "166": {
+  "name": "Capture Turtlenie",
+  "type": 3,
+  "goals": {
+   "2": [
+    70
+   ]
+  },
+  "locations": [
+   80,
+   70
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-turtlenie-black-gold-quest-33.html"
+ },
+ "168": {
+  "name": "Capture Yara",
+  "type": 3,
+  "goals": {
+   "2": [
+    34
+   ]
+  },
+  "locations": [
+   36,
+   40,
+   34
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-yara-black-gold-quest-34.html"
+ },
+ "170": {
+  "name": "Capture Twister",
+  "type": 3,
+  "goals": {
+   "2": [
+    52
+   ]
+  },
+  "locations": [
+   54,
+   52
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-twister-black-gold-quest-35.html"
+ },
+ "172": {
+  "name": "Capture Eefree",
+  "type": 4,
+  "goals": {
+   "24": 1
+  },
+  "locations": [
+   50
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-eefree-black-gold-quest-36.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/172"
+ },
+ "174": {
+  "name": "Capture Vuvu",
+  "type": 3,
+  "goals": {
+   "2": [
+    60
+   ]
+  },
+  "locations": [
+   58,
+   60
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-vuvu-black-gold-quest-37.html"
+ },
+ "176": {
+  "name": "Capture Zomoo",
+  "type": 3,
+  "goals": {
+   "2": [
+    64
+   ]
+  },
+  "locations": [
+   58,
+   64
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-zomoo-black-gold-quest-38.html"
+ },
+ "178": {
+  "name": "Capture Hakka",
+  "type": 3,
+  "goals": {
+   "2": [
+    62
+   ]
+  },
+  "locations": [
+   62
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-hakka-black-gold-quest-39.html"
+ },
+ "180": {
+  "name": "Capture Yugure",
+  "type": 3,
+  "goals": {
+   "2": [
+    64
+   ]
+  },
+  "locations": [
+   64
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-yugure-black-gold-quest-40.html"
+ },
+ "182": {
+  "name": "Capture Willo",
+  "type": 3,
+  "goals": {
+   "2": [
+    90
+   ]
+  },
+  "locations": [
+   86,
+   90
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-willo-black-gold-quest-41.html"
+ },
+ "184": {
+  "name": "Capture Jor",
+  "type": 4,
+  "goals": {
+   "154": 1
+  },
+  "locations": [
+   90
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-jor-black-gold-quest-42.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/184"
+ },
+ "186": {
+  "name": "Capture Cathulu",
+  "type": 3,
+  "goals": {
+   "2": [
+    88
+   ]
+  },
+  "locations": [
+   88
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-cathulu-black-gold-quest-43.html"
+ },
+ "190": {
+  "name": "Capture Woolf",
+  "type": 3,
+  "goals": {
+   "2": [
+    84
+   ]
+  },
+  "locations": [
+   84
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-woolf-black-gold-quest-45.html"
+ },
+ "192": {
+  "name": "Capture Marcuu",
+  "type": 3,
+  "goals": {
+   "4": [
+    104
+   ]
+  },
+  "locations": [
+   98,
+   100,
+   104
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-marcuu-black-gold-quest-46.html"
+ },
+ "194": {
+  "name": "Capture Chanho",
+  "type": 3,
+  "goals": {
+   "4": [
+    104
+   ]
+  },
+  "locations": [
+   100,
+   104
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-chanho-black-gold-quest-47.html"
+ },
+ "196": {
+  "name": "Capture Zeppelin",
+  "type": 4,
+  "goals": {
+   "160": 1
+  },
+  "locations": [
+   98,
+   100,
+   102
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-zeppelin-black-gold-quest-48.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/196"
+ },
+ "198": {
+  "name": "Capture Lira",
+  "type": 3,
+  "goals": {
+   "4": [
+    98
+   ]
+  },
+  "locations": [
+   102,
+   98
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-lira-black-gold-quest-49.html"
+ },
+ "200": {
+  "name": "Capture Blix",
+  "type": 3,
+  "goals": {
+   "4": [
+    114
+   ]
+  },
+  "locations": [
+   106,
+   108,
+   114
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-blix-black-gold-quest-50.html"
+ },
+ "202": {
+  "name": "Capture Weero",
+  "type": 3,
+  "goals": {
+   "4": [
+    112
+   ]
+  },
+  "locations": [
+   108,
+   110,
+   112
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-weero-black-gold-quest-51.html"
+ },
+ "204": {
+  "name": "Capture Unitaur",
+  "type": 3,
+  "goals": {
+   "4": [
+    116
+   ]
+  },
+  "locations": [
+   112,
+   114,
+   116
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-unitaur-black-gold-quest-52.html"
+ },
+ "206": {
+  "name": "Capture Ikki",
+  "type": 3,
+  "goals": {
+   "4": [
+    108
+   ]
+  },
+  "locations": [
+   116,
+   108
+  ],
+  "reward": {},
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-ikki-capture-black-gold-quest.html"
+ },
+ "208": {
+  "name": "Capture Cactoo",
+  "type": 4,
+  "goals": {
+   "70": 1
+  },
+  "locations": [
+   114
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/capture-cactoo-black-gold-quest-54.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/208"
+ },
+ "210": {
+  "name": "Capture Mars",
+  "type": 3,
+  "goals": {
+   "4": [
+    126
+   ]
+  },
+  "locations": [
+   118,
+   126
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "212": {
+  "name": "Capture Jag",
+  "type": 3,
+  "goals": {
+   "4": [
+    124
+   ]
+  },
+  "locations": [
+   120,
+   124
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "214": {
+  "name": "Capture Pengoo",
+  "type": 3,
+  "goals": {
+   "4": [
+    120
+   ]
+  },
+  "locations": [
+   120
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "216": {
+  "name": "Capture Syrene",
+  "type": 3,
+  "goals": {
+   "4": [
+    164
+   ]
+  },
+  "locations": [
+   126,
+   164
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "218": {
+  "name": "Capture Roarstache",
+  "type": 3,
+  "goals": {
+   "4": [
+    156
+   ]
+  },
+  "locations": [
+   132,
+   156
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "220": {
+  "name": "Capture Crabone",
+  "type": 4,
+  "goals": {
+   "14": 1
+  },
+  "locations": [
+   132,
+   146
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/220"
+ },
+ "222": {
+  "name": "Capture Buffant",
+  "type": 3,
+  "goals": {
+   "4": [
+    150
+   ]
+  },
+  "locations": [
+   148,
+   150
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "224": {
+  "name": "Capture Knightaur",
+  "type": 3,
+  "goals": {
+   "4": [
+    154
+   ]
+  },
+  "locations": [
+   144,
+   148,
+   154
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "226": {
+  "name": "Capture Radiojack",
+  "type": 3,
+  "goals": {
+   "4": [
+    146
+   ]
+  },
+  "locations": [
+   146
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "228": {
+  "name": "Capture Nightmare",
+  "type": 3,
+  "goals": {
+   "4": [
+    140
+   ]
+  },
+  "locations": [
+   134,
+   140
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "230": {
+  "name": "Capture Titus",
+  "type": 3,
+  "goals": {
+   "4": [
+    136
+   ]
+  },
+  "locations": [
+   138,
+   136
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "232": {
+  "name": "Capture Alejandro",
+  "type": 4,
+  "goals": {
+   "184": 1
+  },
+  "locations": [
+   138
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/232"
+ },
+ "234": {
+  "name": "Capture Sweetish",
+  "type": 3,
+  "goals": {
+   "4": [
+    152
+   ]
+  },
+  "locations": [
+   152
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "236": {
+  "name": "Capture Orbz",
+  "type": 3,
+  "goals": {
+   "4": [
+    168
+   ]
+  },
+  "locations": [
+   156,
+   168
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "238": {
+  "name": "Capture Tiano",
+  "type": 3,
+  "goals": {
+   "4": [
+    140
+   ]
+  },
+  "locations": [
+   138,
+   140
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "240": {
+  "name": "Capture Skuzy",
+  "type": 3,
+  "goals": {
+   "4": [
+    160
+   ]
+  },
+  "locations": [
+   158,
+   160
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "242": {
+  "name": "Capture Umbranine",
+  "type": 3,
+  "goals": {
+   "4": [
+    164
+   ]
+  },
+  "locations": [
+   160,
+   164
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "244": {
+  "name": "Capture Zeit",
+  "type": 4,
+  "goals": {
+   "142": 1
+  },
+  "locations": [
+   162
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 4
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/244"
+ },
+ "246": {
+  "name": "Capture Tippy",
+  "type": 3,
+  "goals": {
+   "4": [
+    188
+   ]
+  },
+  "locations": [
+   170,
+   174,
+   188
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "248": {
+  "name": "Capture Tauron",
+  "type": 3,
+  "goals": {
+   "4": [
+    176
+   ]
+  },
+  "locations": [
+   172,
+   170,
+   176
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "250": {
+  "name": "Capture Black Gold",
+  "type": 4,
+  "goals": {
+   "252": 1
+  },
+  "locations": [
+   142
+  ],
+  "reward": {
+   "i": {
+    "1576": 3
+   },
+   "c": 10
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/250"
+ },
+ "252": {
+  "name": "Investigate the Rainbow",
+  "type": 5,
+  "goals": {
+   "2": [
+    18
+   ]
+  },
+  "locations": [
+   18
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/investigate-rainbow.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/252"
+ },
+ "254": {
+  "name": "Catch a Clovey",
+  "type": 4,
+  "goals": {
+   "254": 1
+  },
+  "locations": [
+   14
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": true,
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/catch-clovey.html",
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/254"
+ },
+ "266": {
+  "name": "Capture Devibun",
+  "type": 4,
+  "goals": {
+   "272": 1
+  },
+  "locations": [
+   14
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   },
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/266"
+ },
+ "270": {
+  "name": "Capture a Jackalope",
+  "type": 4,
+  "goals": {
+   "274": 1
+  },
+  "locations": [
+   26
+  ],
+  "reward": {
+   "c": 4
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/270"
+ },
+ "272": {
+  "name": "Get Flowers from Victoria",
+  "type": 5,
+  "goals": {
+   "2": [
+    76
+   ]
+  },
+  "locations": [
+   76
+  ],
+  "reward": {
+   "i": {
+    "6": 3,
+    "4": 1
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/272"
+ },
+ "274": {
+  "name": "Talk to Poe",
+  "type": 3,
+  "goals": {
+   "2": [
+    60
+   ]
+  },
+  "locations": [
+   60
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/274"
+ },
+ "276": {
+  "name": "Beat those meddlesome Mogas",
+  "type": 5,
+  "goals": {
+   "2": [
+    62
+   ]
+  },
+  "locations": [
+   62
+  ],
+  "reward": {
+   "c": 3,
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/276"
+ },
+ "278": {
+  "name": "Capture Faust",
+  "type": 4,
+  "goals": {
+   "68": 1
+  },
+  "locations": [
+   68
+  ],
+  "reward": {
+   "c": 5,
+   "i": {
+    "6": 5
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/278"
+ },
+ "280": {
+  "name": "Beat Zodiac Rodeo",
+  "type": 5,
+  "goals": {
+   "6": [
+    192
+   ]
+  },
+  "locations": [
+   192
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/280"
+ },
+ "282": {
+  "name": "Capture Momo",
+  "type": 4,
+  "goals": {
+   "172": 1
+  },
+  "locations": [
+   192
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/282"
+ },
+ "284": {
+  "name": "Beat Orion's Chalice",
+  "type": 5,
+  "goals": {
+   "6": [
+    194
+   ]
+  },
+  "locations": [
+   194
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/284"
+ },
+ "286": {
+  "name": "Capture Ravenous",
+  "type": 4,
+  "goals": {
+   "294": 1
+  },
+  "locations": [
+   194
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/286"
+ },
+ "288": {
+  "name": "Beat Eye of Hades",
+  "type": 5,
+  "goals": {
+   "6": [
+    196
+   ]
+  },
+  "locations": [
+   196
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/288"
+ },
+ "290": {
+  "name": "Capture Dirge",
+  "type": 4,
+  "goals": {
+   "292": 1
+  },
+  "locations": [
+   196
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/290"
+ },
+ "292": {
+  "name": "Beat The Murderhorn",
+  "type": 5,
+  "goals": {
+   "6": [
+    198
+   ]
+  },
+  "locations": [
+   198
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/292"
+ },
+ "294": {
+  "name": "Capture Vangelis",
+  "type": 4,
+  "goals": {
+   "290": 1
+  },
+  "locations": [
+   198
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/294"
+ },
+ "296": {
+  "name": "Beat Boruff's Unpleasantry",
+  "type": 5,
+  "goals": {
+   "6": [
+    200
+   ]
+  },
+  "locations": [
+   200
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/296"
+ },
+ "298": {
+  "name": "Capture Kurogane",
+  "type": 4,
+  "goals": {
+   "308": 1
+  },
+  "locations": [
+   200
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/298"
+ },
+ "300": {
+  "name": "Beat The Atahualpa Strangler",
+  "type": 5,
+  "goals": {
+   "6": [
+    202
+   ]
+  },
+  "locations": [
+   202
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/300"
+ },
+ "302": {
+  "name": "Capture Firefox",
+  "type": 4,
+  "goals": {
+   "304": 1
+  },
+  "locations": [
+   202
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/302"
+ },
+ "304": {
+  "name": "Beat Corpsemaker Supreme",
+  "type": 5,
+  "goals": {
+   "6": [
+    204
+   ]
+  },
+  "locations": [
+   204
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/304"
+ },
+ "306": {
+  "name": "Capture Ant",
+  "type": 4,
+  "goals": {
+   "296": 1
+  },
+  "locations": [
+   204
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/306"
+ },
+ "308": {
+  "name": "Beat Daemon's Dojo",
+  "type": 5,
+  "goals": {
+   "6": [
+    206
+   ]
+  },
+  "locations": [
+   206
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/308"
+ },
+ "310": {
+  "name": "Capture Glowbug",
+  "type": 4,
+  "goals": {
+   "314": 1
+  },
+  "locations": [
+   206
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/310"
+ },
+ "312": {
+  "name": "Beat The Terrordome",
+  "type": 5,
+  "goals": {
+   "6": [
+    208
+   ]
+  },
+  "locations": [
+   208
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/312"
+ },
+ "320": {
+  "name": "Capture Bladewing",
+  "type": 4,
+  "goals": {
+   "320": 1
+  },
+  "locations": [],
+  "reward": {
+   "c": 4
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/320"
+ },
+ "322": {
+  "name": "TamerFest: Qualifying Round",
+  "type": 3,
+  "goals": {
+   "2": [
+    14
+   ]
+  },
+  "locations": [
+   14
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "326": {
+  "name": "TamerFest: Keleka the Wrecker",
+  "type": 3,
+  "goals": {
+   "2": [
+    46
+   ]
+  },
+  "locations": [
+   46
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "330": {
+  "name": "TamerFest: Flower Pit Fighter",
+  "type": 3,
+  "goals": {
+   "2": [
+    76
+   ]
+  },
+  "locations": [
+   76,
+   70
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "332": {
+  "name": "Tickets for Round 3",
+  "type": 3,
+  "goals": {
+   "2": [
+    60
+   ]
+  },
+  "locations": [
+   60
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "334": {
+  "name": "TamerFest: Poe's Throwdown",
+  "type": 3,
+  "goals": {
+   "2": [
+    60
+   ]
+  },
+  "locations": [
+   60
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "342": {
+  "name": "TamerFest: Jezabelle",
+  "type": 4,
+  "goals": {
+   "320": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "348": {
+  "name": "Tickets for Round 7",
+  "type": 4,
+  "goals": {
+   "320": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "354": {
+  "name": "Final Round: Nova's Knockout",
+  "type": 4,
+  "goals": {
+   "320": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "360": {
+  "name": "Valgore's Challenge",
+  "type": 1,
+  "goals": {
+   "460": 1,
+   "370": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "366": {
+  "name": "This Week's Evolutions",
+  "type": 1,
+  "goals": {
+   "164": 1,
+   "140": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "370": {
+  "name": "Turn Back Now",
+  "type": 3,
+  "goals": {
+   "2": [
+    26
+   ]
+  },
+  "locations": [
+   26
+  ],
+  "reward": {},
+  "blog": false,
+  "missing_stop": [
+   "Blackglow 1"
+  ]
+ },
+ "372": {
+  "name": "Tame Hanzo",
+  "type": 4,
+  "goals": {
+   "182": 1
+  },
+  "locations": [
+   188
+  ],
+  "reward": {
+   "c": 10
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/372"
+ },
+ "384": {
+  "name": "This Week's Evolutions",
+  "type": 1,
+  "goals": {
+   "136": 1,
+   "212": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "991": {
+  "name": "Save Keleka's Niece",
+  "type": 3,
+  "goals": {
+   "2": [
+    42
+   ]
+  },
+  "locations": [
+   42
+  ],
+  "reward": {
+   "i": {
+    "6": 2,
+    "4": 1
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/991"
+ },
+ "899": {
+  "name": "Fix Lyle's Brain",
+  "type": 3,
+  "goals": {
+   "2": [
+    22
+   ]
+  },
+  "locations": [
+   22
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/899"
+ },
+ "398": {
+  "name": "Capture Powerbear",
+  "type": 4,
+  "goals": {
+   "498": 1
+  },
+  "locations": [
+   60
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/398"
+ },
+ "400": {
+  "name": "Capture Vampiron",
+  "type": 4,
+  "goals": {
+   "386": 1
+  },
+  "locations": [
+   60
+  ],
+  "reward": {
+   "i": {
+    "6": 5
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/400"
+ },
+ "414": {
+  "name": "New Evolutions!",
+  "type": 1,
+  "goals": {
+   "570": 1,
+   "572": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "584": {
+  "name": "Visit the Mayor",
+  "type": 3,
+  "goals": {
+   "2": [
+    80
+   ]
+  },
+  "locations": [
+   80
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/584"
+ },
+ "566": {
+  "name": "Celestial Coats",
+  "type": 3,
+  "goals": {
+   "2": [
+    28
+   ]
+  },
+  "locations": [
+   28
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/566"
+ },
+ "570": {
+  "name": "Festival Trees",
+  "type": 3,
+  "goals": {
+   "2": [
+    90
+   ]
+  },
+  "locations": [
+   90
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/570"
+ },
+ "574": {
+  "name": "Festival Lights",
+  "type": 3,
+  "goals": {
+   "2": [
+    40
+   ]
+  },
+  "locations": [
+   40
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/574"
+ },
+ "596": {
+  "name": "Coldbear Returns",
+  "type": 3,
+  "goals": {
+   "8": [
+    220
+   ]
+  },
+  "locations": [
+   220
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "598": {
+  "name": "Deal with the Devil",
+  "type": 5,
+  "goals": {
+   "2": [
+    74
+   ]
+  },
+  "locations": [
+   74
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/598"
+ },
+ "602": {
+  "name": "Down in a Hole",
+  "type": 5,
+  "goals": {
+   "2": [
+    14
+   ]
+  },
+  "locations": [
+   14
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/602"
+ },
+ "604": {
+  "name": "Capture Arion",
+  "type": 4,
+  "goals": {
+   "634": 1
+  },
+  "locations": [
+   220
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/604"
+ },
+ "606": {
+  "name": "Regarding Your Brains",
+  "type": 5,
+  "goals": {
+   "2": [
+    58
+   ]
+  },
+  "locations": [
+   58
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/606"
+ },
+ "608": {
+  "name": "Capture Meka",
+  "type": 4,
+  "goals": {
+   "210": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/608"
+ },
+ "610": {
+  "name": "When You're Evil",
+  "type": 5,
+  "goals": {
+   "8": [
+    222
+   ]
+  },
+  "locations": [
+   222
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/610"
+ },
+ "612": {
+  "name": "Capture Bunyobomb",
+  "type": 4,
+  "goals": {
+   "630": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/612"
+ },
+ "614": {
+  "name": "Ninja Rascal",
+  "type": 4,
+  "goals": {
+   "182": 1
+  },
+  "locations": [
+   220
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/614"
+ },
+ "624": {
+  "name": "Forest Fire",
+  "type": 5,
+  "goals": {
+   "2": [
+    16
+   ]
+  },
+  "locations": [
+   16
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/624"
+ },
+ "626": {
+  "name": "Worth a Dam",
+  "type": 5,
+  "goals": {
+   "2": [
+    30
+   ]
+  },
+  "locations": [
+   30
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/626"
+ },
+ "628": {
+  "name": "Hot Dam",
+  "type": 5,
+  "goals": {
+   "2": [
+    70
+   ]
+  },
+  "locations": [
+   70
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/628"
+ },
+ "630": {
+  "name": "On the Loose",
+  "type": 1,
+  "goals": {
+   "730": 1,
+   "702": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "1576": 1
+   },
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/630"
+ },
+ "632": {
+  "name": "Capture Birdrodent",
+  "type": 4,
+  "goals": {
+   "616": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 5
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/632"
+ },
+ "636": {
+  "name": "Moss on a Dock",
+  "type": 3,
+  "goals": {
+   "2": [
+    44
+   ]
+  },
+  "locations": [
+   44
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/636"
+ },
+ "642": {
+  "name": "Capture Yoake",
+  "type": 4,
+  "goals": {
+   "20": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/642"
+ },
+ "646": {
+  "name": "Victoria's Posse",
+  "type": 3,
+  "goals": {
+   "2": [
+    72
+   ]
+  },
+  "locations": [
+   72
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/646"
+ },
+ "650": {
+  "name": "Cydonia Seance",
+  "type": 3,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "652": {
+  "name": "Gate Camper",
+  "type": 3,
+  "goals": {
+   "2": [
+    56
+   ]
+  },
+  "locations": [
+   56
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "654": {
+  "name": "Robot Ninjas",
+  "type": 5,
+  "goals": {
+   "2": [
+    56
+   ]
+  },
+  "locations": [
+   56
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "656": {
+  "name": "Stop! Thief!",
+  "type": 3,
+  "goals": {
+   "2": [
+    32
+   ]
+  },
+  "locations": [
+   32
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "658": {
+  "name": "Wild Blades Reprisal",
+  "type": 5,
+  "goals": {
+   "2": [
+    32
+   ]
+  },
+  "locations": [
+   32
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "660": {
+  "name": "Shady Dealings",
+  "type": 3,
+  "goals": {
+   "2": [
+    26
+   ]
+  },
+  "locations": [
+   26
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "662": {
+  "name": "Bushidon Unleashed",
+  "type": 5,
+  "goals": {
+   "8": [
+    224
+   ]
+  },
+  "locations": [
+   224
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "666": {
+  "name": "Test of Mettle",
+  "type": 5,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "668": {
+  "name": "Visit Lyle",
+  "type": 3,
+  "goals": {
+   "2": [
+    16
+   ]
+  },
+  "locations": [
+   16
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/668"
+ },
+ "672": {
+  "name": "Corgito Photo Shoot",
+  "type": 1,
+  "goals": {
+   "640": 1
+  },
+  "locations": [
+   28,
+   30
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/672"
+ },
+ "680": {
+  "name": "Niseag Photo Shoot",
+  "type": 1,
+  "goals": {
+   "760": 1
+  },
+  "locations": [
+   86,
+   88
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/680"
+ },
+ "682": {
+  "name": "Capture Clurich",
+  "type": 4,
+  "goals": {
+   "756": 1
+  },
+  "locations": [
+   72
+  ],
+  "reward": {
+   "i": {
+    "6": 5
+   },
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/682"
+ },
+ "684": {
+  "name": "Bruno's Recovery",
+  "type": 3,
+  "goals": {
+   "4": [
+    110
+   ]
+  },
+  "locations": [
+   110
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/684"
+ },
+ "686": {
+  "name": "Cemetery Dragon",
+  "type": 3,
+  "goals": {
+   "2": [
+    56
+   ]
+  },
+  "locations": [
+   56
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/686"
+ },
+ "688": {
+  "name": "Eater of the Dead",
+  "type": 4,
+  "goals": {
+   "750": 1
+  },
+  "locations": [
+   56
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/688"
+ },
+ "690": {
+  "name": "Sagelike Advice",
+  "type": 3,
+  "goals": {
+   "4": [
+    110
+   ]
+  },
+  "locations": [
+   110
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/690"
+ },
+ "692": {
+  "name": "Carry a Big Stick",
+  "type": 3,
+  "goals": {
+   "4": [
+    172
+   ]
+  },
+  "locations": [
+   172
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/692"
+ },
+ "694": {
+  "name": "A Fishing Line This Big",
+  "type": 3,
+  "goals": {
+   "4": [
+    156
+   ]
+  },
+  "locations": [
+   156
+  ],
+  "reward": {
+   "i": {
+    "2": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/694"
+ },
+ "696": {
+  "name": "Glowbug Bait",
+  "type": 4,
+  "goals": {
+   "314": 1
+  },
+  "locations": [
+   176
+  ],
+  "reward": {
+   "i": {
+    "6": 2,
+    "4": 1
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/696"
+ },
+ "698": {
+  "name": "The Tome of Nexodeus",
+  "type": 4,
+  "goals": {
+   "752": 1
+  },
+  "locations": [
+   178
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/698"
+ },
+ "702": {
+  "name": "Starseed Seer",
+  "type": 4,
+  "goals": {
+   "754": 1
+  },
+  "locations": [
+   166
+  ],
+  "reward": {
+   "i": {
+    "6": 5
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/702"
+ },
+ "708": {
+  "name": "Nine Heads or Tails",
+  "type": 4,
+  "goals": {
+   "712": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "710": {
+  "name": "Capture Manda",
+  "type": 4,
+  "goals": {
+   "712": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "714": {
+  "name": "Capture Norm",
+  "type": 4,
+  "goals": {
+   "718": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "716": {
+  "name": "Help Out Keleka",
+  "type": 3,
+  "goals": {
+   "4": [
+    118
+   ]
+  },
+  "locations": [
+   118
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "718": {
+  "name": "Save Stareaver",
+  "type": 4,
+  "goals": {
+   "316": 1
+  },
+  "locations": [
+   186
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "722": {
+  "name": "Save Yoake",
+  "type": 3,
+  "goals": {
+   "4": [
+    174
+   ]
+  },
+  "locations": [
+   174
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "724": {
+  "name": "Medusa Menagerie",
+  "type": 3,
+  "goals": {
+   "4": [
+    164
+   ]
+  },
+  "locations": [
+   164
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "726": {
+  "name": "Cobra Fugitive",
+  "type": 3,
+  "goals": {
+   "4": [
+    122
+   ]
+  },
+  "locations": [
+   122
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "728": {
+  "name": "Snake Lady Reprise",
+  "type": 3,
+  "goals": {
+   "4": [
+    122
+   ]
+  },
+  "locations": [
+   122
+  ],
+  "reward": {},
+  "blog": false
+ },
+ "734": {
+  "name": "Walking Eggshells",
+  "type": 1,
+  "goals": {
+   "722": 1,
+   "720": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "4": 2
+   },
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/734"
+ },
+ "736": {
+  "name": "Battle for Spring",
+  "type": 5,
+  "goals": {
+   "2": [
+    70,
+    72,
+    74,
+    76
+   ]
+  },
+  "locations": [
+   70,
+   72,
+   74,
+   76
+  ],
+  "reward": {
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/736"
+ },
+ "738": {
+  "name": "Capture Blumpty",
+  "type": 4,
+  "goals": {
+   "720": 1
+  },
+  "locations": [],
+  "reward": {},
+  "blog": false
+ },
+ "742": {
+  "name": "The Bloodfin Pirates",
+  "type": 3,
+  "goals": {
+   "2": [
+    60
+   ]
+  },
+  "locations": [
+   60
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/742"
+ },
+ "744": {
+  "name": "Hammer Time",
+  "type": 5,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/744"
+ },
+ "746": {
+  "name": "Dehydration",
+  "type": 5,
+  "goals": {
+   "2": [
+    58
+   ]
+  },
+  "locations": [
+   58
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/746"
+ },
+ "748": {
+  "name": "A Bottle of Chum",
+  "type": 5,
+  "goals": {
+   "2": [
+    14
+   ]
+  },
+  "locations": [
+   14
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/748"
+ },
+ "750": {
+  "name": "Five Heads Are Never Lonely",
+  "type": 4,
+  "goals": {
+   "358": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 4
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/750"
+ },
+ "752": {
+  "name": "First Among Piers",
+  "type": 3,
+  "goals": {
+   "2": [
+    46
+   ]
+  },
+  "locations": [
+   46
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/752"
+ },
+ "754": {
+  "name": "Wailing on Whales",
+  "type": 1,
+  "goals": {
+   "258": 5
+  },
+  "locations": [
+   44
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/754"
+ },
+ "756": {
+  "name": "King of Whales",
+  "type": 5,
+  "goals": {
+   "2": [
+    12
+   ]
+  },
+  "locations": [
+   12
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/756"
+ },
+ "758": {
+  "name": "Rumble on the Docks",
+  "type": 5,
+  "goals": {
+   "2": [
+    44
+   ]
+  },
+  "locations": [
+   44
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/758"
+ },
+ "760": {
+  "name": "Gin and Soda",
+  "type": 4,
+  "goals": {
+   "576": 1
+  },
+  "locations": [
+   220
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/760"
+ },
+ "762": {
+  "name": "Deep Blue Waters",
+  "type": 3,
+  "goals": {
+   "2": [
+    84
+   ]
+  },
+  "locations": [
+   84
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/762"
+ },
+ "764": {
+  "name": "Rumbeard and Posse",
+  "type": 5,
+  "goals": {
+   "2": [
+    86
+   ]
+  },
+  "locations": [
+   86
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/764"
+ },
+ "766": {
+  "name": "Big Fish",
+  "type": 5,
+  "goals": {
+   "2": [
+    90
+   ]
+  },
+  "locations": [
+   90
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/766"
+ },
+ "768": {
+  "name": "Capture Fishleg",
+  "type": 4,
+  "goals": {
+   "312": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 4
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/768"
+ },
+ "780": {
+  "name": "Awakening",
+  "type": 3,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/780"
+ },
+ "784": {
+  "name": "Hold the Castle",
+  "type": 5,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/784"
+ },
+ "786": {
+  "name": "Bravely Run Away",
+  "type": 3,
+  "goals": {
+   "2": [
+    30
+   ]
+  },
+  "locations": [
+   30
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/786"
+ },
+ "788": {
+  "name": "Rescue Edgar",
+  "type": 4,
+  "goals": {
+   "288": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/788"
+ },
+ "794": {
+  "name": "Call in the Expert",
+  "type": 3,
+  "goals": {
+   "2": [
+    76
+   ]
+  },
+  "locations": [
+   76
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/794"
+ },
+ "796": {
+  "name": "Bait for a Devil",
+  "type": 4,
+  "goals": {
+   "482": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/796"
+ },
+ "798": {
+  "name": "Sowed with Evil",
+  "type": 5,
+  "goals": {
+   "2": [
+    76
+   ]
+  },
+  "locations": [
+   76
+  ],
+  "reward": {
+   "i": {
+    "6": 4
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/798"
+ },
+ "802": {
+  "name": "Capture the Compass",
+  "type": 4,
+  "goals": {
+   "394": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 4
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/802"
+ },
+ "808": {
+  "name": "They Fight As One",
+  "type": 1,
+  "goals": {
+   "782": 1,
+   "778": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "1576": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/808"
+ },
+ "90": {
+  "name": "Find Sandman",
+  "type": 3,
+  "goals": {
+   "4": [
+    102
+   ]
+  },
+  "locations": [
+   102
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/90"
+ },
+ "314": {
+  "name": "Capture Argos",
+  "type": 4,
+  "goals": {
+   "298": 1
+  },
+  "locations": [
+   208
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/314"
+ },
+ "318": {
+  "name": "Capture Scud",
+  "type": 4,
+  "goals": {
+   "318": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/318"
+ },
+ "368": {
+  "name": "Defeat the Wild Blades",
+  "type": 5,
+  "goals": {
+   "8": [
+    230
+   ]
+  },
+  "locations": [
+   230
+  ],
+  "reward": {
+   "i": {
+    "6": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/368"
+ },
+ "386": {
+  "name": "Victoria's Gift",
+  "type": 3,
+  "goals": {
+   "2": [
+    60
+   ]
+  },
+  "locations": [
+   60
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/386"
+ },
+ "388": {
+  "name": "Victoria's Ambush",
+  "type": 5,
+  "goals": {
+   "2": [
+    60
+   ]
+  },
+  "locations": [
+   60
+  ],
+  "reward": {
+   "i": {
+    "4": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/388"
+ },
+ "568": {
+  "name": "Find the Wool",
+  "type": 4,
+  "goals": {
+   "224": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "1576": 1
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/568"
+ },
+ "572": {
+  "name": "Find the Trees",
+  "type": 3,
+  "goals": {
+   "2": [
+    8
+   ]
+  },
+  "locations": [
+   8
+  ],
+  "reward": {
+   "i": {
+    "4": 1
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/572"
+ },
+ "576": {
+  "name": "Capture a Yeti",
+  "type": 4,
+  "goals": {
+   "690": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "1576": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/576"
+ },
+ "578": {
+  "name": "The Yeti Pack",
+  "type": 5,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {
+   "c": 2
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/578"
+ },
+ "580": {
+  "name": "Find the Mayor",
+  "type": 3,
+  "goals": {
+   "2": [
+    64
+   ]
+  },
+  "locations": [
+   64
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/580"
+ },
+ "582": {
+  "name": "The Cryptographer",
+  "type": 5,
+  "goals": {
+   "2": [
+    64
+   ]
+  },
+  "locations": [
+   64
+  ],
+  "reward": {
+   "c": 5
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/582"
+ },
+ "634": {
+  "name": "Hair of a Huey",
+  "type": 1,
+  "goals": {
+   "28": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/634"
+ },
+ "638": {
+  "name": "Smok's Claw",
+  "type": 1,
+  "goals": {
+   "42": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/638"
+ },
+ "640": {
+  "name": "Gravestone Grass",
+  "type": 3,
+  "goals": {
+   "2": [
+    58
+   ]
+  },
+  "locations": [
+   58
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/640"
+ },
+ "644": {
+  "name": "Brick of Cydonia",
+  "type": 3,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/644"
+ },
+ "648": {
+  "name": "Victoria's Dragon",
+  "type": 5,
+  "goals": {
+   "2": [
+    72
+   ]
+  },
+  "locations": [
+   72
+  ],
+  "reward": {
+   "i": {
+    "1576": 1
+   },
+   "c": 3
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/648"
+ },
+ "670": {
+  "name": "Clurich Photo Shoot",
+  "type": 1,
+  "goals": {
+   "756": 1
+  },
+  "locations": [
+   72,
+   74,
+   76
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/670"
+ },
+ "674": {
+  "name": "Gin Photo Shoot",
+  "type": 1,
+  "goals": {
+   "576": 1
+  },
+  "locations": [
+   14,
+   12
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/674"
+ },
+ "676": {
+  "name": "Giraffin Photo Shoot",
+  "type": 1,
+  "goals": {
+   "642": 1
+  },
+  "locations": [
+   32
+  ],
+  "reward": {
+   "i": {
+    "6": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/676"
+ },
+ "678": {
+  "name": "Darrig Photo Shoot",
+  "type": 1,
+  "goals": {
+   "758": 1
+  },
+  "locations": [
+   70,
+   78
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/678"
+ },
+ "700": {
+  "name": "Lore of the Otter Tribe",
+  "type": 3,
+  "goals": {
+   "4": [
+    110
+   ]
+  },
+  "locations": [
+   110
+  ],
+  "reward": {
+   "i": {
+    "4": 2
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/700"
+ },
+ "704": {
+  "name": "Medicine for Bruno",
+  "type": 3,
+  "goals": {
+   "4": [
+    188
+   ]
+  },
+  "locations": [
+   188
+  ],
+  "reward": {
+   "i": {
+    "6": 2,
+    "4": 1
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/704"
+ },
+ "730": {
+  "name": "Creepy Rabbits",
+  "type": 1,
+  "goals": {
+   "272": 5
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/730"
+ },
+ "782": {
+  "name": "Spooking a Specter",
+  "type": 5,
+  "goals": {
+   "2": [
+    66
+   ]
+  },
+  "locations": [
+   66
+  ],
+  "reward": {
+   "i": {
+    "6": 3
+   }
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/782"
+ },
+ "806": {
+  "name": "See Gondula Run",
+  "type": 4,
+  "goals": {
+   "778": 1
+  },
+  "locations": [],
+  "reward": {
+   "i": {
+    "6": 4
+   },
+   "c": 1
+  },
+  "blog": false,
+  "mgcc": "https://monstergalaxy.cc/wiki/quests/806"
+ }
+}

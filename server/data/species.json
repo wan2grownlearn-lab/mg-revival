@@ -1,0 +1,1114 @@
+{
+ "140": {
+  "name": "Alyx",
+  "zodiac": 10,
+  "starter": false
+ },
+ "242": {
+  "name": "Blix",
+  "zodiac": 6,
+  "starter": true
+ },
+ "46": {
+  "name": "Cathlulu",
+  "zodiac": 24,
+  "starter": false
+ },
+ "164": {
+  "name": "Anee",
+  "zodiac": 24,
+  "rarity": 2,
+  "archetype": 2,
+  "starter": false
+ },
+ "216": {
+  "name": "Barnetta",
+  "zodiac": 12,
+  "rarity": 1,
+  "starter": false
+ },
+ "252": {
+  "name": "Black Gold",
+  "zodiac": 20,
+  "rarity": 7,
+  "archetype": 1,
+  "attack_stars": 5,
+  "defense_stars": 3,
+  "starter": false
+ },
+ "174": {
+  "name": "A.C.",
+  "zodiac": 18,
+  "rarity": 2,
+  "starter": false
+ },
+ "208": {
+  "name": "Burger",
+  "zodiac": 4,
+  "starter": false
+ },
+ "80": {
+  "name": "Brineep",
+  "zodiac": 2,
+  "rarity": 4,
+  "archetype": 2,
+  "attack_stars": 1,
+  "defense_stars": 3,
+  "starter": false
+ },
+ "278": {
+  "name": "Beaster",
+  "zodiac": 12,
+  "starter": false
+ },
+ "64": {
+  "name": "Booly",
+  "zodiac": 4,
+  "starter": false
+ },
+ "226": {
+  "name": "Azurel",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 2,
+  "starter": false
+ },
+ "270": {
+  "name": "Bamf",
+  "zodiac": 16,
+  "rarity": 6,
+  "starter": false
+ },
+ "320": {
+  "name": "Bladewing",
+  "zodiac": 14,
+  "starter": false
+ },
+ "444": {
+  "name": "Axeberry",
+  "zodiac": 12,
+  "rarity": 5,
+  "starter": false
+ },
+ "70": {
+  "name": "Cactoo",
+  "zodiac": 12,
+  "rarity": 6,
+  "archetype": 2,
+  "starter": false
+ },
+ "284": {
+  "name": "Bandito",
+  "zodiac": 8,
+  "starter": false
+ },
+ "336": {
+  "name": "Boxer",
+  "zodiac": 4,
+  "starter": false
+ },
+ "138": {
+  "name": "Chanho",
+  "zodiac": 10,
+  "starter": false
+ },
+ "126": {
+  "name": "Boogaleef",
+  "starter": false
+ },
+ "564": {
+  "name": "Albion",
+  "zodiac": 16,
+  "rarity": 4,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "570": {
+  "name": "Brolo",
+  "zodiac": 16,
+  "rarity": 3,
+  "starter": false
+ },
+ "704": {
+  "name": "Ariesthor",
+  "zodiac": 2,
+  "rarity": 4,
+  "archetype": 1,
+  "starter": false
+ },
+ "500": {
+  "name": "Alleaux",
+  "zodiac": 10,
+  "rarity": 4,
+  "starter": false
+ },
+ "748": {
+  "name": "Bushidon",
+  "zodiac": 4,
+  "rarity": 8,
+  "archetype": 3,
+  "starter": false
+ },
+ "184": {
+  "name": "Alejandro",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 3,
+  "starter": false
+ },
+ "412": {
+  "name": "Blackfang",
+  "zodiac": 12,
+  "rarity": 4,
+  "archetype": 1,
+  "starter": false
+ },
+ "512": {
+  "name": "Ariadne",
+  "zodiac": 8,
+  "rarity": 7,
+  "starter": false
+ },
+ "470": {
+  "name": "Anini (Moga)",
+  "zodiac": 24,
+  "rarity": 4,
+  "starter": false
+ },
+ "52": {
+  "name": "Chuuchilla",
+  "zodiac": 18,
+  "rarity": 3,
+  "starter": true
+ },
+ "100": {
+  "name": "Crabao",
+  "zodiac": 8,
+  "rarity": 1,
+  "archetype": 2,
+  "starter": false
+ },
+ "258": {
+  "name": "Gnarwhale",
+  "zodiac": 24,
+  "rarity": 4,
+  "starter": false
+ },
+ "26": {
+  "name": "Gogh",
+  "zodiac": 6,
+  "rarity": 3,
+  "archetype": 2,
+  "starter": true
+ },
+ "132": {
+  "name": "Diabao",
+  "zodiac": 6,
+  "rarity": 7,
+  "starter": false
+ },
+ "152": {
+  "name": "Colibri",
+  "zodiac": 14,
+  "rarity": 2,
+  "starter": false
+ },
+ "2": {
+  "name": "Chiberus",
+  "zodiac": 2,
+  "rarity": 3,
+  "archetype": 3,
+  "attack_stars": 2,
+  "defense_stars": 2,
+  "starter": true
+ },
+ "272": {
+  "name": "Devibun",
+  "zodiac": 10,
+  "starter": false
+ },
+ "282": {
+  "name": "Friedrich",
+  "starter": false
+ },
+ "254": {
+  "name": "Clovey",
+  "zodiac": 24,
+  "rarity": 1,
+  "starter": false
+ },
+ "180": {
+  "name": "Dinho",
+  "zodiac": 18,
+  "starter": false
+ },
+ "384": {
+  "name": "Eon",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack_stars": 3,
+  "defense_stars": 3,
+  "starter": false
+ },
+ "370": {
+  "name": "Flam",
+  "zodiac": 14,
+  "starter": false
+ },
+ "458": {
+  "name": "Dead Heat",
+  "zodiac": 2,
+  "rarity": 7,
+  "archetype": 3,
+  "attack_stars": 4,
+  "defense_stars": 4,
+  "starter": false
+ },
+ "360": {
+  "name": "Chuuzilla",
+  "zodiac": 18,
+  "starter": false
+ },
+ "14": {
+  "name": "Crabone",
+  "zodiac": 8,
+  "starter": false
+ },
+ "374": {
+  "name": "Chell",
+  "zodiac": 10,
+  "starter": false
+ },
+ "456": {
+  "name": "Frostfang",
+  "zodiac": 6,
+  "starter": false
+ },
+ "288": {
+  "name": "Edgar",
+  "zodiac": 6,
+  "rarity": 1,
+  "archetype": 3,
+  "attack_stars": 0,
+  "starter": false
+ },
+ "382": {
+  "name": "Darcy",
+  "zodiac": 24,
+  "starter": false
+ },
+ "354": {
+  "name": "Goatsabee",
+  "zodiac": 6,
+  "starter": false
+ },
+ "558": {
+  "name": "Gnarknight",
+  "zodiac": 24,
+  "starter": false
+ },
+ "380": {
+  "name": "Garuda",
+  "zodiac": 2,
+  "rarity": 5,
+  "starter": false
+ },
+ "708": {
+  "name": "Cobragon",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "744": {
+  "name": "Chidi",
+  "zodiac": 24,
+  "starter": false
+ },
+ "322": {
+  "name": "Dewdevil",
+  "zodiac": 22,
+  "rarity": 7,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "24": {
+  "name": "Eefree",
+  "zodiac": 20,
+  "starter": true
+ },
+ "478": {
+  "name": "Crystagon",
+  "zodiac": 10,
+  "rarity": 7,
+  "archetype": 2,
+  "attack_stars": 3,
+  "defense_stars": 5,
+  "starter": false
+ },
+ "130": {
+  "name": "Electrotter",
+  "zodiac": 6,
+  "rarity": 4,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "304": {
+  "name": "Firefox",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 1,
+  "starter": false
+ },
+ "68": {
+  "name": "Faust (Moga)",
+  "zodiac": 12,
+  "rarity": 3,
+  "archetype": 3,
+  "starter": true
+ },
+ "6": {
+  "name": "Ibex",
+  "zodiac": 2,
+  "rarity": 3,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": true
+ },
+ "38": {
+  "name": "Lira",
+  "zodiac": 14,
+  "starter": true
+ },
+ "54": {
+  "name": "Knightaur",
+  "zodiac": 18,
+  "starter": true
+ },
+ "48": {
+  "name": "Leviathan",
+  "zodiac": 24,
+  "rarity": 3,
+  "starter": false
+ },
+ "166": {
+  "name": "Jag",
+  "zodiac": 24,
+  "starter": false
+ },
+ "116": {
+  "name": "Lambo",
+  "rarity": 0,
+  "starter": false
+ },
+ "182": {
+  "name": "Hanzo",
+  "zodiac": 18,
+  "rarity": 7,
+  "archetype": 1,
+  "attack_stars": 5,
+  "defense_stars": 3,
+  "starter": false
+ },
+ "154": {
+  "name": "Jor",
+  "zodiac": 14,
+  "starter": false
+ },
+ "248": {
+  "name": "Lepus",
+  "zodiac": 20,
+  "starter": false
+ },
+ "28": {
+  "name": "Huey",
+  "zodiac": 6,
+  "rarity": 3,
+  "archetype": 3,
+  "attack_stars": 2,
+  "defense_stars": 2,
+  "starter": false
+ },
+ "72": {
+  "name": "Leif",
+  "zodiac": 12,
+  "rarity": 3,
+  "starter": false
+ },
+ "8": {
+  "name": "Ikki",
+  "zodiac": 22,
+  "rarity": 3,
+  "archetype": 3,
+  "starter": true
+ },
+ "238": {
+  "name": "Icevia",
+  "zodiac": 16,
+  "rarity": 5,
+  "starter": false
+ },
+ "274": {
+  "name": "Jackalope",
+  "zodiac": 10,
+  "rarity": 6,
+  "starter": false
+ },
+ "200": {
+  "name": "Golerph",
+  "zodiac": 4,
+  "rarity": 3,
+  "archetype": 2,
+  "starter": false
+ },
+ "148": {
+  "name": "Leon",
+  "zodiac": 10,
+  "starter": false
+ },
+ "84": {
+  "name": "Lumo",
+  "zodiac": 2,
+  "rarity": 6,
+  "archetype": 2,
+  "attack_stars": 2,
+  "defense_stars": 4,
+  "starter": false
+ },
+ "230": {
+  "name": "Gryph",
+  "zodiac": 10,
+  "starter": false
+ },
+ "286": {
+  "name": "Kittenstar",
+  "rarity": 4,
+  "archetype": 1,
+  "starter": false
+ },
+ "554": {
+  "name": "Gravedigger",
+  "zodiac": 12,
+  "rarity": 8,
+  "archetype": 3,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "44": {
+  "name": "Mars",
+  "zodiac": 24,
+  "starter": false
+ },
+ "266": {
+  "name": "Martini",
+  "zodiac": 24,
+  "starter": false
+ },
+ "102": {
+  "name": "Hammerdog",
+  "starter": false
+ },
+ "682": {
+  "name": "Kysebok",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 3,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "324": {
+  "name": "Mantra",
+  "zodiac": 8,
+  "rarity": 3,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "176": {
+  "name": "Marcuu",
+  "zodiac": 18,
+  "rarity": 3,
+  "archetype": 3,
+  "starter": false
+ },
+ "684": {
+  "name": "Korozinu",
+  "zodiac": 14,
+  "rarity": 6,
+  "starter": false
+ },
+ "406": {
+  "name": "Hell Mongrel",
+  "zodiac": 4,
+  "rarity": 4,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "350": {
+  "name": "Juggernaut",
+  "zodiac": 4,
+  "rarity": 6,
+  "archetype": 2,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "738": {
+  "name": "Heartbreaker",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 3,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "736": {
+  "name": "Heartache",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 3,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "390": {
+  "name": "Jet",
+  "zodiac": 4,
+  "rarity": 6,
+  "archetype": 1,
+  "starter": false
+ },
+ "188": {
+  "name": "Peascorp",
+  "zodiac": 16,
+  "starter": false
+ },
+ "88": {
+  "name": "Owlreed",
+  "zodiac": 22,
+  "rarity": 2,
+  "starter": false
+ },
+ "62": {
+  "name": "Peafyx",
+  "starter": true
+ },
+ "146": {
+  "name": "Messi",
+  "zodiac": 10,
+  "starter": false
+ },
+ "4": {
+  "name": "Mimple",
+  "zodiac": 2,
+  "archetype": 2,
+  "starter": false
+ },
+ "234": {
+  "name": "Paul",
+  "zodiac": 24,
+  "rarity": 4,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "82": {
+  "name": "Munyu",
+  "zodiac": 2,
+  "archetype": 2,
+  "starter": false
+ },
+ "218": {
+  "name": "Nomy",
+  "zodiac": 12,
+  "starter": false
+ },
+ "190": {
+  "name": "Nar",
+  "zodiac": 16,
+  "starter": false
+ },
+ "114": {
+  "name": "Plasmians",
+  "zodiac": 20,
+  "rarity": 7,
+  "starter": false
+ },
+ "98": {
+  "name": "Peepee",
+  "zodiac": 22,
+  "starter": false
+ },
+ "280": {
+  "name": "Metal-ear",
+  "zodiac": 22,
+  "starter": false
+ },
+ "210": {
+  "name": "Meka",
+  "zodiac": 12,
+  "starter": true
+ },
+ "106": {
+  "name": "Orbz",
+  "zodiac": 8,
+  "rarity": 6,
+  "starter": false
+ },
+ "172": {
+  "name": "Momo",
+  "zodiac": 24,
+  "rarity": 7,
+  "starter": false
+ },
+ "50": {
+  "name": "Nightmare",
+  "zodiac": 22,
+  "starter": true
+ },
+ "90": {
+  "name": "Muninn",
+  "zodiac": 22,
+  "rarity": 1,
+  "archetype": 1,
+  "starter": false
+ },
+ "220": {
+  "name": "Melodee",
+  "zodiac": 12,
+  "rarity": 5,
+  "archetype": 3,
+  "starter": false
+ },
+ "342": {
+  "name": "Olerk",
+  "zodiac": 2,
+  "rarity": 3,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "716": {
+  "name": "Ninetails",
+  "zodiac": 8,
+  "rarity": 8,
+  "archetype": 3,
+  "attack_stars": 5,
+  "defense_stars": 5,
+  "starter": false
+ },
+ "400": {
+  "name": "North Kittenstar",
+  "rarity": 7,
+  "archetype": 2,
+  "attack_stars": 3,
+  "defense_stars": 5,
+  "starter": false
+ },
+ "488": {
+  "name": "Melchior",
+  "zodiac": 22,
+  "rarity": 5,
+  "archetype": 3,
+  "attack_stars": 3,
+  "defense_stars": 3,
+  "starter": false
+ },
+ "560": {
+  "name": "Minotaur",
+  "zodiac": 4,
+  "rarity": 4,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "566": {
+  "name": "Mimpi",
+  "zodiac": 16,
+  "rarity": 6,
+  "archetype": 3,
+  "starter": false
+ },
+ "32": {
+  "name": "Radiojack",
+  "zodiac": 10,
+  "rarity": 3,
+  "starter": true
+ },
+ "76": {
+  "name": "Spike",
+  "zodiac": 2,
+  "rarity": 7,
+  "archetype": 1,
+  "attack_stars": 5,
+  "defense_stars": 3,
+  "starter": false
+ },
+ "42": {
+  "name": "Smok",
+  "zodiac": 14,
+  "rarity": 3,
+  "starter": true
+ },
+ "58": {
+  "name": "Sno",
+  "zodiac": 16,
+  "starter": true
+ },
+ "212": {
+  "name": "Siri",
+  "starter": false
+ },
+ "194": {
+  "name": "Scorpius",
+  "zodiac": 16,
+  "starter": false
+ },
+ "16": {
+  "name": "Skuzy",
+  "zodiac": 8,
+  "starter": false
+ },
+ "12": {
+  "name": "Starpops",
+  "zodiac": 22,
+  "starter": true
+ },
+ "170": {
+  "name": "Shen",
+  "zodiac": 24,
+  "starter": false
+ },
+ "256": {
+  "name": "Rainburn",
+  "zodiac": 2,
+  "rarity": 7,
+  "archetype": 1,
+  "attack_stars": 4,
+  "defense_stars": 2,
+  "starter": false
+ },
+ "18": {
+  "name": "Pwee",
+  "zodiac": 8,
+  "starter": true
+ },
+ "318": {
+  "name": "Scud",
+  "zodiac": 22,
+  "starter": false
+ },
+ "268": {
+  "name": "Sandburrow",
+  "zodiac": 2,
+  "archetype": 2,
+  "starter": false
+ },
+ "92": {
+  "name": "Pudgy",
+  "zodiac": 22,
+  "starter": false
+ },
+ "144": {
+  "name": "Roarstache",
+  "zodiac": 10,
+  "starter": false
+ },
+ "530": {
+  "name": "Shadowstrike",
+  "zodiac": 14,
+  "rarity": 8,
+  "starter": false
+ },
+ "550": {
+  "name": "Pulpo",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "276": {
+  "name": "Prototype Zero",
+  "zodiac": 18,
+  "starter": false
+ },
+ "508": {
+  "name": "Saphirz",
+  "zodiac": 24,
+  "starter": false
+ },
+ "498": {
+  "name": "Powerbear",
+  "starter": false
+ },
+ "264": {
+  "name": "Southpaw",
+  "starter": false
+ },
+ "462": {
+  "name": "Ronal",
+  "zodiac": 12,
+  "starter": false
+ },
+ "394": {
+  "name": "Seidh",
+  "zodiac": 14,
+  "rarity": 6,
+  "archetype": 2,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "502": {
+  "name": "Sheriff",
+  "zodiac": 2,
+  "rarity": 4,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "348": {
+  "name": "Shadowstar",
+  "zodiac": 22,
+  "rarity": 4,
+  "archetype": 1,
+  "starter": false
+ },
+ "36": {
+  "name": "Titus",
+  "zodiac": 10,
+  "starter": true
+ },
+ "108": {
+  "name": "Tenpac",
+  "zodiac": 8,
+  "rarity": 4,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "34": {
+  "name": "Umbranine",
+  "zodiac": 10,
+  "rarity": 3,
+  "starter": true
+ },
+ "128": {
+  "name": "Wasabee",
+  "zodiac": 6,
+  "starter": false
+ },
+ "74": {
+  "name": "Vuvu",
+  "zodiac": 2,
+  "rarity": 1,
+  "archetype": 3,
+  "attack_stars": 1,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "250": {
+  "name": "War Lepus",
+  "zodiac": 14,
+  "rarity": 6,
+  "starter": false
+ },
+ "222": {
+  "name": "Tama",
+  "zodiac": 12,
+  "starter": false
+ },
+ "232": {
+  "name": "Winja",
+  "zodiac": 14,
+  "starter": false
+ },
+ "118": {
+  "name": "Teef",
+  "starter": false
+ },
+ "168": {
+  "name": "Syrene",
+  "zodiac": 24,
+  "rarity": 5,
+  "starter": false
+ },
+ "224": {
+  "name": "Woolf",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 1,
+  "attack_stars": 4,
+  "defense_stars": 2,
+  "starter": false
+ },
+ "214": {
+  "name": "Turtlenie",
+  "zodiac": 12,
+  "starter": false
+ },
+ "150": {
+  "name": "Willo",
+  "zodiac": 10,
+  "starter": false
+ },
+ "104": {
+  "name": "Yara",
+  "zodiac": 8,
+  "starter": false
+ },
+ "78": {
+  "name": "Twister",
+  "zodiac": 2,
+  "rarity": 3,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": false
+ },
+ "30": {
+  "name": "Tigon",
+  "zodiac": 6,
+  "rarity": 3,
+  "archetype": 1,
+  "attack_stars": 3,
+  "defense_stars": 1,
+  "starter": true
+ },
+ "236": {
+  "name": "Tiano",
+  "starter": false
+ },
+ "136": {
+  "name": "Sweetish",
+  "zodiac": 6,
+  "rarity": 5,
+  "archetype": 2,
+  "starter": false
+ },
+ "460": {
+  "name": "Valgore",
+  "zodiac": 18,
+  "rarity": 8,
+  "archetype": 3,
+  "attack_stars": 5,
+  "defense_stars": 5,
+  "starter": false
+ },
+ "618": {
+  "name": "Wyrm",
+  "starter": false
+ },
+ "112": {
+  "name": "Trolo",
+  "zodiac": 20,
+  "starter": false
+ },
+ "290": {
+  "name": "Vangelis",
+  "zodiac": 14,
+  "starter": false
+ },
+ "262": {
+  "name": "Vesper",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 3,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "368": {
+  "name": "Unigon",
+  "zodiac": 16,
+  "starter": false
+ },
+ "542": {
+  "name": "Thorn",
+  "zodiac": 16,
+  "rarity": 3,
+  "archetype": 1,
+  "starter": false
+ },
+ "178": {
+  "name": "Unitaur",
+  "zodiac": 18,
+  "rarity": 5,
+  "starter": false
+ },
+ "544": {
+  "name": "Toro",
+  "zodiac": 4,
+  "rarity": 3,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": false
+ },
+ "10": {
+  "name": "Yugure",
+  "zodiac": 22,
+  "rarity": 3,
+  "archetype": 1,
+  "starter": true
+ },
+ "160": {
+  "name": "Zeppelin",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 3,
+  "starter": false
+ },
+ "20": {
+  "name": "Yoake",
+  "zodiac": 20,
+  "rarity": 3,
+  "archetype": 1,
+  "attack_stars": 0,
+  "defense_stars": 0,
+  "starter": true
+ },
+ "142": {
+  "name": "Zeit",
+  "zodiac": 10,
+  "rarity": 6,
+  "archetype": 1,
+  "attack_stars": 4,
+  "defense_stars": 2,
+  "starter": false
+ },
+ "196": {
+  "name": "Zomoo",
+  "zodiac": 4,
+  "starter": false
+ },
+ "372": {
+  "name": "Yugel",
+  "zodiac": 14,
+  "rarity": 3,
+  "archetype": 2,
+  "starter": false
+ }
+}

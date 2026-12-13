@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Dev tool: full battle backgrounds (BG+MG+FG layers exported to static/bgexp/*.png by ffdec) next to the
+     map preview thumbnail. Usage: /bgstack.html?ids=2,3,45 -->
+<html><head><meta charset="utf-8"><title>Battle backgrounds</title>
+<style>
+body{background:#111;color:#ff0;font:bold 14px sans-serif;margin:4px}
+.c{display:inline-block;margin:3px;vertical-align:top}
+.s{position:relative;width:240px;height:135px;overflow:hidden;background:#fff;isolation:isolate}
+.s img{position:absolute;left:0;top:0;width:240px;height:auto;mix-blend-mode:multiply}
+.t{width:120px;height:68px;display:block}
+</style></head><body>
+<script>
+const ids = (new URLSearchParams(location.search).get("ids") || "2,3").split(",");
+for (const id of ids) {
+  const c = document.createElement("div"); c.className = "c";
+  c.innerHTML = `${id}<div class="s">` + ["BG", "MG", "FG"].map(k =>
+    `<img src="bgexp/${id}${k}.png" onerror="this.remove()">`).join("") +
+    `</div><img class="t" src="images/location_thumb/${id}_BG.jpg" onerror="this.remove()">`;
+  document.body.appendChild(c);
+}
+</script></body></html>

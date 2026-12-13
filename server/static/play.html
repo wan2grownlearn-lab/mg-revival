@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Monster Galaxy (local)</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0820; color: #ddd; font-family: sans-serif; }
+  #wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100%; }
+  /* Native stage is 760x660; scale to fit the window, never above native size. */
+  #game { width: min(760px, 100vw, calc((100vh - 24px) * 760 / 660)); aspect-ratio: 760 / 660; }
+  #msg { margin-top: 8px; font-size: 12px; opacity: .6; }
+</style>
+<script src="ruffle/ruffle.js"></script>
+</head>
+<body>
+<div id="wrap">
+  <div id="game"></div>
+  <div id="msg">Local server: progress is saved on this PC.</div>
+</div>
+<script>
+// Stubs for the JavaScript functions the original Facebook page provided.
+function clientLog(msg) {
+  try { navigator.sendBeacon("/clientlog", String(msg)); } catch (e) {}
+}
+var player = null;
+function callFlash(name, arg) {
+  setTimeout(function () {
+    try { player[name](arg); } catch (e) { clientLog("callFlash " + name + " failed: " + e); }
+  }, 0);
+}
+var noop = function () { return null; };
+window.MOGA = {
+  addPayDescription: function (json, cb) { callFlash(cb, JSON.parse(json)); },
+  reloadPage: function () { location.reload(); },
+  trackEvent: noop, trackPartnerPixel: noop, validateItemGrant: noop,
+  openShare: noop, openNeighborsPane: noop, openInvitePicker: noop, openPromoPicker: noop,
+  openDirectRequest: noop, showStreamPublishDialog: noop, placeOrder: noop,
+  openTrialPay: noop, earnCreditsFlash: noop, promptPermissions: noop,
+  Gift: { showGifts: noop }, Leaderboards: { openPane: noop }
+};
+
+window.RufflePlayer = window.RufflePlayer || {};
+window.RufflePlayer.config = {
+  autoplay: "on",
+  unmuteOverlay: "hidden",
+  allowScriptAccess: true,
+  letterbox: "on",
+  warnOnUnsupportedContent: false,
+  splashScreen: false,
+  // "warn" printed thousands of harmless stub/font warnings while playing; errors still show.
+  logLevel: new URLSearchParams(location.search).get("log") || "error",
+  // Drawing quality. "medium" draws the vector art with less smoothing, which keeps Ruffle faster in long
+  // sessions; add ?quality=high (sharpest) or ?quality=low (fastest) to the address to change it.
+  quality: new URLSearchParams(location.search).get("quality") || "medium"
+};
+
+fetch("/appvars").then(function (r) { return r.json(); }).then(function (vars) {
+  var ruffle = window.RufflePlayer.newest();
+  player = ruffle.createPlayer();
+  player.id = "mogaPlayer";
+  player.style.width = "100%";
+  player.style.height = "100%";
+  document.getElementById("game").appendChild(player);
+  player.ruffle().load({
+    // ?swf=MainProbe.swf loads a test build instead of the normal game.
+    url: "/" + (new URLSearchParams(location.search).get("swf") || "Main.swf"),
+    allowScriptAccess: true,
+    parameters: { v: "local", appVars: JSON.stringify(vars) }
+  });
+});
+</script>
+</body>
+</html>

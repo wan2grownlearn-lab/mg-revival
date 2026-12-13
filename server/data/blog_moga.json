@@ -1,0 +1,4918 @@
+{
+ "2": {
+  "name": "Chiberus",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/chiberus.html",
+  "zodiac": 2,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "Starter Moga or Purchase Sky Shop Dead Heat (Chance Item)",
+   "Daydusk"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Razor Bite",
+  "zodiac_move_up": "Playful Bite",
+  "special": "Zodiac Weakness"
+ },
+ "4": {
+  "name": "Mimple",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/mimple.html",
+  "zodiac": 2,
+  "rarity": 3,
+  "locations": [
+   "Northside",
+   "Heavenly Greens Steps",
+   "Trollworthy Bridge"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Ticklefight",
+  "special": "Weakness"
+ },
+ "6": {
+  "name": "Ibex",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/ibex.html",
+  "zodiac": 2,
+  "rarity": 3,
+  "locations": [
+   "Starter Moga"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Ram Horns",
+  "special": "Zodiac Weakness"
+ },
+ "8": {
+  "name": "Ikki",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/ikki.html",
+  "zodiac": 22,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "Portal o Ruins",
+   "Otterdam",
+   "Sinalta Field",
+   "Biting Coast",
+   "Fatewater"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Zephyr",
+  "zodiac_move_up": "Tornado",
+  "special": "Vulnerability"
+ },
+ "10": {
+  "name": "Yugure",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/yugure.html",
+  "zodiac": 22,
+  "rarity": 3,
+  "locations": [
+   "Cydonia Castle",
+   "Thornwood"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Snap",
+  "special": "Vulnerability"
+ },
+ "12": {
+  "name": "Starpops",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/starpops.html",
+  "zodiac": 22,
+  "rarity": 3,
+  "locations": [
+   "Gates of Windhym",
+   "Windhym Southshire",
+   "Windhym Town Square"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Starstream",
+  "special": "Vulnerability"
+ },
+ "14": {
+  "name": "Crabone",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/crabone.html",
+  "zodiac": 8,
+  "rarity": 3,
+  "locations": [
+   "Great Bazaar",
+   "Royal Battledome",
+   "Dungeness Dock"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Deadly Pinch",
+  "special": "Weakness"
+ },
+ "16": {
+  "name": "Skuzy",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/skuzy.html",
+  "zodiac": 8,
+  "rarity": 2,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Swirly Dump",
+   "Marshamarsha Marsh",
+   "Lightless Bend"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Snufflethump",
+  "zodiac_move_up": "Tromple",
+  "special": "Weakness"
+ },
+ "18": {
+  "name": "Pwee",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/pwee.html",
+  "zodiac": 8,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "Starter Moga",
+   "Mega Hole",
+   "Spiral Cave",
+   "Lightsfall"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "unknown_moves": [
+   "Flamethrower"
+  ],
+  "zodiac_move_up": "Flametongue",
+  "special": "Weakness",
+  "other": "Zodiac Strength"
+ },
+ "20": {
+  "name": "Yoake",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/yoake.html",
+  "zodiac": 20,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Heavenly Green Cemetery",
+   "The Rue Morgue",
+   "Cydonia Castle"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Ravenous Bite",
+  "zodiac_move_up": "Ferocious Bark",
+  "special": "Zodiac Vulnerability",
+  "other": "Precision"
+ },
+ "22": {
+  "name": "Meh",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/meh.html",
+  "zodiac": 20,
+  "rarity": 3,
+  "locations": [
+   "Spiral Path",
+   "Spiral Road",
+   "Northside",
+   "Heavenly Greens Gate"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Chewy Chomp",
+  "special": "Zodiac Vulnerability"
+ },
+ "24": {
+  "name": "Eefree",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/eefree.html",
+  "zodiac": 20,
+  "rarity": 2,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "Bushfall",
+   "Sandswirl Point"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Mindbend",
+  "zodiac_move_up": "Psychic Spear",
+  "special": "Zodiac Vulnerability",
+  "other": "Blind"
+ },
+ "26": {
+  "name": "Gogh",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/gogh.html",
+  "zodiac": 6,
+  "rarity": 3,
+  "locations": [
+   "Starter Moga"
+  ]
+ },
+ "28": {
+  "name": "Huey",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/huey.html",
+  "zodiac": 6,
+  "rarity": 3,
+  "locations": [
+   "Caught during the tutorial at the beginning of the game"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Sky Shot",
+  "special": "Precision"
+ },
+ "30": {
+  "name": "Tigon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/tigon.html",
+  "zodiac": 6,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Starter Moga"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Glare",
+  "special": "Clumsy"
+ },
+ "32": {
+  "name": "Radiojack",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/radiojack.html",
+  "zodiac": 10,
+  "rarity": 3,
+  "locations": [
+   "Pueblonia City Gates",
+   "Great Bazaar"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Flap",
+  "special": "Blind"
+ },
+ "34": {
+  "name": "Umbranine",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/umbranine.html",
+  "zodiac": 10,
+  "rarity": 3,
+  "locations": [
+   "Swirly Dump",
+   "Reeking Flats",
+   "Marshamarsha Marsh",
+   "Saltspawn Pool",
+   "Ahabs Abyss",
+   "Rankwallow"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Nightshade",
+  "special": "Blind"
+ },
+ "36": {
+  "name": "Titus",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/titus.html",
+  "zodiac": 10,
+  "rarity": 2,
+  "locations": [
+   "Rogues Rendevzous",
+   "Sandsink",
+   "Rude Dunes",
+   "Sandtown",
+   "Lobster Tornado"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "unknown_moves": [
+   "Justle"
+  ],
+  "special": "Blind"
+ },
+ "38": {
+  "name": "Lira",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/lira.html",
+  "zodiac": 14,
+  "rarity": 3,
+  "locations": [
+   "Titans Staircase",
+   "Fingerland Point"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Flygore",
+  "special": "Deaden"
+ },
+ "40": {
+  "name": "Tutu",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/tutu.html",
+  "zodiac": 14,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Cerulean Pond"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Grapple",
+  "special": "Deaden",
+  "other": "Cripple"
+ },
+ "42": {
+  "name": "Smok",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/smok.html",
+  "zodiac": 14,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Mega Hole",
+   "Lightsfall"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Acid Breath",
+  "zodiac_move_up": "Corrosive Cough",
+  "special": "Deaden",
+  "other": "Poison"
+ },
+ "44": {
+  "name": "Mars",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/mars.html",
+  "zodiac": 24,
+  "rarity": 3,
+  "locations": [
+   "Surf City",
+   "Sandshard Islet",
+   "Talonsweep Point",
+   "Citadel Entrance",
+   "Lobster Tornado"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Tiny Barb",
+  "special": "Armor"
+ },
+ "46": {
+  "name": "Cathulu",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/cathulu.html",
+  "zodiac": 24,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "MadBeetch River",
+   "MadBeetch Rapids"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "unknown_moves": [
+   "Smothering Paw"
+  ],
+  "zodiac_move_up": "Strangulation",
+  "special": "Armor"
+ },
+ "48": {
+  "name": "Leviathan",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/leviathan.html",
+  "zodiac": 24,
+  "rarity": 3,
+  "locations": [
+   "Swirly Dock",
+   "MadBeetch Rapids",
+   "Sandswirl Beach",
+   "Mangrove Shallows"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Fin Surge",
+  "special": "Armor"
+ },
+ "50": {
+  "name": "Nightmare",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/nightmare.html",
+  "zodiac": 18,
+  "rarity": 3,
+  "locations": [
+   "Rogues Rendevzous",
+   "Sandsink",
+   "Sandtown",
+   "Rude Dunes"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Brilliant Beam",
+  "special": "Strength"
+ },
+ "52": {
+  "name": "Chuuchilla",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/chuuchilla.html",
+  "zodiac": 18,
+  "rarity": 3,
+  "locations": [
+   "West Summer Road",
+   "Warmwood Trail",
+   "Summer Field"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Agile Dash",
+  "special": "Strength"
+ },
+ "54": {
+  "name": "Knightaur",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/knightaur.html",
+  "zodiac": 18,
+  "rarity": 3,
+  "locations": [
+   "Rogues Rendevzous",
+   "Sandsink",
+   "Rude Dunes",
+   "Sandtown",
+   "Pueblonia City Gates",
+   "Super Bazaar",
+   "Parapets of Dawn"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Violent Trampling",
+  "special": "Strength"
+ },
+ "56": {
+  "name": "Nebugon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/nebugon.html",
+  "zodiac": 16,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Starter Moga",
+   "Mushroom Alley"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Solar Flare",
+  "special": "Zodiac Armor"
+ },
+ "58": {
+  "name": "Sno",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/sno.html",
+  "zodiac": 16,
+  "rarity": 2,
+  "locations": [
+   "Starter Moga"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Playful Bite"
+ },
+ "60": {
+  "name": "Pigloo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/pigloo.html",
+  "zodiac": 16,
+  "rarity": 2,
+  "locations": [
+   "Lobster Tornado"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Snow Blow",
+  "special": "Zodiac Armor"
+ },
+ "62": {
+  "name": "Peafyx",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/peafyx.html",
+  "zodiac": 4,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Darkwood",
+   "Shadowmire Bulwark",
+   "Windhym Southshire"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Fox Paw",
+  "zodiac_move_up": "Clever Feint",
+  "special": "Zodiac Strength",
+  "unknown_moves": [
+   "Fast Feet"
+  ]
+ },
+ "64": {
+  "name": "Booly",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/booly.html",
+  "zodiac": 4,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "Gates of Windhym",
+   "Windhym Flowerpit"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Tireless Rush",
+  "zodiac_move_up": "Kinetic Blitz",
+  "special": "Zodiac Strength",
+  "other": "Blind"
+ },
+ "66": {
+  "name": "Tauron",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/tauron.html",
+  "zodiac": 4,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Greensteps",
+   "Lapis Forest",
+   " Lazuli Grove",
+   " Old Dusty Trail",
+   " Cerulean Pond"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Stone Horns",
+  "zodiac_move_up": "Impaling Earth",
+  "special": "Zodiac Strength",
+  "other": "Confuse"
+ },
+ "68": {
+  "name": "Faust",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/faust.html",
+  "zodiac": 12,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "At Trollworthy Bridge during quest \"Capture Faust\"",
+   "Lightless Bend"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Gusting Wind",
+  "zodiac_move_up": "Swirling Gale",
+  "special": "Deadeye",
+  "other": "Zodiac Weakness"
+ },
+ "70": {
+  "name": "Cactoo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/cactoo.html",
+  "zodiac": 12,
+  "rarity": 6,
+  "archetype": 2,
+  "attack": 2.5,
+  "defense": 4.5,
+  "locations": [
+   "Portal o Ruins",
+   "Sinalta Field",
+   "Otterdam",
+   "Fatewater"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Puncture",
+  "special": "Deadeye"
+ },
+ "72": {
+  "name": "Leif",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/leif.html",
+  "zodiac": 12,
+  "rarity": 3,
+  "locations": [
+   "Northside",
+   "Spiral Road"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Swirl of Leaves",
+  "special": "Deadeye"
+ },
+ "74": {
+  "name": "Vuvu",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/vuvu.html",
+  "zodiac": 2,
+  "rarity": 1,
+  "locations": [
+   "Heavenly Greens Steps",
+   "Heavenly Greens Cemetery",
+   "The Rue Morgue",
+   "Cydonia Castle"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Spin Kick",
+  "special": "Armor"
+ },
+ "76": {
+  "name": "Spike",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/spike.html",
+  "zodiac": 2,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Cydonia Castle"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Clip",
+  "zodiac_move_up": "Shear",
+  "special": "Life Tap",
+  "unknown_moves": [
+   "Online Games, Computer Games"
+  ]
+ },
+ "78": {
+  "name": "Twister",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/twister.html",
+  "zodiac": 2,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Sandswirl Point",
+   "Sandswirl Peninsula",
+   "Sandswirl Tidal Pool",
+   "Sandswirl Shrubwalk"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Cyclonic Flame",
+  "zodiac_move_up": "Fiery Tornado",
+  "special": "Poison Trap"
+ },
+ "80": {
+  "name": "Brineep",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/brineep.html",
+  "zodiac": 2,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Jade Copse"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Circlet of Chaos",
+  "other": "Life Tap"
+ },
+ "82": {
+  "name": "Munyu",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/munyu.html",
+  "zodiac": 2,
+  "rarity": 2,
+  "locations": [
+   "Spiral Path",
+   "Spiral Road",
+   "Northside",
+   "Heavenly Greens Steps"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Planted Charge",
+  "special": "Vulnerability"
+ },
+ "84": {
+  "name": "Lumo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/lumo.html",
+  "zodiac": 2,
+  "rarity": 6,
+  "archetype": 2,
+  "attack": 2.5,
+  "defense": 4.5,
+  "locations": [
+   "Lazuli Grove",
+   "Mussel Shoals",
+   "Green Mile",
+   "Old Dusty Trail"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Monkey Paw",
+  "zodiac_move_up": "Furious Fists",
+  "special": "Life Tap",
+  "other": "Zodiac Vulnerability"
+ },
+ "86": {
+  "name": "Weero",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/weero.html",
+  "zodiac": 22,
+  "rarity": 3,
+  "locations": [
+   "Fatewater",
+   "Biting Coast",
+   "Portal o Ruins",
+   "Otterdam",
+   "Ottos House",
+   "Sitnalta Plaza",
+   "Sinalta Field"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Thump",
+  "special": "Confuse"
+ },
+ "88": {
+  "name": "Owlreed",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/owlreed.html",
+  "zodiac": 22,
+  "rarity": 2,
+  "locations": [
+   "Shadowmire Edge",
+   "Miasma Depths",
+   "Shadowmire Bulwark",
+   "Darkwood",
+   "Mourningwood Pass",
+   "Darkwood Vault"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Nosedive",
+  "special": "Deaden"
+ },
+ "90": {
+  "name": "Munninn",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/munninn.html",
+  "zodiac": 22,
+  "rarity": 1,
+  "locations": [
+   "Shadowmire Bulwark",
+   "Mourningwood Pass",
+   "Oakford Shade"
+  ]
+ },
+ "92": {
+  "name": "Pudgy",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/pudgy.html",
+  "zodiac": 22,
+  "rarity": 5,
+  "locations": [
+   "Shadowmire Edge",
+   "Shadowmire Bulwark",
+   "Oakford Shade",
+   "Darkwood Vault",
+   "Spiral Path"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Seedbeat",
+  "special": "Shield of Thorns"
+ },
+ "94": {
+  "name": "Hakka",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/hakka.html",
+  "zodiac": 22,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Heavenly Greens Steps",
+   "Heavenly Greens Cemetery",
+   "The Rue Morgue"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Quack",
+  "zodiac_move_up": "Beak Attack",
+  "special": "Deaden",
+  "other": "Precision"
+ },
+ "96": {
+  "name": "Paroot",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/paroot.html",
+  "zodiac": 22,
+  "rarity": 6,
+  "locations": [
+   "Green Mile",
+   "Mussel Shoals",
+   "Titans Staircase",
+   "Cape Fang",
+   "Greensteps",
+   "Cerulean Pond",
+   "Adventure Island"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Chatter",
+  "special": "Regenerate"
+ },
+ "98": {
+  "name": "Peepee",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/peepee.html",
+  "zodiac": 22,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Rankwallow",
+   "Ahabs Abyss",
+   "Reeking Flats",
+   "Citadel Entrance",
+   "Otterdam",
+   "Saltspawn Pool"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Stream",
+  "special": "Disease",
+  "other": "Zodiac Strength"
+ },
+ "100": {
+  "name": "Crabao",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/crabao.html",
+  "zodiac": 8,
+  "rarity": 1,
+  "locations": [
+   "Sandswirl Beach",
+   "Bushfall",
+   "Swirly Dock",
+   "Mangrove Shallows",
+   "Shellstone Beachfront",
+   "Shellstone Lighthouse",
+   "Swirly Pier"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Pinch",
+  "special": "Deadeye"
+ },
+ "102": {
+  "name": "Hammerdog",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/hammerdog.html",
+  "zodiac": 8,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "During the Quest: \"Capture Hammerdog\"",
+   "Daydusk"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Hammerbite",
+  "special": "Stoneskin"
+ },
+ "104": {
+  "name": "Yara",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/yara.html",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Sandswirl Beach",
+   "Mega Hole",
+   "Mangrove Shallows",
+   "Shellstone Beachfront",
+   "Shellstone Lighthouse",
+   "Fingerland Point",
+   "Sandswirl Point"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Crabslap",
+  "zodiac_move_up": "Crabsalad",
+  "special": "Happy Feet",
+  "other": "Shield of Thorns"
+ },
+ "106": {
+  "name": "Orbz",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/orbz.html",
+  "zodiac": 8,
+  "rarity": 6,
+  "locations": [
+   "Super Bazaar",
+   "Royal Battledome",
+   "Dungeness Dock",
+   "Swirly Dump",
+   "Reeking Flats",
+   "Saltspawn Pool",
+   "Rankwallow",
+   "Ahabs Abyss"
+  ],
+  "unknown_moves": [
+   "Slam"
+  ],
+  "zodiac_move": "Aquastream",
+  "special": "Regrowth"
+ },
+ "108": {
+  "name": "Tenpac",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/tenpac.html",
+  "zodiac": 8,
+  "rarity": 4,
+  "locations": [
+   "Mega Hole",
+   "Sandswirl Beach",
+   "Spiral Cave"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Sprinkles",
+  "special": "Healing Shield"
+ },
+ "110": {
+  "name": "Chamepo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/chamepo.html",
+  "zodiac": 8,
+  "rarity": 2,
+  "locations": [
+   "Talonsweep Point during quest \"Capture Chamepo\""
+  ]
+ },
+ "112": {
+  "name": "Trolo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/trolo.html",
+  "zodiac": 20,
+  "rarity": 2,
+  "locations": [
+   "Miasma Depths",
+   "Shadowmire Bulwark",
+   "Darkwood",
+   "Mourningwood Pass",
+   "Oakford Shade",
+   "Darkwood Vault",
+   "Trollworthy Bridge",
+   "The Rue Morgue"
+  ],
+  "physical": "Bodyslam",
+  "unknown_moves": [
+   "Haimet- A magical attack that varies depending on how the Mogas' zodiac signs compare."
+  ],
+  "special": "Zodiac Vulnerability"
+ },
+ "114": {
+  "name": "Plasmians",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/plasmians.html",
+  "zodiac": 20,
+  "rarity": 7,
+  "archetype": 2,
+  "attack": 3.0,
+  "defense": 5.0,
+  "locations": [
+   "Lazuli Grove",
+   "Lapis Forest",
+   "Greensteps",
+   "Adventure Island",
+   "Cerulean Pond",
+   "Old Dusty Trail",
+   "Jade Copse"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Close Shave",
+  "zodiac_move_up": "Razorface",
+  "special": "Regenerate",
+  "other": "Confuse"
+ },
+ "116": {
+  "name": "Lambo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/lambo.html",
+  "zodiac": 20,
+  "rarity": 1,
+  "locations": [
+   "West Summer Road",
+   "East Summer Road",
+   "Warmwood Trail",
+   "Summer Field"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Affection",
+  "special": "Zodiac Weakness"
+ },
+ "118": {
+  "name": "Teef",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/teef.html",
+  "zodiac": 20,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "MadBeetch Rapids"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Chompers",
+  "zodiac_move_up": "Ivory Bite",
+  "special": "Time Warp",
+  "unknown_moves": [
+   "StrengthOnline Games, Computer Games, Online Rental"
+  ]
+ },
+ "120": {
+  "name": "Fenix",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/fenix.html",
+  "zodiac": 4,
+  "rarity": 3,
+  "locations": [
+   "Greensteps"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Firetail",
+  "special": "Shield of Thorns"
+ },
+ "122": {
+  "name": "Creamaranian",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/creamaranian.html",
+  "zodiac": 20,
+  "rarity": 3,
+  "locations": [
+   "Not released yet"
+  ]
+ },
+ "124": {
+  "name": "Mona",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/mona.html",
+  "zodiac": 6,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Sky Shop For Moga Cash"
+  ]
+ },
+ "126": {
+  "name": "Boogaleef",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/boogaleef.html",
+  "zodiac": 6,
+  "rarity": 2,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 2.5,
+  "locations": [
+   "Bushfall",
+   "Swirly Dock",
+   "Sandswirl Shrubwalk",
+   "Sandswirl Point",
+   "Sandswirl Peninsula",
+   "Daydusk"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Flutterflip",
+  "zodiac_move_up": "Leafstorm",
+  "special": "Vulnerability",
+  "other": "Weakness"
+ },
+ "128": {
+  "name": "Wasabee",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/wasabee.html",
+  "zodiac": 6,
+  "rarity": 1,
+  "locations": [
+   "West Summer Road",
+   "East Summer Road",
+   "Warmwood Trail",
+   "Summer Field"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Deep Sting",
+  "special": "Zodiac Strength"
+ },
+ "130": {
+  "name": "Electrotter",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/electrotter.html",
+  "zodiac": 6,
+  "rarity": 4,
+  "locations": [
+   "MadBeetch River",
+   "MadBeetch Rapids",
+   "Electrotter Sound"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Zap",
+  "special": "Confuse"
+ },
+ "132": {
+  "name": "Diabao",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/diabao.html",
+  "zodiac": 6,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Lobster Tornado"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Tail Thrash",
+  "zodiac_move_up": "Golden Flog",
+  "special": "Poison",
+  "other": "Precision"
+ },
+ "134": {
+  "name": "Coyotl",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/coyotl.html",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Rogues Rendevzous",
+   "Sandsink",
+   "Sandtown",
+   "Ahabs Abyss"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Coordinated Attack",
+  "zodiac_move_up": "Bait and Switch",
+  "special": "Poison",
+  "other": "Vulnerability"
+ },
+ "136": {
+  "name": "Sweetish",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/sweetish.html",
+  "zodiac": 6,
+  "rarity": 5,
+  "locations": [
+   "Evergreen Terraces",
+   "Super Bazaar",
+   "Princes Perch",
+   "Great Bazaar"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Double Slap",
+  "special": "Cripple"
+ },
+ "138": {
+  "name": "Chanho",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/chanho.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "locations": [
+   "Electrotter Sound",
+   "Cape Fang",
+   "Fingerland Point"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Lion Claw",
+  "unknown_moves": [
+   "Fast Feet"
+  ]
+ },
+ "140": {
+  "name": "Alyx",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/alyx.html",
+  "zodiac": 10,
+  "rarity": 1,
+  "archetype": 3,
+  "attack": 1.0,
+  "defense": 1.0,
+  "locations": [
+   "Shadowmire Edge",
+   "Miasma Depths",
+   "Shadowmire Bulwark",
+   "Darkwood Vault",
+   "East Summer Road"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "unknown_moves": [
+   "Catapult"
+  ],
+  "zodiac_move_up": "Feral Fire",
+  "special": "Zodiac Armor",
+  "other": "Zodiac Weakness"
+ },
+ "142": {
+  "name": "Zeit",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/zeit.html",
+  "zodiac": 10,
+  "rarity": 6,
+  "locations": [
+   "Swirly Dump",
+   "Marshamarsha Marsh",
+   "Saltspawn Pool",
+   "Reeking Flats",
+   "Ahabs Abyss",
+   "Rankwallow"
+  ],
+  "unknown_moves": [
+   "Slam"
+  ],
+  "zodiac_move": "Timid Leap",
+  "special": "Regenerate"
+ },
+ "144": {
+  "name": "Roarstache",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/roarstache.html",
+  "zodiac": 10,
+  "rarity": 2,
+  "locations": [
+   "Evergreen Terraces",
+   "Great Bazaar",
+   "Princes Perch",
+   "Dungeness Dock"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Whisker Bristle",
+  "special": "Cripple"
+ },
+ "146": {
+  "name": "Messi",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/messi.html",
+  "zodiac": 10,
+  "rarity": 5,
+  "locations": [
+   "Spiral Path",
+   "Spiral Road",
+   "Northside"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "String Catch",
+  "special": "Confuse"
+ },
+ "148": {
+  "name": "Leon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/leon.html",
+  "zodiac": 10,
+  "rarity": 7,
+  "archetype": 2,
+  "attack": 3.0,
+  "defense": 5.0,
+  "locations": [
+   "Mussel Shoals",
+   "Green Mile",
+   "Adventure Island",
+   "Lapis Forest"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Call of the Lion",
+  "special": "Regrowth",
+  "other": "Poison"
+ },
+ "150": {
+  "name": "Willo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/willo.html",
+  "zodiac": 14,
+  "rarity": 1,
+  "locations": [
+   "MadBeetch River",
+   "Southshire Bridge"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Deadeye"
+ },
+ "152": {
+  "name": "Colibri",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/colibri.html",
+  "zodiac": 14,
+  "rarity": 2,
+  "locations": [
+   "Shadowmire Edge",
+   "Miasma Depths",
+   "Shadowmire Bulwark",
+   "Darkwood",
+   "Mourningwood Pass",
+   "Darkwood Vault"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Dazzle",
+  "special": "Zodiac Weakness"
+ },
+ "154": {
+  "name": "Jor",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/jor.html",
+  "zodiac": 14,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Southshire Bridge",
+   "MadBeetch Rapids"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Drumstick",
+  "special": "Cripple"
+ },
+ "156": {
+  "name": "Buffant",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/buffant.html",
+  "zodiac": 14,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Parapets of Dawn",
+   "Evergreen Terraces",
+   "Super Bazaar",
+   "Princes Perch",
+   "Dungeness Dock",
+   "Royal Battledome",
+   "Pueblonia City Gates",
+   "Great Bazaar"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Balancing Act",
+  "zodiac_move_up": "Scales of Equity",
+  "other": "Poison"
+ },
+ "158": {
+  "name": "Waidio",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/waidio.html",
+  "zodiac": 14,
+  "rarity": 7,
+  "locations": [
+   "Not Yet Released"
+  ]
+ },
+ "160": {
+  "name": "Zeppelin",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/zeppelin.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "locations": [
+   "Cape Fang",
+   "Electrotter Sound",
+   "Titans Staircase"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Duck Bill",
+  "special": "Stoneskin"
+ },
+ "162": {
+  "name": "Weeplet",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/weeplet.html",
+  "zodiac": 24,
+  "rarity": 1,
+  "locations": [
+   "Sandswirl Beach",
+   "Bushfall",
+   "Sandswirl Shrubwalk",
+   "Mangrove Shallows",
+   "Shellstone Beachfront",
+   "Shellstone Lighthouse"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Sludge",
+  "special": "Deaden"
+ },
+ "164": {
+  "name": "Anee",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/anee.html",
+  "zodiac": 24,
+  "rarity": 2,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 2.5,
+  "locations": [
+   "Sandswirl Beach",
+   "Mangrove Shallows",
+   "Shellstone Beachfront",
+   "Shellstone Lighthouse",
+   "Bushfall",
+   "Sandswirl Shrubwalk",
+   "Sandshard Islet",
+   "Surf City",
+   "Talonsweep Point",
+   "Sanctuary Isle"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Squiggle",
+  "zodiac_move_up": "Wriggle",
+  "special": "Clumsy",
+  "other": "Deaden"
+ },
+ "166": {
+  "name": "Jag",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/jag.html",
+  "zodiac": 24,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Fingerland Point",
+   "Sandshard Islet",
+   "Surf City",
+   "Sanctuary Isle",
+   "Talonsweep Point",
+   "Citadel Entrance"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Fish Sandwich",
+  "zodiac_move_up": "Bip Bop Pop",
+  "special": "Deaden",
+  "other": "Poison"
+ },
+ "168": {
+  "name": "Syrene",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/syrene.html",
+  "zodiac": 24,
+  "rarity": 5,
+  "locations": [
+   "Titans Staircase",
+   "Sanctuary Isle",
+   "Swirly Dump",
+   "Marshamarsha Marsh",
+   "Saltspawn Pool",
+   "Ahabs Abyss",
+   "Rankwallow"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Sushi Roll",
+  "zodiac_move_up": "Sake Bomb",
+  "special": "Healing Shield",
+  "other": "Zodiac Weakness"
+ },
+ "170": {
+  "name": "Shen",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/shen.html",
+  "zodiac": 24,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Quest: \"Bog Cleanup\" at  Rankwallow"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Inky Shot",
+  "special": "Vampire Embrace",
+  "other": "Weakness"
+ },
+ "172": {
+  "name": "Momo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/momo.html",
+  "zodiac": 24,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Zodiac Rodeo after completing quest Beat Zodiac Rodeo",
+   "Citadel Entrance"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Waterlogged",
+  "special": "Regenerate"
+ },
+ "174": {
+  "name": "AC",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/ac-ac.html",
+  "zodiac": 18,
+  "rarity": 2,
+  "archetype": 1,
+  "attack": 2.5,
+  "defense": 1.0,
+  "locations": [
+   "Miasma Depths",
+   "Darkwood Vault",
+   "Oakford Shade",
+   "Mourningwood Pass"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Claw Rake",
+  "zodiac_move_up": "Claw Dig",
+  "special": "Weakness",
+  "other": "Strength"
+ },
+ "176": {
+  "name": "Marcuu",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/marcuu.html",
+  "zodiac": 18,
+  "rarity": 3,
+  "locations": [
+   "Titans Staircase",
+   "Cape Fang"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Archery",
+  "special": "Zodiac Strength"
+ },
+ "178": {
+  "name": "Unitaur",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/unitaur.html",
+  "zodiac": 18,
+  "rarity": 5,
+  "locations": [
+   "Portal o Ruins",
+   "Sinalta Plaza",
+   "Sinalta Field",
+   "Biting Coast"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Hornstab",
+  "special": "Healing Shield"
+ },
+ "180": {
+  "name": "Dinho",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/dinho.html",
+  "zodiac": 18,
+  "rarity": 1,
+  "locations": [
+   "West Summer Road",
+   "East Summer Road",
+   "Warmwood Trail",
+   "Summer Field"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Penalty Kick",
+  "special": "Strength"
+ },
+ "182": {
+  "name": "Hanzo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/hanzo.html",
+  "zodiac": 18,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Anywhere when you have the Cortex Shell quest active"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Assassinate",
+  "special": "Poison",
+  "other": "Healing Shield"
+ },
+ "184": {
+  "name": "Alejandro",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/alejandro.html",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Rude Dunes",
+   "Sandtown",
+   "Sandsink"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move_up": "Power Loogie",
+  "unknown_moves": [
+   "Fast Feet"
+  ]
+ },
+ "186": {
+  "name": "Anboo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/anboo.html",
+  "zodiac": 16,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Pueblonia City Gates",
+   "Princes Perch",
+   "Royal Battledome"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Stinger",
+  "zodiac_move_up": "Poison Strike",
+  "special": "Poison Trap"
+ },
+ "188": {
+  "name": "Peascorp",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/peascorp.html",
+  "zodiac": 16,
+  "rarity": 2,
+  "archetype": 1,
+  "attack": 2.0,
+  "defense": 1.0,
+  "locations": [
+   "Miasma Depths",
+   "Shadowmire Bulwark",
+   "Darkwood",
+   "Mourningwood Pass",
+   "Citadel of Prophecy",
+   "Lobster Tornado",
+   "Mushroom Alley"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Multisting",
+  "zodiac_move_up": "Doublestab",
+  "special": "Zodiac Weakness",
+  "other": "Regenerate"
+ },
+ "190": {
+  "name": "Nar",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/nar.html",
+  "zodiac": 16,
+  "rarity": 1,
+  "archetype": 1,
+  "attack": 2.0,
+  "defense": 0.5,
+  "locations": [
+   "Mega Hole",
+   "Spiral Cave",
+   "Lightsfall",
+   "Daydusk",
+   "Backglow"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Claw Crusher",
+  "zodiac_move_up": "Pincher Panic",
+  "special": "Zodiac Vulnerability",
+  "other": "Shield of Thorns"
+ },
+ "192": {
+  "name": "Pengoo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/pengoo.html",
+  "zodiac": 16,
+  "rarity": 3,
+  "locations": [
+   "Sandshard Islet",
+   "Surf City",
+   "Lobster Tornado"
+  ],
+  "physical": "Headbutt",
+  "unknown_moves": [
+   "Ice Lock",
+   "Fast Feet"
+  ]
+ },
+ "194": {
+  "name": "Scorpius",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/scorpius.html",
+  "zodiac": 16,
+  "rarity": 6,
+  "locations": [
+   "Currently Not Available"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "unknown_moves": [
+   "Handshake"
+  ]
+ },
+ "196": {
+  "name": "Zomoo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/zomoo.html",
+  "zodiac": 4,
+  "rarity": 2,
+  "locations": [
+   "Cydonia Castle",
+   "The Rue Morgue",
+   "Heavenly Greens Cemetery",
+   "Heavenly Greens Steps"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Head Chew",
+  "special": "Blind"
+ },
+ "198": {
+  "name": "Pluksop",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/pluksop.html",
+  "zodiac": 4,
+  "rarity": 6,
+  "locations": [
+   "Otterdam",
+   "Biting Coast",
+   "Fatewater",
+   "Sinalta Plaza",
+   "Sinalta Field"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Pinching Beak",
+  "special": "Vampire Embrace"
+ },
+ "200": {
+  "name": "Golerph",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/golerph.html",
+  "zodiac": 4,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Lightless Bend"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Ooze Blast",
+  "zodiac_move_up": "Slime Surge",
+  "special": "Stoneskin",
+  "unknown_moves": [
+   "Fast Feet"
+  ]
+ },
+ "202": {
+  "name": "Beefee",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/beefee.html",
+  "zodiac": 4,
+  "rarity": 1,
+  "archetype": 2,
+  "attack": 0.5,
+  "defense": 1.5,
+  "locations": [
+   "Heavenly Greens Cemetery",
+   "Windhym Southshire",
+   "Quest: West Summer Road"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Power Sit",
+  "zodiac_move_up": "Power Squat",
+  "special": "Armor"
+ },
+ "204": {
+  "name": "Staryak",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/staryak.html",
+  "zodiac": 4,
+  "rarity": 5,
+  "locations": [
+   "Spiral Path",
+   "Northside"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Loping Lavender"
+ },
+ "206": {
+  "name": "Tippy",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/tippy.html",
+  "zodiac": 4,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Greensteps",
+   "Adventure Island",
+   "Lazuli Grove",
+   "Old Dusty Trail",
+   "Mussel Shoals",
+   "Jade Copse",
+   "Cortex Shell"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Off Balance",
+  "zodiac_move_up": "Tumble",
+  "special": "Shield of Thorns",
+  "other": "Regrowth"
+ },
+ "208": {
+  "name": "Burger",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/burger.html",
+  "zodiac": 4,
+  "rarity": 7,
+  "archetype": 2,
+  "attack": 3.0,
+  "defense": 5.0,
+  "locations": [
+   "Parapets of Dawn",
+   "Evergreen Terraces",
+   "Super Bazaar",
+   "Great Bazaar",
+   " Ahabs Abyss"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "unknown_moves": [
+   "Grill Mark"
+  ],
+  "zodiac_move_up": "Flame Broiled",
+  "special": "Disease",
+  "other": "Vampire Embrace"
+ },
+ "210": {
+  "name": "Meka",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/meka.html",
+  "zodiac": 12,
+  "rarity": 3,
+  "locations": [
+   "Starter Moga"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Spinning Blade",
+  "special": "Stoneskin"
+ },
+ "212": {
+  "name": "Siri",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/siri.html",
+  "zodiac": 12,
+  "rarity": 2,
+  "locations": [
+   "Windhym Roadway",
+   "Windhym Flower Path",
+   "Gates of Windhym",
+   "Windhym Southshire"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Petal Fall",
+  "special": "Zodiac Strength"
+ },
+ "214": {
+  "name": "Turtlenie",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/turtlenie.html",
+  "zodiac": 12,
+  "rarity": 2,
+  "locations": [
+   "Gates of Windhym",
+   "Windhym Town Square",
+   "Miasma Depths",
+   "Shadowmire Bulwark"
+  ]
+ },
+ "216": {
+  "name": "Barnetta",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/barnetta.html",
+  "zodiac": 12,
+  "rarity": 1,
+  "archetype": 3,
+  "attack": 1.0,
+  "defense": 1.0,
+  "locations": [
+   "Windhym Roadway",
+   "Windhym Flower Path",
+   "Gates of Windhym",
+   "Windhym Southshire",
+   "Windhym Flowerpit"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Glorious Vision",
+  "special": "Clumsy",
+  "other": "Stoneskin"
+ },
+ "218": {
+  "name": "Nomy",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/nomy.html",
+  "zodiac": 12,
+  "rarity": 4,
+  "locations": [
+   "Windhym Gardens",
+   "Windhym Flower Path",
+   "Windhym Town Square",
+   "Windhym Southshire"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Yumilicious",
+  "special": "Precision"
+ },
+ "220": {
+  "name": "Melodee",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/melodee.html",
+  "zodiac": 12,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Windhym Gardens",
+   "Windhym Roadway"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Promise Ring",
+  "special": "Poison Trap"
+ },
+ "222": {
+  "name": "Tama",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/tama.html",
+  "zodiac": 12,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Titans Staircase",
+   "Electrotter Sound",
+   "Cape Fang"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Spirit Tap",
+  "zodiac_move_up": "Vanishing Form",
+  "special": "Vampire Embrace",
+  "other": "Blind"
+ },
+ "224": {
+  "name": "Woolf",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/woolf.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Southshire Bridge",
+   "Spiral Path",
+   "Spiral Road",
+   "Northside",
+   "Heavenly Greens Gate",
+   "Daydusk",
+   "Lightless Bend"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Sonic Bark",
+  "zodiac_move_up": "Acoustic Growl",
+  "special": "Poison Trap",
+  "other": "Blind"
+ },
+ "226": {
+  "name": "Azurel",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/azurel.html",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 2,
+  "attack": 3.0,
+  "defense": 5.0,
+  "locations": [
+   "Dungeness Dock"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Scuttle",
+  "zodiac_move_up": "Gadgetwalk",
+  "special": "Vampire Embrace",
+  "other": "Shield of Thorns"
+ },
+ "228": {
+  "name": "Capriccino",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/capriccino.html",
+  "zodiac": 20,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Not yet released"
+  ],
+  "zodiac_move": "Frothy Whip"
+ },
+ "230": {
+  "name": "Gryph",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/gryph.html",
+  "zodiac": 10,
+  "rarity": 3,
+  "locations": [
+   "Ask The Developers For It Here"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Screaming Streak",
+  "special": "Time Warp"
+ },
+ "232": {
+  "name": "Winja",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/winja.html",
+  "zodiac": 14,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "Heavenly Greens Cemetery",
+   "The Rue Morgue",
+   "Thornwood"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Dark Swoop",
+  "zodiac_move_up": "Silent Stalking",
+  "special": "Regrowth",
+  "other": "Clumsy"
+ },
+ "234": {
+  "name": "Paul",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/paul.html",
+  "zodiac": 24,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Quest: \"Southshire Bridge\""
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Octo-bomb",
+  "zodiac_move_up": "ESP",
+  "special": "Precision",
+  "other": "Blind"
+ },
+ "236": {
+  "name": "Tiano",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/tiano.html",
+  "zodiac": 18,
+  "rarity": 6,
+  "archetype": 2,
+  "attack": 2.5,
+  "defense": 4.5,
+  "locations": [
+   "Rogues Rendevzous",
+   "Sandsink",
+   "Sandtown"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Tail Whip",
+  "zodiac_move_up": "Tail Scythe",
+  "special": "Life Tap",
+  "other": "Deadeye"
+ },
+ "238": {
+  "name": "Icevia",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/icevia.html",
+  "zodiac": 16,
+  "rarity": 5,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Rude Dunes",
+   "Green Mile",
+   "Cortex Shell"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Freezeram",
+  "zodiac_move_up": "Snowbash",
+  "special": "Poison Trap",
+  "unknown_moves": [
+   "Time Wrap"
+  ]
+ },
+ "240": {
+  "name": "Weatar",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/weatar.html",
+  "zodiac": 16,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "An event from April 4-6",
+   "2011",
+   "where you could buy Weatar for 50 Moga Cash"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Wee Nibble",
+  "zodiac_move_up": "Ferocious Bite",
+  "special": "Disease",
+  "other": "Armor"
+ },
+ "242": {
+  "name": "Blix",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/blix.html",
+  "zodiac": 6,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "Fatewater",
+   "Biting Coast",
+   "Ottos House",
+   "Portal o Ruins",
+   "Sinalta Field",
+   "Otterdam"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Static Shock",
+  "zodiac_move_up": "Ball Lightning",
+  "special": "Clumsy",
+  "other": "Stoneskin"
+ },
+ "244": {
+  "name": "Coldbear",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/coldbear.html",
+  "zodiac": 20,
+  "rarity": 1,
+  "locations": [
+   "Not yet released"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "unknown_moves": [
+   "Bump- A magical attack that varies depending on how the Mogas' zodiac signs compare."
+  ],
+  "special": "Poison"
+ },
+ "246": {
+  "name": "Lainedeer",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/lainedeer.html",
+  "zodiac": 20,
+  "rarity": 6,
+  "locations": [
+   "2010 Christmas Event. Not currently available"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Missile Toe",
+  "special": "Regenerate",
+  "unknown_moves": [
+   "Computer Games, online games, online game rental,"
+  ]
+ },
+ "248": {
+  "name": "Lepus",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/lepus.html",
+  "zodiac": 20,
+  "rarity": 1,
+  "locations": [
+   "Everywhere (Event ends March 31st",
+   "2011)"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Power Pellet",
+  "special": "Zodiac Strength"
+ },
+ "250": {
+  "name": "War Lepus",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/war-lepus.html",
+  "zodiac": 14,
+  "rarity": 6,
+  "locations": [
+   "Currently Cannot Be Caught (Everywhere During Quest: \"Catch a War Lepus\" in 2010)"
+  ],
+  "physical": "Head Slam",
+  "zodiac_move": "Doom Nibble",
+  "special": "Vampire Embrace"
+ },
+ "252": {
+  "name": "Black Gold",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/black-gold.html",
+  "zodiac": 18,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "*Lobster Tornado"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "unknown_moves": [
+   "*To capture Black Gold, you must first complete the Black Gold Quest Series (75 Total Quests)."
+  ],
+  "zodiac_move_up": "Shining Death",
+  "special": "Vampire Embrace",
+  "other": "Confuse"
+ },
+ "254": {
+  "name": "Clovey",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/clovey.html",
+  "zodiac": 24,
+  "rarity": 1,
+  "locations": [
+   "Mega Hole"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Dazzle",
+  "special": "Zodiac Weakness"
+ },
+ "256": {
+  "name": "Rainburn",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/rainburn.html",
+  "zodiac": 2,
+  "rarity": 6,
+  "locations": [
+   "Everywhere (During Quest: \"Catch a Rainburn\")",
+   "Skylar's Chest"
+  ],
+  "physical": "Bodyslam",
+  "zodiac_move": "Fire Dive",
+  "special": "Regenerate"
+ },
+ "258": {
+  "name": "Gnarwhale",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/gnarwhale.html",
+  "zodiac": 24,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Pisces Common Collection"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Bellyflop",
+  "special": "Disease"
+ },
+ "260": {
+  "name": "Mushi",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/mushi.html",
+  "zodiac": 10,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Leo Rare Collection"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Puff Ball",
+  "special": "Shield of Thorns"
+ },
+ "262": {
+  "name": "Vesper",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/vesper.html",
+  "zodiac": 8,
+  "rarity": 5,
+  "locations": [
+   "Cancer Rare Collection"
+  ]
+ },
+ "264": {
+  "name": "Southpaw",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/southpaw.html",
+  "zodiac": 4,
+  "rarity": 5,
+  "locations": [
+   "Taurus Rare Collection"
+  ]
+ },
+ "266": {
+  "name": "Martini",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/martini.html",
+  "zodiac": 24,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Pisces Rare Collection"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse"
+ },
+ "268": {
+  "name": "Sandburrow",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/sandburrow.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "locations": [
+   "Aries Rare Collection"
+  ]
+ },
+ "270": {
+  "name": "Bamf",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/03/bamf.html",
+  "zodiac": 16,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "Scorpio Rare Collection"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Sneak Attack",
+  "special": "Time Warp"
+ },
+ "272": {
+  "name": "Devibun",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/devibun.html",
+  "zodiac": 14,
+  "rarity": 4,
+  "locations": [
+   "Collect 15 eggs by beating the robo-bunnies or getting them from friends",
+   "and you'll be able to find Devibun"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse"
+ },
+ "274": {
+  "name": "Jackalope",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/jackalope.html",
+  "zodiac": 10,
+  "rarity": 6,
+  "locations": [
+   "2011 Easter Event. Currently cannot be captured"
+  ]
+ },
+ "276": {
+  "name": "Prototype Zero",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/prototype-zero.html",
+  "zodiac": 18,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "2011 Easter Event. Currently cannot be captured. West Summer Road"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move_up": "Fireblade",
+  "special": "Time Warp",
+  "other": "Life Tap"
+ },
+ "278": {
+  "name": "Beaster",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/beaster.html",
+  "zodiac": 12,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "2011 Easter Event. Currently cannot be captured. Swirly Dock"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Mecha-Hop",
+  "special": "Disease",
+  "other": "Zodiac Strength"
+ },
+ "280": {
+  "name": "Metalear",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/metalear.html",
+  "zodiac": 22,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "2011 Easter Event. Currently cannot be captured in the wild. Trollworthy Bridge"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse"
+ },
+ "282": {
+  "name": "Friedrich",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/04/friedrich.html",
+  "zodiac": 6,
+  "rarity": 5,
+  "locations": [
+   "Friedrich can no longer be caught at Marshamarsha Marsh",
+   "MadBeetch Rapids"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut"
+ },
+ "284": {
+  "name": "Bandito",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/bandito.html",
+  "zodiac": 8,
+  "rarity": 2,
+  "archetype": 1,
+  "attack": 2.5,
+  "defense": 1.0,
+  "locations": [
+   "All Moga tamers combined must beat 5 million Banditos by May 6th to open the Great Pinata and give Bandito as a free gift!"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Flying Burrito",
+  "zodiac_move_up": "Donkey Punch",
+  "special": "Blind",
+  "other": "Healing Shield"
+ },
+ "286": {
+  "name": "Kittenstar",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/kittenstar.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "You can buy a level 10 Kittenstar for 50 Moga Cash"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Shooting Star",
+  "special": "Healing Shield"
+ },
+ "288": {
+  "name": "Edgar",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/edgar.html",
+  "zodiac": 6,
+  "rarity": 1,
+  "archetype": 3,
+  "attack": 1.0,
+  "defense": 1.0,
+  "locations": [
+   "When you buy a Kittenstar you get to give one Level 3 Edgar to a friend"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Nevermore",
+  "special": "Disease"
+ },
+ "290": {
+  "name": "Vangelis",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/vangelis.html",
+  "zodiac": 14,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "The Murderhorn after completing the quest Beat the Murderhorn"
+  ]
+ },
+ "292": {
+  "name": "Dirge",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/dirge.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Eye of Hades after completing the quest Beat Eye of Hades"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Horny Onslaught",
+  "special": "Time Warp",
+  "other": "Shield of Thorns"
+ },
+ "294": {
+  "name": "Ravenous",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/ravenous.html",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Orions Chalice after completing quest Beat Orions Chalice"
+  ]
+ },
+ "296": {
+  "name": "Ant",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/ant.html",
+  "zodiac": 18,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Corpsemaker Supreme"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Double Robo",
+  "special": "Zodiac Vulnerability",
+  "other": "Zodiac Weakness"
+ },
+ "298": {
+  "name": "Argos",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/argos.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "The Terrordome"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Double Robo",
+  "special": "Zodiac Vulnerability",
+  "other": "Zodiac Weakness"
+ },
+ "300": {
+  "name": "Azure",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/06/azure.html",
+  "zodiac": 22,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "Could be bought for Moga cash from June 24th - June 29th 2011"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Chariot of Fire",
+  "special": "Healing Shield"
+ },
+ "302": {
+  "name": "Target",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/06/target.html",
+  "zodiac": 8,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Desert Gateway Cadet Collection"
+  ]
+ },
+ "304": {
+  "name": "Firefox",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/firefox.html",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "The Atahualpa"
+  ]
+ },
+ "306": {
+  "name": "Seraph",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/06/seraph.html",
+  "zodiac": 22,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Not Yet Released"
+  ]
+ },
+ "308": {
+  "name": "Kurogane",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/06/kurogane.html",
+  "zodiac": 12,
+  "rarity": 6,
+  "archetype": 2,
+  "attack": 2.5,
+  "defense": 4.5,
+  "locations": [
+   "Boruff's Unpleasantry"
+  ]
+ },
+ "310": {
+  "name": "Ie",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/ie.html",
+  "zodiac": 22,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5
+ },
+ "312": {
+  "name": "Fishleg",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/fishleg.html",
+  "zodiac": 20,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0
+ },
+ "314": {
+  "name": "Glowbug",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/glowbug.html",
+  "zodiac": 8,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Daemon's Dojo"
+  ]
+ },
+ "316": {
+  "name": "Stareaver",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/05/stareaver.html",
+  "zodiac": 8,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5
+ },
+ "318": {
+  "name": "Scud",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/scud.html",
+  "zodiac": 22,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Everywhere (During the 2011",
+   "4th of July Event)"
+  ]
+ },
+ "320": {
+  "name": "Bladewing",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/06/bladewing.html",
+  "zodiac": 14,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "Everywhere during 4th of July Event (Event Ends July 11th",
+   "2011)"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Razorbeak",
+  "zodiac_move_up": "Flying Lancer",
+  "special": "Vampire Embrace",
+  "other": "Confuse"
+ },
+ "322": {
+  "name": "Dewdevil",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/dewdevil.html",
+  "zodiac": 22,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From PeePee"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Tremble",
+  "unknown_moves": [
+   "Life Trap"
+  ],
+  "other": "Disease"
+ },
+ "324": {
+  "name": "Mantra",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/mantra.html",
+  "zodiac": 8,
+  "rarity": 3,
+  "locations": [
+   "Sunshire Cadet Collection"
+  ]
+ },
+ "326": {
+  "name": "Harayama",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/harayama.html",
+  "zodiac": 20,
+  "rarity": 4,
+  "locations": [
+   "Spiral Fields Master Collection"
+  ]
+ },
+ "328": {
+  "name": "Jacob",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/jacob.html",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Mogan"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Unrequited Love",
+  "zodiac_move_up": "Full Moon",
+  "special": "Happy Feet",
+  "other": "Vulnerability"
+ },
+ "330": {
+  "name": "Bunglon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/bunglon.html",
+  "locations": [
+   "Not Yet Released"
+  ]
+ },
+ "332": {
+  "name": "Tyr",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/tyr.html",
+  "locations": [
+   "Not Yet Available"
+  ]
+ },
+ "334": {
+  "name": "Centurion",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/centurion.html",
+  "locations": [
+   "Not Yet Released"
+  ]
+ },
+ "336": {
+  "name": "Boxer",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/boxer.html",
+  "zodiac": 4,
+  "rarity": 4,
+  "locations": [
+   "Lower Windhym Master Collection"
+  ]
+ },
+ "338": {
+  "name": "Mojito",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/mojito.html",
+  "zodiac": 12,
+  "rarity": 4,
+  "locations": [
+   "Spiral Fields Cadet Collection"
+  ]
+ },
+ "340": {
+  "name": "Tambo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/tambo.html",
+  "zodiac": 22,
+  "rarity": 3,
+  "locations": [
+   "Evolves From Tama"
+  ]
+ },
+ "342": {
+  "name": "Olerk",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/olerk.html",
+  "zodiac": 2,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Evolves From Vuvu"
+  ]
+ },
+ "344": {
+  "name": "Phantar",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/phantar.html",
+  "zodiac": 8,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Not Yet Available"
+  ]
+ },
+ "346": {
+  "name": "Elque",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/elque.html",
+  "zodiac": 12,
+  "rarity": 5,
+  "locations": [
+   "Emerald Forest Cadet Collection"
+  ]
+ },
+ "348": {
+  "name": "Shadowstar",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/shadowstar.html",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Owlreed"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Hootenanny",
+  "special": "Shield of Thorns"
+ },
+ "350": {
+  "name": "Juggernaut",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/juggernaut.html",
+  "zodiac": 4,
+  "rarity": 6,
+  "archetype": 2,
+  "attack": 2.5,
+  "defense": 4.5,
+  "locations": [
+   "Evolves From Yoake"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Siege Engine",
+  "special": "Zodiac Armor"
+ },
+ "352": {
+  "name": "Plasmadon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/plasmadon.html",
+  "zodiac": 20,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Not Yet Available"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse"
+ },
+ "354": {
+  "name": "Goatsabee",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/goatsabee.html",
+  "zodiac": 6,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "Evolves From Wasabee"
+  ]
+ },
+ "356": {
+  "name": "Igneon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/igneon.html",
+  "zodiac": 6,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Tiano"
+  ]
+ },
+ "360": {
+  "name": "Chuuzilla",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/chuuzilla.html",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Chuuchilla"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Smoke Screen",
+  "special": "Poison"
+ },
+ "362": {
+  "name": "Hattori",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/hattori.html",
+  "zodiac": 18,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Hanzo"
+  ]
+ },
+ "364": {
+  "name": "Sagithor",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/sagithor.html",
+  "zodiac": 18,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Evolves From Knightaur"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Hair Fire",
+  "special": "Precision"
+ },
+ "366": {
+  "name": "Swirlicorn",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/swirlicorn.html",
+  "zodiac": 18,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Alejandro"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Double Dip",
+  "special": "Life Tap",
+  "other": "Healing Shield"
+ },
+ "368": {
+  "name": "Unigon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/unigon.html",
+  "zodiac": 16,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Nebugon"
+  ]
+ },
+ "370": {
+  "name": "Flam",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/flam.html",
+  "zodiac": 14,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "From the Dead Heat Item in August 2011. Currently Unavailable"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Burning Burp",
+  "special": "Blind"
+ },
+ "372": {
+  "name": "Yugel",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/yugel.html",
+  "zodiac": 14,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Colibri"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Snapper",
+  "special": "Regrowth"
+ },
+ "374": {
+  "name": "Chell",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/chell.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "locations": [
+   "Darkwood Master Collection"
+  ]
+ },
+ "376": {
+  "name": "Groot",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/groot.html",
+  "zodiac": 14,
+  "rarity": 3,
+  "locations": [
+   "Upper Windhym Cadet Collection"
+  ]
+ },
+ "378": {
+  "name": "Shellack",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/shellack.html",
+  "zodiac": 24,
+  "rarity": 3,
+  "locations": [
+   "Lighthouse Cadet Collection"
+  ]
+ },
+ "380": {
+  "name": "Garuda",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/garuda.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Horus"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Brazen Claw",
+  "zodiac_move_up": "Eternal Eagle",
+  "special": "Stoneskin",
+  "other": "Confuse"
+ },
+ "382": {
+  "name": "Darcy",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/darcy.html",
+  "zodiac": 24,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Surf Islands Master Collection"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Fancy Pants",
+  "special": "Deadeye"
+ },
+ "384": {
+  "name": "Eon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/eon.html",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5
+ },
+ "386": {
+  "name": "Vampiron",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/vampiron.html",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Everywhere once you complete Halloween Event Part 2"
+  ],
+  "zodiac_move_up": "Fangdrinker",
+  "special": "Vampire Embrace",
+  "other": "Shield of Thorns"
+ },
+ "390": {
+  "name": "Jet",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/jet.html",
+  "zodiac": 4,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "July 29",
+   "2011 Can Be Purchased For A Limited Time"
+  ],
+  "physical": "Headbutt",
+  "zodiac_move": "Head Slam",
+  "special": "Star Claws",
+  "other": "Confuse"
+ },
+ "392": {
+  "name": "Knine",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/06/knine.html",
+  "zodiac": 10,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Not Available To Purchase"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Bad Dog",
+  "special": "Disease",
+  "other": "Confuse"
+ },
+ "396": {
+  "name": "Zerk",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/zerk.html",
+  "zodiac": 18,
+  "rarity": 8,
+  "archetype": 2,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves from Basont. Wild Blades Chance Item Event (Month of September 2011)"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Bloodlust",
+  "special": "Confuse"
+ },
+ "400": {
+  "name": "North Kittenstar",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/north-kittenstar.html",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 2,
+  "attack": 3.0,
+  "defense": 5.0,
+  "locations": [
+   "Celestial Festival December 2011",
+   "Super Spin"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Drowsy Dance",
+  "special": "Healing Shield"
+ },
+ "402": {
+  "name": "Eclipse",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/eclipse.html",
+  "zodiac": 12,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves From Blackfang"
+  ],
+  "special": "Stoneskin"
+ },
+ "404": {
+  "name": "Edgehog",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/edgehog.html",
+  "zodiac": 16,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Sky Shop"
+  ]
+ },
+ "406": {
+  "name": "Hell Mongrel",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/hell-mongrel.html",
+  "zodiac": 4,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Chiberus"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "unknown_moves": [
+   "Breath",
+   "Stylx Chaser"
+  ],
+  "special": "Disease"
+ },
+ "408": {
+  "name": "Meano",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/meano.html",
+  "zodiac": 4,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Booly"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Massive Blade",
+  "special": "Zodiac Strength",
+  "other": "Armor"
+ },
+ "410": {
+  "name": "Rooney",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/rooney.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Evolves From Brolo"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Vicious Pitchfork",
+  "zodiac_move_up": "Wretched Split",
+  "special": "Cripple",
+  "other": "Strength"
+ },
+ "412": {
+  "name": "Blackfang",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/blackfang.html",
+  "zodiac": 12,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Sunshire Master Collection"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Untamed Whistle",
+  "zodiac_move_up": "Call of the Wild",
+  "special": "Precision",
+  "other": "Stoneskin"
+ },
+ "414": {
+  "name": "Crescent Fresh",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/crescent-fresh.html",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Peninsula Master Collection"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Mintspear",
+  "special": "Zodiac Strength"
+ },
+ "416": {
+  "name": "Raj",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/raj.html",
+  "zodiac": 16,
+  "rarity": 5,
+  "locations": [
+   "Heavenly Greens Master Collection"
+  ]
+ },
+ "418": {
+  "name": "Kebaba",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/kebaba.html",
+  "zodiac": 4,
+  "rarity": 4,
+  "locations": [
+   "Heavenly Greens Cadet Collection"
+  ]
+ },
+ "420": {
+  "name": "Velvia",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/velvia.html",
+  "zodiac": 12,
+  "rarity": 4,
+  "locations": [
+   "Upper Windhym Master Collection"
+  ]
+ },
+ "422": {
+  "name": "Warplet",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/warplet.html",
+  "zodiac": 24,
+  "rarity": 3,
+  "locations": [
+   "Peninsula Cadet Collection"
+  ]
+ },
+ "424": {
+  "name": "Claude",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/claude.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "locations": [
+   "Sitnalta Master Collection"
+  ]
+ },
+ "426": {
+  "name": "Bristol",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/bristol.html",
+  "zodiac": 22,
+  "rarity": 3,
+  "locations": [
+   "Sitnalta Cadet Collection"
+  ]
+ },
+ "428": {
+  "name": "Mogan",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/mogan.html",
+  "zodiac": 14,
+  "rarity": 6,
+  "locations": [
+   "Emerald Forest Master Collection"
+  ]
+ },
+ "430": {
+  "name": "Glab",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/glab.html",
+  "zodiac": 8,
+  "rarity": 3,
+  "locations": [
+   "Surf Islands Cadet Collection"
+  ]
+ },
+ "432": {
+  "name": "Fassbender",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/fassbender.html",
+  "zodiac": 16,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Lighthouse Master Collection"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Open Wide",
+  "zodiac_move_up": "Seductive Smile",
+  "special": "Weakness"
+ },
+ "434": {
+  "name": "Piglore",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/piglore.html",
+  "zodiac": 14,
+  "rarity": 4,
+  "locations": [
+   "Desert Gateway Master Collection"
+  ]
+ },
+ "436": {
+  "name": "Peejay",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/peejay.html",
+  "zodiac": 6,
+  "rarity": 4,
+  "locations": [
+   "North Desert Cadet Collection"
+  ]
+ },
+ "438": {
+  "name": "Mousemallow",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/mousemallow.html",
+  "zodiac": 2,
+  "rarity": 4,
+  "locations": [
+   "Lower Pueblonia Cadet Collection"
+  ]
+ },
+ "440": {
+  "name": "Nox",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/nox.html",
+  "zodiac": 4,
+  "rarity": 5,
+  "locations": [
+   "Lower Pueblonia Master Collection"
+  ]
+ },
+ "442": {
+  "name": "Pugup",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/pugup.html",
+  "locations": [
+   "Greater Pueblonia Cadet Collection"
+  ]
+ },
+ "444": {
+  "name": "Axeberry",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/axeberry.html",
+  "zodiac": 12,
+  "rarity": 5,
+  "locations": [
+   "Greater Pueblonia Master Collection"
+  ]
+ },
+ "446": {
+  "name": "Wastrel",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/wastrel.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "locations": [
+   "Wastelands Master Collection"
+  ]
+ },
+ "448": {
+  "name": "Cherlampeter",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/cherlampeter.html",
+  "zodiac": 8,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Wastelands Cadet Collection"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Hosebeast",
+  "zodiac_move_up": "Tile Crawler",
+  "special": "Poison",
+  "other": "Blind"
+ },
+ "450": {
+  "name": "Barong",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/barong.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "North Desert Master Collection"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Spirit Dance",
+  "zodiac_move_up": "Guardian Force",
+  "special": "Time Warp",
+  "other": "Armor"
+ },
+ "452": {
+  "name": "Chezvice",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/07/chezvice.html",
+  "zodiac": 12,
+  "rarity": 4,
+  "locations": [
+   "Lower Windhym Cadet Collection"
+  ]
+ },
+ "456": {
+  "name": "Frostfang",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/frostfang.html",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves from Saphirz"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Icebreath",
+  "special": "Healing Shield"
+ },
+ "458": {
+  "name": "Dead Heat",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/dead-heat.html",
+  "zodiac": 2,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves From Flam"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Over Baked",
+  "zodiac_move_up": "Too Crispy",
+  "special": "Confuse"
+ },
+ "460": {
+  "name": "Valgore",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/valgore.html",
+  "zodiac": 18,
+  "rarity": 8,
+  "archetype": 3,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves From Dead Heat"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Conflagration",
+  "special": "Life Tap",
+  "other": "Armor"
+ },
+ "462": {
+  "name": "Ronal",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/ronal.html",
+  "zodiac": 12,
+  "rarity": 3,
+  "archetype": 2,
+  "attack": 1.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves from Dinho"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Power Punt",
+  "special": "Zodiac Strength",
+  "other": "Confuse"
+ },
+ "466": {
+  "name": "Basont",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/basont.html",
+  "zodiac": 12,
+  "rarity": 6,
+  "archetype": 2,
+  "attack": 2.5,
+  "defense": 4.5,
+  "locations": [
+   "Evolves From Knives"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Jawbreaker",
+  "special": "Precision"
+ },
+ "468": {
+  "name": "Brooster",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/brooster.html",
+  "zodiac": 12,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Sunshire"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Tailfeathers",
+  "special": "Stoneskin",
+  "other": "Blind"
+ },
+ "470": {
+  "name": "Anini",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/anini.html",
+  "zodiac": 24,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves from Anee"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move_up": "Dangly Bit",
+  "special": "Stoneskin",
+  "other": "Regenerate"
+ },
+ "476": {
+  "name": "Cloyd",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/cloyd.html",
+  "zodiac": 4,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves From Pwee"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Gullet Rumble",
+  "special": "Confuse",
+  "other": "Blind"
+ },
+ "478": {
+  "name": "Crystagon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/crystagon.html",
+  "zodiac": 10,
+  "rarity": 7,
+  "archetype": 2,
+  "attack": 3.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves from Zeit"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Fourth Dimension",
+  "special": "Poison Trap",
+  "other": "Stoneskin"
+ },
+ "480": {
+  "name": "Deelish",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/deelish.html",
+  "zodiac": 12,
+  "rarity": 7,
+  "archetype": 2,
+  "attack": 3.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves From Sweetish"
+  ]
+ },
+ "482": {
+  "name": "Devilbait",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/devilbait.html",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Quest",
+   "June 2012 Rise of the Valkyries"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Chimney Wisp",
+  "zodiac_move_up": "Smoke Stalker",
+  "special": "Confuse",
+  "other": "Stoneskin"
+ },
+ "484": {
+  "name": "Ella",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/ella.html",
+  "zodiac": 16,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Siri"
+  ]
+ },
+ "492": {
+  "name": "Rosette",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/rosette.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Purchase. Evolves Into Jackrose"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Hot Potato",
+  "zodiac_move_up": "Cinderfist",
+  "special": "Blind",
+  "other": "Time Warp"
+ },
+ "494": {
+  "name": "Jackrose",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/jackrose.html",
+  "zodiac": 10,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Purchase"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Hypnohead",
+  "zodiac_move_up": "Ruby Red",
+  "special": "Confuse",
+  "other": "Vulnerability"
+ },
+ "498": {
+  "name": "Powerbear",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/powerbear.html",
+  "zodiac": 22,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Every Area During Halloween Event 2011"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Sleep Screaming",
+  "special": "Stoneskin",
+  "other": "Cripple"
+ },
+ "500": {
+  "name": "Alleaux",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/08/alleaux.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves from Alyx"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Great Cat",
+  "special": "Shield of Thorns",
+  "other": "Blind"
+ },
+ "502": {
+  "name": "Sheriff",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/sheriff.html",
+  "zodiac": 2,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves from Munyu"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "unknown_moves": [
+   "Woolf Bully"
+  ],
+  "special": "Zodiac Strength"
+ },
+ "504": {
+  "name": "Pox",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/pox.html",
+  "zodiac": 16,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Boxer"
+  ]
+ },
+ "508": {
+  "name": "Saphirz",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/saphirz.html",
+  "zodiac": 24,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Can be Purchased for Moga Cash During the Month of October"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Jewel Blitz",
+  "special": "Poison Trap"
+ },
+ "512": {
+  "name": "Ariadne",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/ariadne.html",
+  "zodiac": 2,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves from Orbz"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Riding Spinners",
+  "special": "Confuse",
+  "other": "Poison Trap"
+ },
+ "516": {
+  "name": "Zuki",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/zuki.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Nomy"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Burrowing Bump",
+  "unknown_moves": [
+   "Thick Thumb"
+  ],
+  "special": "Disease",
+  "other": "Blind"
+ },
+ "522": {
+  "name": "Knives",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/knives.html",
+  "zodiac": 20,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Wild Blades Chance Item Event (Month of September 2011)"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Grumpy Claws",
+  "special": "Regenerate"
+ },
+ "526": {
+  "name": "Rock Lobster",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/rock-lobster.html",
+  "zodiac": 12,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Pluksop"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Double Vision",
+  "special": "Regenerate",
+  "other": "Vampire Embrace"
+ },
+ "528": {
+  "name": "Stego",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/stego.html",
+  "zodiac": 4,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves From Eefree"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Spike Crash",
+  "special": "Shield of Thorns",
+  "other": "Blind"
+ },
+ "530": {
+  "name": "Shadowstrike",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/shadowstrike.html",
+  "zodiac": 14,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Winja"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Fellswoop",
+  "special": "Confuse",
+  "other": "Cripple"
+ },
+ "532": {
+  "name": "Bhino",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/09/bhino.html",
+  "zodiac": 24,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves from Pigloo"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Pigsticker"
+ },
+ "540": {
+  "name": "Warden",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/warden.html",
+  "zodiac": 20,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Tippy"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "unknown_moves": [
+   "Capricorn"
+  ],
+  "zodiac_move_up": "Face Antler",
+  "special": "Shield of Thorns",
+  "other": "Armor"
+ },
+ "542": {
+  "name": "Thorn",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/thorn.html",
+  "zodiac": 16,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Evolves From Nar"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Steel Rake",
+  "special": "Shield of Thorns",
+  "other": "Clumsy"
+ },
+ "544": {
+  "name": "Toro",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/toro.html",
+  "zodiac": 4,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Evolves From Beefee"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Bovine Gore",
+  "special": "Strength",
+  "other": "Armor"
+ },
+ "546": {
+  "name": "Bock",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/bock.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves from Mimple"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move_up": "Cotton Crush",
+  "special": "Confuse"
+ },
+ "548": {
+  "name": "Lungs",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/lungs.html",
+  "zodiac": 22,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves From Jag"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Feeding Frenzy",
+  "special": "Healing Shield",
+  "other": "Clumsy"
+ },
+ "550": {
+  "name": "Pulpo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/pulpo.html",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Evolves From Paul"
+  ],
+  "unknown_moves": [
+   "Unknown",
+   "Unknown"
+  ],
+  "special": "Poison",
+  "other": "Blind"
+ },
+ "552": {
+  "name": "Allegro",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/allegro.html",
+  "zodiac": 14,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves From Tutu"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Backfist Paw",
+  "special": "Happy Feet",
+  "other": "Deaden"
+ },
+ "554": {
+  "name": "Gravedigger",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/gravedigger.html",
+  "zodiac": 12,
+  "rarity": 8,
+  "archetype": 3,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves from Frostfang"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Hot Blooded",
+  "special": "Vampire Embrace"
+ },
+ "556": {
+  "name": "Volpeo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/volpeo.html",
+  "zodiac": 6,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Peafyx"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Tail Flourish",
+  "special": "Happy Feet",
+  "other": "Precision"
+ },
+ "558": {
+  "name": "Gnarknight",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/gnarknight.html",
+  "zodiac": 24,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Gnarwhale"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Seahorse Slam",
+  "special": "Shield of Thorns"
+ },
+ "560": {
+  "name": "Minotaur",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/minotaur.html",
+  "zodiac": 4,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Tauron"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Bloodlust Smash",
+  "special": "Strength",
+  "other": "Vulnerability"
+ },
+ "562": {
+  "name": "Ozake",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/ozake.html",
+  "zodiac": 22,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Twister"
+  ]
+ },
+ "564": {
+  "name": "Albion",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/albion.html",
+  "zodiac": 16,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From A.C"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Shredder",
+  "special": "Deadeye"
+ },
+ "566": {
+  "name": "Mimpi",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/10/mimpi.html",
+  "zodiac": 16,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves From Teef"
+  ]
+ },
+ "568": {
+  "name": "Yuki",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/yuki.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Ikki"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Fox Flurry",
+  "special": "Happy Feet",
+  "other": "Precision"
+ },
+ "570": {
+  "name": "Brolo",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/brolo.html",
+  "zodiac": 16,
+  "rarity": 3,
+  "archetype": 1,
+  "attack": 3.0,
+  "defense": 1.0,
+  "locations": [
+   "Evolves From Trolo"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Devil Daze",
+  "special": "Zodiac Strength"
+ },
+ "572": {
+  "name": "Dumboocto",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/dumboocto.html",
+  "zodiac": 24,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves From Cathulu"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Cone Crush",
+  "special": "Armor"
+ },
+ "580": {
+  "name": "Trufflefant",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/trufflefant.html",
+  "zodiac": 20,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Buffant"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "unknown_moves": [
+   "Dead By Cake"
+  ],
+  "special": "Zodiac Strength",
+  "other": "Cripple"
+ },
+ "586": {
+  "name": "Spwinder",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/spwinder.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Evolves From Electrotter"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Megawatt Maim",
+  "special": "Zodiac Strength",
+  "other": "Blind"
+ },
+ "612": {
+  "name": "Beartrap",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/beartrap.html",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves From Southpaw"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Lethal Cuffs",
+  "special": "Cripple"
+ },
+ "614": {
+  "name": "Blanch",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/blanch.html",
+  "zodiac": 10,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves from Tambo"
+  ]
+ },
+ "616": {
+  "name": "Birdrodent",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/birdrodent.html",
+  "zodiac": 6,
+  "rarity": 6,
+  "archetype": 3,
+  "attack": 3.5,
+  "defense": 3.5,
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Rat Snap",
+  "special": "Poison Trap"
+ },
+ "628": {
+  "name": "Drakos",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/drakos.html",
+  "zodiac": 4,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Black Gold"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Horny Onslaught",
+  "special": "Time Warp",
+  "other": "Shield of Thorns"
+ },
+ "630": {
+  "name": "Bunyobomb",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/bunyobomb.html",
+  "zodiac": 2,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5,
+  "locations": [
+   "Quest"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Detonate",
+  "zodiac_move_up": "Greek Fire",
+  "other": "Blind"
+ },
+ "634": {
+  "name": "Arion",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/arion.html",
+  "zodiac": 12,
+  "rarity": 3,
+  "archetype": 3,
+  "attack": 2.0,
+  "defense": 2.0,
+  "locations": [
+   "January 2012 Monthly Chance Offer"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Wing Buffet",
+  "unknown_moves": [
+   "Ominous Hangover"
+  ],
+  "special": "Precision",
+  "other": "Strength"
+ },
+ "640": {
+  "name": "Corgito",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/corgito.html",
+  "zodiac": 6,
+  "rarity": 2,
+  "archetype": 1,
+  "attack": 2.5,
+  "defense": 1.0,
+  "locations": [
+   "March 2012",
+   "Luck of the Irish Monthly Chance Offer"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Heel Nip",
+  "zodiac_move_up": "Moga Muster",
+  "special": "Cripple",
+  "other": "Vulnerability"
+ },
+ "668": {
+  "name": "Kirin",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/kirin.html",
+  "zodiac": 22,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Nightmare"
+  ],
+  "special": "Cauterize",
+  "other": "Happy Feet"
+ },
+ "676": {
+  "name": "Grimmace",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/grimmace.html",
+  "zodiac": 18,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "November 2011 Soul Harvest Chance Offer"
+  ],
+  "special": "Poison Trap",
+  "other": "Blind"
+ },
+ "678": {
+  "name": "Reaper",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/reaper.html",
+  "zodiac": 20,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Grimmace",
+   "November 2011 Soul Harvest Chance Offer"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move_up": "Death Shackle",
+  "special": "Disease",
+  "other": "Poison"
+ },
+ "680": {
+  "name": "Soulcleaver",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/soulcleaver.html",
+  "zodiac": 10,
+  "rarity": 8,
+  "archetype": 3,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves From Reaper",
+   "November 2011 Soul Harvest Chance Offer"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Soul Crush",
+  "special": "Regenerate",
+  "other": "Cripple"
+ },
+ "682": {
+  "name": "Kysebok",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/11/kysebok.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Smok"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Rancid Boomer",
+  "zodiac_move_up": "Yellow Haze",
+  "special": "Disease",
+  "other": "Poison"
+ },
+ "684": {
+  "name": "Korozinu",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/korozinu.html",
+  "zodiac": 14,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves From Kysebok"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Erosive Trails",
+  "zodiac_move_up": "Vitriolic Illusion",
+  "special": "Disease",
+  "other": "Confuse"
+ },
+ "686": {
+  "name": "Tawakan",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/tawakan.html",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Sky Shop"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "special": "Precision"
+ },
+ "690": {
+  "name": "Bureti",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/bureti.html",
+  "zodiac": 24,
+  "rarity": 4,
+  "archetype": 3,
+  "attack": 2.5,
+  "defense": 2.5
+ },
+ "692": {
+  "name": "Cherubis",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/cherubis.html",
+  "zodiac": 8,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "December 2011 Celestial Festival Chance Offer"
+  ]
+ },
+ "694": {
+  "name": "Basilisk",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/basilisk.html",
+  "zodiac": 8,
+  "rarity": 6,
+  "archetype": 1,
+  "attack": 4.5,
+  "defense": 2.5,
+  "locations": [
+   "Evolves From Cherubis",
+   "December 2011 Celestial Festival Chance Offer"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Unkind Grin",
+  "zodiac_move_up": "Toxic Glare",
+  "special": "Shield of Thorns",
+  "other": "Poison"
+ },
+ "696": {
+  "name": "Archaeon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2011/12/archaeon.html",
+  "zodiac": 16,
+  "rarity": 8,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves From Basilisk",
+   "December 2011 Celestial Festival Chance Offer"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "unknown_moves": [
+   "Falling Stars"
+  ],
+  "special": "Healing Shield"
+ },
+ "698": {
+  "name": "Wretch",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/wretch.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Mogapocalypse",
+   "January 2012 Monthly Chance Event. Evolves Into Mercykiller"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Fester Surge",
+  "special": "Poison Trap"
+ },
+ "700": {
+  "name": "Dark Seraph",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/dark-seraph.html",
+  "zodiac": 22,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Mogapocalypse Monthly Chance Offer January 2012"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Shadow Veil",
+  "special": "Shield of Thorns",
+  "other": "Healing Shield"
+ },
+ "702": {
+  "name": "Mercykiller",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/mercykiller.html",
+  "zodiac": 20,
+  "rarity": 8,
+  "archetype": 3,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves from Wretch"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Unholy Steel",
+  "zodiac_move_up": "Savage Swing",
+  "special": "Precision",
+  "other": "Healing Shield"
+ },
+ "704": {
+  "name": "Ariesthor",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/ariesthor.html",
+  "zodiac": 2,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Evolves From Ibex"
+  ],
+  "unknown_moves": [
+   "?",
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "706": {
+  "name": "Skuxette",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/skuxette.html",
+  "zodiac": 8,
+  "rarity": 4,
+  "archetype": 2,
+  "attack": 1.5,
+  "defense": 3.5,
+  "locations": [
+   "Evolves From Skuzy"
+  ],
+  "unknown_moves": [
+   "?",
+   "?",
+   "?",
+   "?",
+   "?",
+   "?"
+  ]
+ },
+ "708": {
+  "name": "Cobragon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/cobragon.html",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Evolves From Tenpac"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Snake Claw",
+  "zodiac_move_up": "Cobra Strike",
+  "special": "Poison",
+  "other": "Precision"
+ },
+ "720": {
+  "name": "Blumpty",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/blumpty.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "April 2012 Monthly Chance Offer"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Shellcracker",
+  "zodiac_move_up": "Shell Shock",
+  "special": "Zodiac Vulnerability",
+  "other": "Life Tap"
+ },
+ "726": {
+  "name": "Dark Gryph",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/dark-gryph.html",
+  "zodiac": 10,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Mogapocalype Monthly Chance Offer January 2012"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "unknown_moves": [
+   "Star Scream"
+  ],
+  "special": "Confuse"
+ },
+ "728": {
+  "name": "Gremlin",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/gremlin.html",
+  "zodiac": 2,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "Mogapocalypse",
+   "January 2012 Monthly Chance Event. Super Spin"
+  ],
+  "zodiac_move": "Injuring Insult",
+  "unknown_moves": [
+   "Fast Feet"
+  ]
+ },
+ "730": {
+  "name": "Carnage",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/carnage.html",
+  "zodiac": 2,
+  "rarity": 8,
+  "archetype": 3,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves from Gremlin. Mogapocalypse Chance Item Event (Month of January 2012)"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Rampage",
+  "zodiac_move_up": "Shield of Thorns",
+  "special": "Vampire Embrace"
+ },
+ "732": {
+  "name": "Havoc",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/havoc.html",
+  "zodiac": 18,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Mogapocalypse Monthly Chance January 2012. Super Spin"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Rampage",
+  "special": "Shield of Thorns",
+  "other": "Vampire Embrace"
+ },
+ "734": {
+  "name": "Hellhound",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/01/hellhound.html",
+  "zodiac": 18,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Mogapocalypse January 2012 Monthly Chance Offer"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Firestorm",
+  "zodiac_move_up": "Hellfire"
+ },
+ "736": {
+  "name": "Heartache",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/heartache.html",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Cupid's Enchantment Monthly Chance Offer February 2012"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Sweet Eyes",
+  "special": "Life Tap",
+  "other": "Zodiac Weakness"
+ },
+ "738": {
+  "name": "Heartbreaker",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/heartbreaker.html",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Cupid's Enchantment Monthly Chance Offer February 2012. Evolves From Heartache"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move": "Dream Invasion",
+  "zodiac_move_up": "Cosmic Sword",
+  "special": "Vampire Embrace",
+  "other": "Weakness"
+ },
+ "740": {
+  "name": "Sharebear",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/sharebear.html",
+  "zodiac": 22,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Powerbear"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move_up": "Sharebeam",
+  "special": "Regrowth",
+  "other": "Armor"
+ },
+ "742": {
+  "name": "Nian",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/nian.html",
+  "zodiac": 24,
+  "rarity": 8,
+  "archetype": 3,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Cupid's Enchantment Monthly Chance Offer February 2012"
+  ],
+  "zodiac_move": "Good Omen",
+  "zodiac_move_up": "Lucky Scales",
+  "special": "Regenerate",
+  "other": "Precision"
+ },
+ "744": {
+  "name": "Chidi",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/chidi.html",
+  "zodiac": 24,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "Black Katanas February 2012 Monthly Chance Offer. Evolves into Shaka"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Shadowdust",
+  "zodiac_move_up": "Weighted Cape",
+  "special": "Zodiac Vulnerability",
+  "other": "Vulnerability"
+ },
+ "748": {
+  "name": "Bushidon",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/bushidon.html",
+  "zodiac": 4,
+  "rarity": 8,
+  "archetype": 2,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves From Samuron. February 2012 Monthly Chance Offer"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Wing Sword",
+  "zodiac_move_up": "Blade Buffet",
+  "special": "Zodiac Strength",
+  "other": "Strength"
+ },
+ "750": {
+  "name": "Dauthus",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/02/dauthus.html",
+  "zodiac": 12,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "Heavenly Greens Gate"
+  ],
+  "physical": "Kick",
+  "physical_up": "Roundhouse",
+  "zodiac_move_up": "Putrefaction",
+  "special": "Disease",
+  "other": "Vampire Embrace"
+ },
+ "756": {
+  "name": "Clurich",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/clurich.html",
+  "zodiac": 14,
+  "rarity": 5,
+  "archetype": 1,
+  "attack": 4.0,
+  "defense": 2.0,
+  "locations": [
+   "March 2012 Monthly Luck of the Irish Chance Offer. Evolves into Darrig"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move": "Pot Smash",
+  "zodiac_move_up": "Pot of Mold",
+  "special": "Healing Shield",
+  "other": "Disease"
+ },
+ "758": {
+  "name": "Darrig",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/darrig.html",
+  "zodiac": 14,
+  "rarity": 7,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves From Clurich. March 2012 Luck of the Irish Monthly Chance Offer"
+  ],
+  "physical": "Punch",
+  "physical_up": "Uppercut",
+  "zodiac_move_up": "Molotov Spray",
+  "special": "Strength",
+  "other": "Vulnerability"
+ },
+ "764": {
+  "name": "Bonejaws",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/bonejaws.html",
+  "zodiac": 12,
+  "rarity": 4,
+  "archetype": 1,
+  "attack": 3.5,
+  "defense": 1.5,
+  "locations": [
+   "May 2012 Monthly Chance Offer"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Toothy Chomp",
+  "special": "Shield of Thorns"
+ },
+ "766": {
+  "name": "Chumguppy",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/chumguppy.html",
+  "zodiac": 16,
+  "rarity": 5,
+  "archetype": 2,
+  "attack": 2.0,
+  "defense": 4.0,
+  "locations": [
+   "May 2012 Monthly Chance Offer. Evolves into Sherman"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "zodiac_move": "Chum Bucket",
+  "zodiac_move_up": "Chum Dumpster",
+  "special": "Strength",
+  "other": "Disease"
+ },
+ "788": {
+  "name": "Cratchet",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/cratchet.html",
+  "zodiac": 8,
+  "rarity": 5,
+  "archetype": 3,
+  "attack": 3.0,
+  "defense": 3.0,
+  "locations": [
+   "Evolves into Costrakhan",
+   "July 2012 Claws of Rage Chance Offer"
+  ],
+  "physical": "Headbutt",
+  "physical_up": "Head Slam",
+  "unknown_moves": [
+   "Hatching Claw"
+  ],
+  "special": "Stoneskin"
+ },
+ "790": {
+  "name": "Costrakhan",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/costrakhan.html",
+  "zodiac": 8,
+  "rarity": 7,
+  "archetype": 3,
+  "attack": 4.0,
+  "defense": 4.0,
+  "locations": [
+   "Evolves From Cratchet",
+   "July 2012 Claws of Rage Chance Offer"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Scissor Claw",
+  "zodiac_move_up": "Pincer Rend",
+  "unknown_moves": [
+   "Life Trap"
+  ],
+  "other": "Precision"
+ },
+ "792": {
+  "name": "Coralanthus",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/coralanthus.html",
+  "zodiac": 8,
+  "rarity": 8,
+  "archetype": 3,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "Evolves From Costrakhan",
+   "July 2012 Claws of Rage Chance Offer"
+  ],
+  "physical": "Bodyslam",
+  "physical_up": "Piledriver",
+  "zodiac_move": "Unbreakable Claw",
+  "zodiac_move_up": "Middle Splitter",
+  "special": "Shield of Thorns",
+  "other": "Confuse"
+ },
+ "806": {
+  "name": "Kraken",
+  "source": "https://monstergalaxydatabase.blogspot.com/2012/07/kraken.html",
+  "zodiac": 22,
+  "rarity": 8,
+  "archetype": 1,
+  "attack": 5.0,
+  "defense": 5.0,
+  "locations": [
+   "?"
+  ]
+ }
+}

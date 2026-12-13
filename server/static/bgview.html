@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- Dev tool: shows battle backgrounds (assets/locations/<id>BG/MG/FG.swf) with their map thumbnails.
+     Usage: /bgview.html?ids=1,2,3 -->
+<html><head><meta charset="utf-8"><title>Background viewer</title>
+<style>
+body{background:#111;color:#eee;font:13px sans-serif;margin:8px}
+.cell{display:inline-block;margin:4px;vertical-align:top}
+.stage{position:relative;width:300px;height:170px;overflow:hidden;background:#000}
+.stage ruffle-embed,.stage embed{position:absolute;left:0;top:0;width:300px;height:170px}
+img{width:150px;height:85px;display:block}
+</style>
+<script src="ruffle/ruffle.js"></script></head><body>
+<script>
+window.RufflePlayer = window.RufflePlayer || {};
+window.RufflePlayer.config = {autoplay: "on", unmuteOverlay: "hidden", splashScreen: false, wmode: "transparent",
+  backgroundColor: null, letterbox: "off"};
+const q = new URLSearchParams(location.search);
+const ids = (q.get("ids") || "1,2,3").split(",");
+const layers = (q.get("layers") || "BG,MG,FG").split(",");
+const split = q.get("split") === "1";
+for (const id of ids) {
+  const cell = document.createElement("div"); cell.className = "cell";
+  cell.innerHTML = `<b>${id}</b><div class="stage"></div><img src="images/location_thumb/${id}_BG.jpg" onerror="this.style.display='none'">`;
+  document.body.appendChild(cell);
+  let stage = cell.querySelector(".stage");
+  const ruffle = window.RufflePlayer.newest();
+  for (const layer of layers) {
+    if (split) { stage = document.createElement("div"); stage.className = "stage"; cell.appendChild(stage); }
+    const p = ruffle.createPlayer();
+    stage.appendChild(p);
+    p.load({url: `assets/locations/${id}${layer}.swf`, backgroundColor: null, wmode: "transparent", letterbox: "off"});
+  }
+}
+</script></body></html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Dev tool: Sunshire map (map_01.swf frame) with each node_<id> labelled: stop number, current name and picture. -->
+<html><head><meta charset="utf-8"><title>Sunshire map nodes</title>
+<style>body{background:#111;margin:0;font:11px sans-serif}#w{position:relative;display:inline-block}
+#w img{display:block}.l{position:absolute;z-index:5;pointer-events:none;transform:translate(-50%,-50%);background:rgba(0,0,0,.75);color:#ff0;
+padding:0 2px;border-radius:6px;font-size:10px;opacity:.85;white-space:nowrap}.l b{color:#fff}</style></head><body>
+<script src="ruffle/ruffle.js"></script>
+<div id="w" style="width:760px;height:660px"></div>
+<script>
+Promise.all([fetch("bgexp/map01_nodes.json").then(r => r.json()),
+  fetch("/chat/gsi/index.php", {method: "POST", headers: {"Content-Type": "application/x-www-form-urlencoded"},
+    body: "m=" + encodeURIComponent('[[6801,["{}"]]]')}).then(r => r.text())]).then(([nodes, t]) => {
+  const locs = JSON.parse(decodeURIComponent(t))[0][2].world["2"].zones["2"].locations;
+  window.RufflePlayer = window.RufflePlayer || {};
+  window.RufflePlayer.config = {autoplay: "on", unmuteOverlay: "hidden", splashScreen: false, letterbox: "off"};
+  const p = window.RufflePlayer.newest().createPlayer();
+  p.style.width = "760px"; p.style.height = "660px"; p.style.position = "absolute";
+  document.getElementById("w").appendChild(p);
+  p.ruffle().load({url: "/assets/world/maps/map_01.swf"});
+  const q = new URLSearchParams(location.search), k = 1, z = +(q.get("zoom") || 1);
+  const w = document.getElementById("w");
+  w.style.transformOrigin = "0 0";
+  w.style.transform = `scale(${z}) translate(${-(q.get("x") || 0)}px, ${-(q.get("y") || 0)}px)`;
+  document.body.style.overflow = "hidden";
+  const go = () => {
+    for (const [id, [x, y]] of Object.entries(nodes)) {
+      const l = locs[id] || {name: "?", background_id: "?"}, d = document.createElement("div");
+      d.className = "l"; d.style.left = x * k + "px"; d.style.top = y * k + "px";
+      d.innerHTML = new URLSearchParams(location.search).get("names") ? `<b>${id}</b> ${l.name} #${l.background_id}` : `<b>${id}</b>`;
+      document.getElementById("w").appendChild(d);
+    }
+  };
+  go();
+});
+</script></body></html>

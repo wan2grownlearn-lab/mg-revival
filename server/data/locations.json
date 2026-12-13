@@ -1,0 +1,1184 @@
+{
+ "0": {
+  "name": "Home",
+  "moga": []
+ },
+ "2": {
+  "name": "West Summer Road",
+  "moga": [
+   52,
+   116,
+   128,
+   180,
+   202
+  ],
+  "level": 1
+ },
+ "4": {
+  "name": "East Summer Road",
+  "moga": [
+   462,
+   140,
+   150,
+   386,
+   158
+  ],
+  "level": 1
+ },
+ "6": {
+  "name": "Warmwood Trail",
+  "moga": [
+   202,
+   52,
+   180,
+   128,
+   162
+  ],
+  "level": 1
+ },
+ "10": {
+  "name": "Summer Field",
+  "moga": [
+   216,
+   202,
+   52,
+   180,
+   116,
+   128
+  ],
+  "level": 2
+ },
+ "8": {
+  "name": "Shadowmire Edge",
+  "moga": [
+   140,
+   152,
+   88,
+   92,
+   112,
+   488
+  ],
+  "level": 2
+ },
+ "12": {
+  "name": "Miasma Depths",
+  "moga": [
+   174,
+   488,
+   140,
+   152,
+   88,
+   188,
+   112,
+   214,
+   124
+  ],
+  "level": 3
+ },
+ "14": {
+  "name": "Mega Hole",
+  "moga": [
+   190,
+   42,
+   108,
+   104,
+   18,
+   394
+  ],
+  "level": 3
+ },
+ "16": {
+  "name": "Shadowmire Bulwark",
+  "moga": [
+   140,
+   152,
+   88,
+   62,
+   188,
+   92,
+   112,
+   214
+  ],
+  "level": 4
+ },
+ "18": {
+  "name": "Darkwood",
+  "moga": [
+   152,
+   88,
+   62,
+   188,
+   112
+  ],
+  "level": 4
+ },
+ "20": {
+  "name": "Mourningwood Pass",
+  "moga": [
+   174,
+   152,
+   88,
+   188,
+   112
+  ],
+  "level": 5
+ },
+ "22": {
+  "name": "Oakford Shade",
+  "moga": [
+   174,
+   88,
+   92,
+   112
+  ],
+  "level": 5
+ },
+ "24": {
+  "name": "Darkwood Vault",
+  "moga": [
+   174,
+   140,
+   152,
+   88,
+   92,
+   112,
+   34
+  ],
+  "level": 6
+ },
+ "26": {
+  "name": "Spiral Cave",
+  "moga": [
+   190,
+   108,
+   224,
+   2,
+   126,
+   218,
+   232,
+   16
+  ],
+  "level": 8
+ },
+ "34": {
+  "name": "Sandswirl Beach",
+  "moga": [
+   164,
+   100,
+   48,
+   108,
+   162,
+   104
+  ],
+  "level": 6
+ },
+ "36": {
+  "name": "Mangrove Shallows",
+  "moga": [
+   164,
+   100,
+   48,
+   162,
+   104
+  ],
+  "level": 7
+ },
+ "38": {
+  "name": "Shellstone Beachfront",
+  "moga": [
+   164,
+   100,
+   48,
+   162,
+   104
+  ],
+  "level": 9
+ },
+ "40": {
+  "name": "Shellstone Lighthouse",
+  "moga": [
+   164,
+   100,
+   162,
+   104
+  ],
+  "level": 10
+ },
+ "42": {
+  "name": "Bushfall",
+  "moga": [
+   164,
+   126,
+   100,
+   24,
+   162
+  ],
+  "level": 8
+ },
+ "44": {
+  "name": "Swirly Dock",
+  "moga": [
+   126,
+   164,
+   258,
+   48,
+   776
+  ],
+  "level": 9
+ },
+ "46": {
+  "name": "Swirly Pier",
+  "moga": [
+   164,
+   126,
+   100,
+   48,
+   172,
+   258
+  ],
+  "level": 11
+ },
+ "48": {
+  "name": "Sandswirl Shrubwalk",
+  "moga": [
+   164,
+   126,
+   100,
+   78,
+   162
+  ],
+  "level": 10
+ },
+ "50": {
+  "name": "Sandswirl Point",
+  "moga": [
+   126,
+   24,
+   78
+  ],
+  "level": 11
+ },
+ "52": {
+  "name": "Sandswirl Peninsula",
+  "moga": [
+   164,
+   126,
+   78
+  ],
+  "level": 12
+ },
+ "54": {
+  "name": "Sandswirl Tidal Pool",
+  "moga": [
+   164,
+   78,
+   162
+  ],
+  "level": 13
+ },
+ "28": {
+  "name": "Spiral Path",
+  "moga": [
+   22,
+   146,
+   82,
+   92,
+   204,
+   224
+  ],
+  "level": 6
+ },
+ "30": {
+  "name": "Spiral Road",
+  "moga": [
+   22,
+   146,
+   82,
+   72,
+   204,
+   224
+  ],
+  "level": 7
+ },
+ "32": {
+  "name": "Northside",
+  "moga": [
+   22,
+   146,
+   4,
+   82,
+   72,
+   204
+  ],
+  "level": 8
+ },
+ "56": {
+  "name": "Heavenly Greens Gate",
+  "moga": [
+   22,
+   82,
+   224,
+   204
+  ],
+  "level": 11
+ },
+ "58": {
+  "name": "Heavenly Greens Steps",
+  "moga": [
+   94,
+   4,
+   82,
+   74,
+   196
+  ],
+  "level": 12
+ },
+ "60": {
+  "name": "Heavenly Greens Cemetery",
+  "moga": [
+   94,
+   74,
+   232,
+   196
+  ],
+  "level": 14
+ },
+ "62": {
+  "name": "The Rue Morgue",
+  "moga": [
+   94,
+   112,
+   232,
+   196
+  ],
+  "level": 15
+ },
+ "64": {
+  "name": "Thornwood",
+  "moga": [
+   232,
+   74,
+   10,
+   196
+  ],
+  "level": 16
+ },
+ "66": {
+  "name": "Cydonia Castle",
+  "moga": [
+   202,
+   76,
+   74,
+   10,
+   196,
+   162,
+   164
+  ],
+  "level": 16
+ },
+ "68": {
+  "name": "Trollworthy Bridge",
+  "moga": [
+   68,
+   146,
+   4,
+   112
+  ],
+  "level": 13
+ },
+ "70": {
+  "name": "Windhym Roadway",
+  "moga": [
+   216,
+   220,
+   212
+  ],
+  "level": 14
+ },
+ "72": {
+  "name": "Windhym Flower Path",
+  "moga": [
+   216,
+   218,
+   212
+  ],
+  "level": 15
+ },
+ "74": {
+  "name": "Windhym Gardens",
+  "moga": [
+   220,
+   218,
+   212,
+   42
+  ],
+  "level": 17
+ },
+ "76": {
+  "name": "Windhym Flowerpit",
+  "moga": [
+   216,
+   64,
+   212,
+   206,
+   468
+  ],
+  "level": 18
+ },
+ "78": {
+  "name": "Gates of Windhym",
+  "moga": [
+   216,
+   64,
+   212,
+   12,
+   214,
+   370
+  ],
+  "level": 16
+ },
+ "80": {
+  "name": "Windhym Town Square",
+  "moga": [
+   216,
+   218,
+   12,
+   214
+  ],
+  "level": 17
+ },
+ "94": {
+  "name": "Gertrude's House",
+  "moga": [
+   112,
+   218,
+   62,
+   92,
+   220,
+   12
+  ],
+  "level": 19
+ },
+ "82": {
+  "name": "Windhym Southshire",
+  "moga": [
+   216,
+   202,
+   218,
+   62,
+   212,
+   12
+  ],
+  "level": 18
+ },
+ "84": {
+  "name": "Southshire Bridge",
+  "moga": [
+   234,
+   46,
+   154,
+   150,
+   224
+  ],
+  "level": 19
+ },
+ "86": {
+  "name": "Madbeetch River",
+  "moga": [
+   46,
+   130,
+   150
+  ],
+  "level": 20
+ },
+ "88": {
+  "name": "Madbeetch Rapids",
+  "moga": [
+   46,
+   130,
+   154,
+   48,
+   118
+  ],
+  "level": 20
+ },
+ "90": {
+  "name": "Lombard's Rafting Inc.",
+  "moga": [
+   154,
+   46,
+   130,
+   118,
+   48,
+   336
+  ],
+  "level": 20
+ },
+ "96": {
+  "name": "Cat Taxi",
+  "moga": []
+ },
+ "98": {
+  "name": "Titan's Staircase",
+  "moga": [
+   38,
+   160,
+   168,
+   176,
+   222,
+   96
+  ],
+  "level": 21
+ },
+ "100": {
+  "name": "Electrotter Sound",
+  "moga": [
+   138,
+   160,
+   176,
+   222,
+   130
+  ],
+  "level": 21
+ },
+ "102": {
+  "name": "Fingerland Point",
+  "moga": [
+   138,
+   160,
+   166,
+   104,
+   38,
+   176,
+   96,
+   222
+  ],
+  "level": 22
+ },
+ "104": {
+  "name": "Cape Fang",
+  "moga": [
+   96,
+   176,
+   222,
+   160,
+   138
+  ],
+  "level": 22
+ },
+ "106": {
+  "name": "Portal o' Ruins",
+  "moga": [
+   86,
+   70,
+   242,
+   178,
+   198,
+   96
+  ],
+  "level": 23
+ },
+ "108": {
+  "name": "Otterdam",
+  "moga": [
+   242,
+   86,
+   70,
+   198,
+   8,
+   232,
+   28
+  ],
+  "level": 23
+ },
+ "110": {
+  "name": "Otto's House",
+  "moga": [
+   86,
+   232
+  ],
+  "level": 24
+ },
+ "112": {
+  "name": "Sitnalta Plaza",
+  "moga": [
+   8,
+   86,
+   178,
+   198,
+   224,
+   242
+  ],
+  "level": 24
+ },
+ "114": {
+  "name": "Sitnalta Field",
+  "moga": [
+   8,
+   70,
+   86,
+   178,
+   198,
+   242
+  ],
+  "level": 24
+ },
+ "116": {
+  "name": "Biting Coast",
+  "moga": [
+   102,
+   198,
+   86,
+   242,
+   178,
+   8
+  ],
+  "level": 25
+ },
+ "118": {
+  "name": "Sandshard Islet",
+  "moga": [
+   44,
+   164,
+   166,
+   188,
+   192
+  ],
+  "level": 25
+ },
+ "120": {
+  "name": "Surf City",
+  "moga": [
+   192,
+   44,
+   166,
+   164,
+   188
+  ],
+  "level": 26
+ },
+ "122": {
+  "name": "Sanctuary Isle",
+  "moga": [
+   44,
+   188,
+   166,
+   168,
+   164
+  ],
+  "level": 26
+ },
+ "124": {
+  "name": "Talonsweep Point",
+  "moga": [
+   110,
+   168,
+   44,
+   164,
+   192
+  ],
+  "level": 26
+ },
+ "126": {
+  "name": "Citadel of Prophecy",
+  "moga": [
+   172,
+   44
+  ],
+  "level": 27
+ },
+ "128": {
+  "name": "Citadel Entrance",
+  "moga": [],
+  "level": 27
+ },
+ "130": {
+  "name": "Fatewater",
+  "moga": [
+   8,
+   70,
+   86,
+   198,
+   242
+  ],
+  "level": 28
+ },
+ "132": {
+  "name": "Evergreen Terraces",
+  "moga": [
+   136,
+   144,
+   14,
+   156,
+   208
+  ],
+  "level": 28
+ },
+ "134": {
+  "name": "Rogues Rendezvous",
+  "moga": [
+   36,
+   50,
+   54,
+   134,
+   144,
+   236
+  ],
+  "level": 29
+ },
+ "136": {
+  "name": "Sandsink",
+  "moga": [
+   36,
+   184,
+   50,
+   236,
+   134
+  ],
+  "level": 29
+ },
+ "138": {
+  "name": "Rude Dunes",
+  "moga": [
+   36,
+   50,
+   54,
+   184,
+   236,
+   238
+  ],
+  "level": 29
+ },
+ "140": {
+  "name": "Sandtown",
+  "moga": [
+   36,
+   184,
+   50,
+   236,
+   134
+  ],
+  "level": 30
+ },
+ "142": {
+  "name": "Lobster Tornado",
+  "moga": [
+   44,
+   192,
+   168,
+   188,
+   102,
+   60,
+   132,
+   252
+  ],
+  "level": 30
+ },
+ "144": {
+  "name": "Pueblonia City Gates",
+  "moga": [
+   54,
+   186,
+   32,
+   156,
+   14,
+   182
+  ],
+  "level": 31
+ },
+ "146": {
+  "name": "Great Bazaar",
+  "moga": [
+   32,
+   144,
+   208,
+   136,
+   14,
+   232
+  ],
+  "level": 31
+ },
+ "148": {
+  "name": "Super Bazaar",
+  "moga": [
+   54,
+   136,
+   156,
+   106,
+   208
+  ],
+  "level": 32
+ },
+ "150": {
+  "name": "Parapets of Dawn",
+  "moga": [
+   54,
+   186,
+   144,
+   156,
+   208
+  ],
+  "level": 32
+ },
+ "152": {
+  "name": "Prince's Perch",
+  "moga": [
+   54,
+   186,
+   144,
+   156,
+   136
+  ],
+  "level": 32
+ },
+ "154": {
+  "name": "Royal Battledome",
+  "moga": [
+   54,
+   186,
+   156,
+   14,
+   106
+  ],
+  "level": 33
+ },
+ "156": {
+  "name": "Dungeness Dock",
+  "moga": [
+   14,
+   106,
+   156,
+   144,
+   226
+  ],
+  "level": 33
+ },
+ "158": {
+  "name": "Swirly Dump",
+  "moga": [
+   16,
+   142,
+   168,
+   34,
+   106
+  ],
+  "level": 34
+ },
+ "160": {
+  "name": "Reeking Flats",
+  "moga": [
+   142,
+   16,
+   34,
+   98,
+   106,
+   78
+  ],
+  "level": 34
+ },
+ "162": {
+  "name": "Marshamarsha Marsh",
+  "moga": [
+   34,
+   168,
+   16,
+   142,
+   98
+  ],
+  "level": 35
+ },
+ "164": {
+  "name": "Saltspawn Pool",
+  "moga": [
+   98,
+   34,
+   168,
+   142,
+   106
+  ],
+  "level": 35
+ },
+ "166": {
+  "name": "Ahabs Abyss",
+  "moga": [
+   48,
+   56,
+   102,
+   208
+  ],
+  "level": 35
+ },
+ "168": {
+  "name": "Rankwallow",
+  "moga": [
+   170,
+   168,
+   34,
+   106,
+   142,
+   98,
+   50
+  ],
+  "level": 36
+ },
+ "170": {
+  "name": "Greensteps",
+  "moga": [
+   96,
+   66,
+   206,
+   148,
+   120
+  ],
+  "level": 36
+ },
+ "172": {
+  "name": "Lapis Forest",
+  "moga": [
+   66,
+   114,
+   148,
+   84,
+   68,
+   26
+  ],
+  "level": 37
+ },
+ "174": {
+  "name": "Adventure Island",
+  "moga": [
+   96,
+   114,
+   206,
+   148,
+   64,
+   200
+  ],
+  "level": 37
+ },
+ "176": {
+  "name": "Lazuli Grove",
+  "moga": [
+   66,
+   114,
+   206,
+   148,
+   84,
+   232
+  ],
+  "level": 37
+ },
+ "178": {
+  "name": "Cerulean Pond",
+  "moga": [
+   96,
+   66,
+   114,
+   206,
+   148,
+   142,
+   224,
+   40
+  ],
+  "level": 38
+ },
+ "180": {
+  "name": "Old Dusty Trail",
+  "moga": [
+   96,
+   66,
+   106,
+   114,
+   6,
+   206,
+   84,
+   386
+  ],
+  "level": 38
+ },
+ "182": {
+  "name": "Mussel Shoals",
+  "moga": [
+   96,
+   114,
+   206,
+   148,
+   84,
+   232,
+   64,
+   200,
+   56
+  ],
+  "level": 39
+ },
+ "184": {
+  "name": "Jade Copse",
+  "moga": [
+   80,
+   96,
+   66,
+   114,
+   206,
+   148,
+   170,
+   106
+  ],
+  "level": 39
+ },
+ "186": {
+  "name": "Green Mile",
+  "moga": [
+   96,
+   230,
+   66,
+   238,
+   114,
+   148,
+   220,
+   84
+  ],
+  "level": 40
+ },
+ "188": {
+  "name": "Cortex Shell",
+  "moga": [
+   142,
+   238,
+   76,
+   98,
+   114,
+   108,
+   208,
+   182,
+   158
+  ],
+  "level": 40
+ },
+ "190": {
+  "name": "Citadel Entrance",
+  "moga": []
+ },
+ "192": {
+  "name": "Zodiac Rodeo",
+  "moga": [
+   238,
+   172
+  ],
+  "level": 40
+ },
+ "194": {
+  "name": "Orion's Chalice",
+  "moga": [
+   98,
+   108,
+   294
+  ],
+  "level": 42
+ },
+ "196": {
+  "name": "Eye of Hades",
+  "moga": [
+   284,
+   194,
+   292
+  ],
+  "level": 45
+ },
+ "198": {
+  "name": "The Murderhorn",
+  "moga": [
+   244,
+   240
+  ],
+  "level": 47
+ },
+ "200": {
+  "name": "Boruff's Unpleasantry",
+  "moga": [
+   200,
+   40,
+   10,
+   198
+  ],
+  "level": 50
+ },
+ "202": {
+  "name": "The Atahualpa Strangler",
+  "moga": [],
+  "level": 52
+ },
+ "204": {
+  "name": "Corpsemaker Supreme",
+  "moga": [],
+  "level": 55
+ },
+ "206": {
+  "name": "Daemon's Dojo",
+  "moga": [],
+  "level": 57
+ },
+ "208": {
+  "name": "The Terrordome",
+  "moga": [],
+  "level": 60
+ },
+ "220": {
+  "name": "Sunshire",
+  "moga": [],
+  "level": 8
+ },
+ "222": {
+  "name": "Lightsfall",
+  "moga": [
+   190,
+   8,
+   18,
+   50
+  ],
+  "level": 9
+ },
+ "224": {
+  "name": "Daydusk",
+  "moga": [
+   190,
+   126,
+   224,
+   12,
+   14,
+   22
+  ],
+  "level": 10
+ },
+ "226": {
+  "name": "Mushroom Alley 1",
+  "moga": [
+   188,
+   196,
+   10,
+   36,
+   24
+  ],
+  "level": 11
+ },
+ "228": {
+  "name": "Mushroom Alley 2",
+  "moga": [
+   188,
+   196,
+   46,
+   32,
+   20
+  ],
+  "level": 12
+ },
+ "230": {
+  "name": "Lightless Bend 1",
+  "moga": [
+   200,
+   224,
+   166,
+   34
+  ],
+  "level": 13
+ }
+}

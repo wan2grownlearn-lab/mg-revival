@@ -1,0 +1,33 @@
+# Only our own fixes are tracked. The original game files, decompiled code, downloaded tools
+# and scraped raw data stay on this PC only.
+/*
+!/.gitignore
+!/NOTES.md
+!/Play Monster Galaxy.bat
+!/Play Monster Galaxy (Desktop).bat
+!/server/
+!/patches/
+!/wiki/
+!/blog/
+!/tools/
+/tools/*
+!/tools/play_desktop.py
+
+# Built from the original game (copyrighted): rebuild with the command in NOTES.md
+*.swf
+# Exported game pictures, Ruffle download, game images
+server/static/bgexp/
+server/static/ruffle/
+server/static/images/
+
+# Personal save and logs
+server/save.json
+server/gsi.log
+__pycache__/
+
+# Raw downloads from the fan wiki / blog / fan site (re-download with the fetch scripts)
+wiki/pages.json
+wiki/allpages.json
+wiki/cats.json
+wiki/mgcc/
+blog/posts.json
