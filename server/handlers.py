@@ -323,9 +323,12 @@ def user_action(args):  # 6815: {"1": harvest, "2": [team ids], "3": water, "4":
         prizes = open_spin(save, req["6"][0])
         if not prizes:
             return True, {"error": "No spin to open"}
-        # One prize: the client's own shape {uid: Moga}. Several (10-spin): {list: [...]}, which the patched
-        # client (patches/src/PurchaseShopRIGProcess.as) shows one screen at a time.
-        out["success"] = {"list": prizes} if len(prizes) > 1 else {prizes[0]["id"]: prizes[0]}
+        # {list: [Moga, ...], pity, descriptions}: the patched client (patches/src/PurchaseShopRIGProcess.as)
+        # shows the prizes one screen at a time with the pity line, and refreshes the shop texts.
+        dex = set(gamedata.DEX_SPECIES)
+        galactic = spins.galactic_of(req["6"][0], dex)
+        pity, texts = spins.live_info(save, req["6"][0], dex, any(p["monster_id"] == galactic for p in prizes))
+        out["success"] = {"list": prizes, "pity": pity, "descriptions": texts}
     if "9" in req:  # summon used from the bag: text "<item><rounds><summon>" (UsePurrcenaryProcess regex)
         sid, info = battle.activate_summon(save, req["9"][0])
         if sid is None:

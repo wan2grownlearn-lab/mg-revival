@@ -150,24 +150,44 @@ def _describe(sid, named, spins_done, super_spin=False, ten_tile=True):
         10 * SET_COST)
     return "Prizes: " + ", ".join(parts) + "." + guarantee + ten
 
+def description(save, item_id, dex):
+    """The shop text for one spin item, with the current counter."""
+    sets, _ = prize_pool(dex)
+    sid = _set_of(item_id)
+    done = (save or {}).get("spin_counts", {}).get(str(sid), 0)
+    if int(item_id) in (SPIN, SUPER_SPIN):
+        return _describe(sid, sets.get(sid, []), done, int(item_id) == SUPER_SPIN, ten_tile=False)
+    return _describe(sid, sets.get(sid, []), done)
+
+
+def live_info(save, item_id, dex, got_galactic):
+    """Sent with every spin result: the pity line for the prize screen, and fresh shop texts for every item
+    sharing this set's counter (the client read items.txt once at start)."""
+    sets, _ = prize_pool(dex)
+    sid = _set_of(item_id)
+    texts = {str(i): description(save, i, dex) for i in ([sid] + ([SPIN, SUPER_SPIN] if sid == BUTTON_SET else []))}
+    if not _galactic(sets.get(sid, [])):
+        return "", texts
+    done = (save or {}).get("spin_counts", {}).get(str(sid), 0)
+    pity = "Galactic pity: %d/%d" % (done, PITY)
+    if got_galactic:
+        pity += " (you got the Galactic, so it starts again)"
+    return pity, texts
+
+
 def items_txt(save, dex):
     """The client's items.txt with live odds and counters in the spin descriptions, plus entries for the
     shop's Spin / Super Spin buttons (1578 / 1582), which the original file lacks."""
     text = open(ITEMS_TXT, encoding="utf-8-sig").read()
-    sets, _ = prize_pool(dex)
-    counts = (save or {}).get("spin_counts", {})
 
     def desc(m):
-        sid = int(m.group(1))
-        new = _describe(sid, sets.get(sid, []), counts.get(str(sid), 0))
+        new = description(save, int(m.group(1)), dex)
         return m.group(0)[:m.start(2) - m.start(0)] + new + m.group(0)[m.end(2) - m.start(0):]
 
     ids = "|".join(str(s) for s in SET_IDS)
     text = re.sub(r"\[ITEM - (%s)\]\s*\n\s*NAME[^\n]*\n\s*DESCRIPTION\s+([^\n]*)" % ids, desc, text)
-    named = sets.get(BUTTON_SET, [])
-    for item, name, sup in ((SPIN, "Claws of Rage Spin", False), (SUPER_SPIN, "Claws of Rage Super Spin", True)):
+    for item, name in ((SPIN, "Claws of Rage Spin"), (SUPER_SPIN, "Claws of Rage Super Spin")):
         text += ("\n[ITEM - %d]\n\tNAME\t\t\t%s\n\tDESCRIPTION\t\t%s\n\tICON\t\t\tassets/items/rig15.swf\n"
                  "\tINVENTORY\t\t{\"scale\":1}\n\tUSEABLE\t\t\tNO\n\tCONTEXT\t\t\trig\n\tCATEGORY\t\trig\n"
-                 "\tTYPE\t\t\trig\n\tRELEASE\t\t\t01/01/2012\n" % (
-                     item, name, _describe(BUTTON_SET, named, counts.get(str(BUTTON_SET), 0), sup, ten_tile=False)))
+                 "\tTYPE\t\t\trig\n\tRELEASE\t\t\t01/01/2012\n" % (item, name, description(save, item, dex)))
     return text

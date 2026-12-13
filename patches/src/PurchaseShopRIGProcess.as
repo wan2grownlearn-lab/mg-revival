@@ -68,7 +68,8 @@ package gaia.moga.shop.service
          PurchaseShopRIGProcess.queue = [];
          if(param1.success && param1.success.list is Array && param1.success.list.length > 0)
          {
-            return this.parseList(param1.success.list);
+            this.applyDescriptions(param1.success.descriptions);
+            return this.parseList(param1.success.list,param1.success.pity);
          }
          this.prize = new StoreRIGVO();
          this.prize.rigID = this.rig.itemID;
@@ -116,13 +117,17 @@ package gaia.moga.shop.service
          return false;
       }
 
-      private function mogaPrize(param1:Object, param2:String) : StoreRIGVO
+      private function mogaPrize(param1:Object, param2:String, param3:String) : StoreRIGVO
       {
          var _loc3_:StoreRIGVO = new StoreRIGVO();
          _loc3_.rigID = this.rig.itemID;
          _loc3_.quantity = 1;
          _loc3_.id = param1.monster_id;
-         _loc3_.msg = this.text.getText("STORE_RIG_M_" + param1.monster_id);
+         _loc3_.msg = this.text.getText("STORE_RIG_M_" + param1.monster_id) || "You got a moga!";
+         if(param3)
+         {
+            _loc3_.msg += "<br><br><b>" + param3 + "</b>";
+         }
          _loc3_.header = param1.name + param2;
          _loc3_.prizeIcon = this.monsterAssets.monsterLargeByID(_loc3_.id);
          _loc3_.resize = 1;
@@ -131,7 +136,22 @@ package gaia.moga.shop.service
          return _loc3_;
       }
 
-      private function parseList(param1:Array) : Boolean
+      // PATCH: the server sends fresh shop texts (with the pity counter) for the spun item; items.txt is only read at start.
+      private function applyDescriptions(param1:Object) : void
+      {
+         var _loc2_:String = null;
+         var _loc3_:* = null;
+         for(_loc2_ in param1)
+         {
+            _loc3_ = this.itemFactory.read(uint(_loc2_));
+            if(_loc3_)
+            {
+               _loc3_.description = param1[_loc2_];
+            }
+         }
+      }
+      
+      private function parseList(param1:Array, param2:String) : Boolean
       {
          var _loc2_:int = 0;
          var _loc3_:StoreRIGVO = null;
@@ -140,7 +160,7 @@ package gaia.moga.shop.service
          while(_loc2_ < param1.length)
          {
             _loc4_ = param1.length > 1 ? "  (" + (_loc2_ + 1) + "/" + param1.length + ")" : "";
-            _loc3_ = this.mogaPrize(param1[_loc2_],_loc4_);
+            _loc3_ = this.mogaPrize(param1[_loc2_],_loc4_,param2);
             _loc5_ = this.mogaFactory.create(param1[_loc2_]);
             if(_loc2_ == 0)
             {

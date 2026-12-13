@@ -344,3 +344,7 @@ recasting refreshes, and a new level replaces the old one. Debuff moves hit 80% 
   PurchaseShopRIGProcess.queue, each headed "Name  (n/10)". Patched PurchaseShopRigPrizeMediator shows the next one
   when a prize screen closes; while prizes are left, the "spin again" buttons also just show the next one.
   Only the first prize gets a naming prompt; the rest keep their species names.
+- Live pity count (2026-12-13): every spin open now replies {success: {list, pity, descriptions}} (single spins
+  too). The patched client adds the pity line ("Galactic pity: n/75", or that it reset on a Galactic) under each
+  prize's message, and writes the fresh shop texts into its item list (descriptions: {itemId: text}), so the shop
+  tiles show the current count without reloading. Previous build: patches/Main.before-pity.swf.
