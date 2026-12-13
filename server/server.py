@@ -65,6 +65,8 @@ class Handler(SimpleHTTPRequestHandler):
     def translate_path(self, path):
         path = urllib.parse.unquote(urllib.parse.urlsplit(path).path)
         rel = path.lstrip("/")
+        if rel == "assets/ui/storeRIGPrize_-1.swf":  # the Spin / Super Spin buttons (no set number): Claws of Rage
+            rel = "assets/ui/storeRIGPrize_15.swf"
         # Our own files (launcher, Ruffle) win over game files.
         own = os.path.normpath(os.path.join(STATIC_DIR, rel))
         if own.startswith(STATIC_DIR) and os.path.isfile(own):

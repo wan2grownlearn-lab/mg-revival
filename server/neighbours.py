@@ -5,6 +5,7 @@ ranch, and her Moga answer your Bonus Attack whistles. Her Moga below are a hous
 list came from Gaia's servers and is lost).
 """
 import re
+import time
 
 import moga
 
@@ -34,11 +35,32 @@ def friends():
                       "whistle_count": 0, "avail_gifts": 0}}
 
 
-def visit(friend_id):
+NOVA_WHISTLES = 3      # her tree (always healthy in the client) can be picked once a day
+NOVA_PERIOD = 24 * 3600
+
+
+def _nova_ready(save):
+    return int(time.time()) >= (save or {}).get("nova_harvested", 0) + NOVA_PERIOD
+
+
+def harvest(save, friend_id):
+    """Pick a neighbour's whistle tree. Returns the number of whistles."""
+    if str(friend_id) != NOVA_ID or not _nova_ready(save):
+        return 0
+    save["nova_harvested"] = int(time.time())
+    inv = save.setdefault("inventory", {})
+    inv["2"] = int(inv.get("2", 0)) + NOVA_WHISTLES
+    return NOVA_WHISTLES
+
+
+def visit(friend_id, save=None):
     """6802 [0, friendId] reply (TravelToFriend): {success: {friend_detail: {ranch, user, decorations}}}."""
     if str(friend_id) != NOVA_ID:
         return None
+    now = int(time.time())
     mons = [moga.instance(m, slot + 1 if slot < 3 else 0) for slot, m in enumerate(nova_moga())]
-    ranch = {"monsters": mons, "whistle_tree_count": 0, "last_watered": 0, "whistle_tree_withers_on": 0,
-             "last_harvested": 0, "next_harvestable": 0, "harvest_period": 3600}
+    ranch = {"monsters": mons, "whistle_tree_count": NOVA_WHISTLES if _nova_ready(save) else 0,
+             "last_watered": now, "whistle_tree_withers_on": now + NOVA_PERIOD,
+             "last_harvested": (save or {}).get("nova_harvested", 0), "next_harvestable": 0,
+             "harvest_period": NOVA_PERIOD}
     return {"success": {"friend_detail": {"ranch": ranch, "user": {"user_id": NOVA_ID}, "decorations": {}}}}

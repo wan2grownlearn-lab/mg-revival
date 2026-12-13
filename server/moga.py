@@ -128,7 +128,7 @@ def instance(m, on_team=0):
         "slot_contents": attacks.slot_contents(m["type"], p["zodiac_id"], level, m.get("used")),
         "on_team": int(on_team),  # team slot, 1-based; 0 = not on team
         "nap_end_time": 0,
-        "storage_state": 0,
+        "storage_state": 0 if on_team else int(m.get("storage_state", 0)),  # 1 = in storage (MogaFactory)
         "catch_threshold": p["catch_threshold"],
         "props": p,
     }

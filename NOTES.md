@@ -317,3 +317,19 @@ recasting refreshes, and a new level replaces the old one. Debuff moves hit 80% 
   1578 / 1582 get item entries there too (the original items.txt lacks them).
 - Checked by simulation (copy of the save): shop, buying, spins and odds, guarantee, summons in and out of battle,
   whistles, Nova list and visit, 500 buff battles. Not yet tried in the game window.
+
+## Storage, whistle tree, 10 spins (2026-12-13)
+- Storage: moga.instance used to send storage_state 0 for every Moga, so stored Moga came back out on each load.
+  It now sends the saved state. handlers.AUTO_STORE (on): every user-data load (game start, return home after a
+  prize) puts every non-team Moga in storage and keeps the team at home. The client never stores a team Moga
+  and takes a Moga out of storage when it joins the team (MonsterModel.onTeam).
+- Whistle tree: watering (6815 {"3":[]}) must reply {success:{whistle_tree_count, whistle_tree_withers_on}}; the
+  old "ok" made the client show error 128. Harvest (6815 {"1":[]} or {"1":[friendId]}) replies
+  {success:["Harvested N whistles"]} (HarvestWhistleTree regex). House rules (gamedata.TREE_*): watering keeps the
+  tree healthy 24 h; a healthy tree holds 5 whistles every 4 h after the last harvest. Nova's tree (always healthy
+  in the client): 3 whistles once a day. Save: tree {last_watered, withers_on, last_harvested}, nova_harvested.
+- 10 spins: every set has a second shop tile, same item with quantity 10, 150 Moga Cash. Opening a spin opens all
+  paid spins of that item; all prizes go to the ranch, the prize screen shows the best (Galactic, then rarest);
+  the full list is kept in save spin_history. Each 10-spin counts 10 toward the 75-spin guarantee.
+- The big Spin / Super Spin buttons asked for assets/ui/storeRIGPrize_-1.swf (StoreRIGEnum has no number for
+  1578/1582); server.py serves storeRIGPrize_15.swf (Claws of Rage) for it.

@@ -103,10 +103,18 @@ def init_user(args):  # 6816
     return True, {}
 
 
+AUTO_STORE = True  # keep only the team at home: everything else goes to storage whenever the game loads
+
+
 def get_user_data(args):  # 6800
     save = load_save()
     if save is None:
         return True, {}
+    if AUTO_STORE:
+        team = {int(u) for u in save.get("team", [])}
+        for uid, m in save["monsters"].items():
+            m["storage_state"] = 0 if int(uid) in team else 1
+        write_save(save)
     return True, gamedata.user_data(save)
 
 
@@ -179,7 +187,8 @@ SHOP = [(101, 6, 1, 2), (111, 4, 1, 5), (121, 54, 1, 2), (122, 58, 1, 4), (123, 
         (131, 64, 1, 3), (141, 2, 1, 3), (151, 1576, 1, 10),
         (161, 110, 1, 20), (162, 112, 1, 20),  # summons: Claus, Dexter (10 battles each)
         (171, spins.SPIN, 1, spins.COST[spins.SPIN]), (172, spins.SUPER_SPIN, 1, spins.COST[spins.SUPER_SPIN])] + \
-       [(181 + i, sid, 1, spins.SET_COST) for i, sid in enumerate(spins.SET_IDS)]  # the 16 themed spins
+       [(181 + i, sid, 1, spins.SET_COST) for i, sid in enumerate(spins.SET_IDS)] + \
+       [(201 + i, sid, 10, 10 * spins.SET_COST) for i, sid in enumerate(spins.SET_IDS)]  # the 16 themed spins, x1 and x10
 # StoreModel item types: 2 item, 4 Moga spin (RIG), 7 summon.
 SPIN_ITEMS = {spins.SPIN, spins.SUPER_SPIN, *spins.SET_IDS}
 SHOP_TYPE = {110: 7, 112: 7, **{i: 4 for i in SPIN_ITEMS}}
@@ -210,7 +219,7 @@ def make_purchase(args):  # 6820: [{"id": storeId, "type", "quantity"}] -> {succ
     save["premium_currency"] -= total
     if iid in SPIN_ITEMS:  # paid spins wait here until the client opens them (6815 "6")
         paid = save.setdefault("spins", {})
-        paid[str(iid)] = paid.get(str(iid), 0) + count
+        paid[str(iid)] = paid.get(str(iid), 0) + qty * count
     else:
         inv = save.setdefault("inventory", {})
         inv[str(iid)] = inv.get(str(iid), 0) + qty * count
@@ -219,21 +228,32 @@ def make_purchase(args):  # 6820: [{"id": storeId, "type", "quantity"}] -> {succ
 
 
 def open_spin(save, item_id):
-    """Turn one paid spin into a new Moga (spins.roll). Returns the Moga's client view, or None."""
+    """Open every paid spin of this item at once (a 10-spin pack is 10). All prizes go to the ranch; the
+    client's prize screen shows one, so it gets the best (Galactic first, then rarest). None if none paid."""
     paid = save.get("spins", {})
-    if paid.get(str(item_id), 0) <= 0:
+    n = paid.get(str(item_id), 0)
+    if n <= 0:
         return None
-    paid[str(item_id)] -= 1
-    t = spins.roll(save, item_id, set(gamedata.DEX_SPECIES))
+    paid[str(item_id)] = 0
     level = max([5] + [m["level"] for m in save["monsters"].values()])  # arrives at your best Moga's level
-    uid = save["next_moga_uid"]
-    save["next_moga_uid"] += 1
-    m = {"uid": uid, "type": t, "name": spins._name(t), "level": level, "xp": moga.xp_for_level(level)}
-    save["monsters"][str(uid)] = m
-    if len(save["team"]) < 3:
-        save["team"].append(uid)
-    return moga.instance(m, save["team"].index(uid) + 1 if uid in save["team"] else 0)
-
+    won = []
+    for _ in range(n):
+        t = spins.roll(save, item_id, set(gamedata.DEX_SPECIES))
+        uid = save["next_moga_uid"]
+        save["next_moga_uid"] += 1
+        m = {"uid": uid, "type": t, "name": spins._name(t), "level": level, "xp": moga.xp_for_level(level)}
+        save["monsters"][str(uid)] = m
+        if len(save["team"]) < 3:
+            save["team"].append(uid)
+        elif AUTO_STORE:
+            m["storage_state"] = 1
+        won.append(m)
+    galactic = spins.galactic_of(item_id, set(gamedata.DEX_SPECIES))
+    best = max(won, key=lambda m: (m["type"] == galactic, moga.species(m["type"])["rarity"]))
+    if n > 1:
+        moga_log = ", ".join(spins._name(m["type"]) for m in won)
+        save.setdefault("spin_history", []).append({"item": int(item_id), "time": int(time.time()), "won": moga_log})
+    return moga.instance(best, save["team"].index(best["uid"]) + 1 if best["uid"] in save["team"] else 0)
 
 def items_txt():
     """data/en/items.txt with live spin odds and counters (served by server.py)."""
@@ -309,10 +329,15 @@ def user_action(args):  # 6815: {"1": harvest, "2": [team ids], "3": water, "4":
         if sid is None:
             return True, {"error": info}
         out["success"] = {"success": "Summon %d added %d battles to %d" % (sid, info, sid)}
-    if "1" in req:
-        out["1"] = {"whistles": 0}
-    if "3" in req:
-        out["3"] = "ok"
+    if "1" in req:  # harvest whistles: own tree, or [friendId] for Nova's -> {success: ["Harvested N whistles"]}
+        if req["1"]:
+            n = neighbours.harvest(save, req["1"][0])
+        else:
+            n = gamedata.harvest_tree(save)
+        out["success"] = ["Harvested %d whistles" % n]
+    if "3" in req:  # water the tree -> {success: {whistle_tree_count, whistle_tree_withers_on}}
+        st = gamedata.water_tree(save)
+        out["success"] = {k: st[k] for k in ("whistle_tree_count", "whistle_tree_withers_on")}
     if "8" in req:  # free Starseed every 8 hours (RecurringPrizeClaimProcess reads success: {itemId: {quantity}})
         now = int(time.time())
         rec = save.setdefault("recurring", {}).get("6", {})
@@ -382,7 +407,7 @@ def _route(start, goal):
 
 def travel(args):  # 6802: [location_id] -> {success: {location, route, events, battle?}}
     if len(args) > 1 and args[1]:  # [0, friendId]: visiting a neighbour's ranch (TravelToFriend)
-        return True, neighbours.visit(args[1]) or {"error": "No such neighbour"}
+        return True, neighbours.visit(args[1], load_save()) or {"error": "No such neighbour"}
     loc = int(args[0]) if args else 0
     save = load_save()
     here = save.get("current_location", 0)

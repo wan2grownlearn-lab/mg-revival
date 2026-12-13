@@ -98,6 +98,10 @@ def _galactic(named):
     return next((t for t, p in named if p == 0), None)
 
 
+def galactic_of(item_id, dex):
+    return _galactic(prize_pool(dex)[0].get(_set_of(item_id), []))
+
+
 def roll(save, item_id, dex):
     """One spin: returns a species id and updates the set's guarantee counter in the save."""
     sets, common = prize_pool(dex)
@@ -132,7 +136,7 @@ def _name(t):
     return _NAMES.get(int(t)) or str(t)
 
 
-def _describe(sid, named, spins_done, super_spin=False):
+def _describe(sid, named, spins_done, super_spin=False, ten_tile=True):
     def pct(v):
         return ("%.2f" % v).rstrip("0").rstrip(".")
     odds = _odds(named, super_spin)
@@ -142,7 +146,9 @@ def _describe(sid, named, spins_done, super_spin=False):
         parts.append("Random Moga (Common-Rare) %s%%" % pct(rest))
     guarantee = " Galactic guaranteed within %d spins; resets on Galactic. Your spins: %d/%d." % (
         PITY, spins_done, PITY) if _galactic(named) else ""
-    return "Prizes: " + ", ".join(parts) + "." + guarantee
+    ten = "" if not ten_tile else " The %d MC tile spins 10 at once (you see the best; all go to your ranch)." % (
+        10 * SET_COST)
+    return "Prizes: " + ", ".join(parts) + "." + guarantee + ten
 
 def items_txt(save, dex):
     """The client's items.txt with live odds and counters in the spin descriptions, plus entries for the
@@ -163,5 +169,5 @@ def items_txt(save, dex):
         text += ("\n[ITEM - %d]\n\tNAME\t\t\t%s\n\tDESCRIPTION\t\t%s\n\tICON\t\t\tassets/items/rig15.swf\n"
                  "\tINVENTORY\t\t{\"scale\":1}\n\tUSEABLE\t\t\tNO\n\tCONTEXT\t\t\trig\n\tCATEGORY\t\trig\n"
                  "\tTYPE\t\t\trig\n\tRELEASE\t\t\t01/01/2012\n" % (
-                     item, name, _describe(BUTTON_SET, named, counts.get(str(BUTTON_SET), 0), sup)))
+                     item, name, _describe(BUTTON_SET, named, counts.get(str(BUTTON_SET), 0), sup, ten_tile=False)))
     return text

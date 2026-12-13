@@ -82,16 +82,44 @@ def ranch(save):
     for uid, m in save["monsters"].items():
         slot = team.index(int(uid)) + 1 if int(uid) in team else 0
         mons.append(moga.instance(m, slot))
+    return dict(monsters=mons, **tree_state(save))
+
+
+# Whistle tree (house rules): watering keeps it healthy for a day; a healthy tree grows TREE_WHISTLES
+# whistles every TREE_PERIOD. Click it when laden to harvest, otherwise to water.
+TREE_LIFE = 24 * 3600
+TREE_PERIOD = 4 * 3600
+TREE_WHISTLES = 5
+
+
+def tree_state(save):
+    """The ranch's whistle tree fields (MonsterRanchModel.update)."""
     now = int(time.time())
-    return {
-        "monsters": mons,
-        "whistle_tree_count": 0,
-        "last_watered": now,
-        "whistle_tree_withers_on": now + 86400,
-        "last_harvested": now,
-        "next_harvestable": now + 3600,
-        "harvest_period": 3600,
-    }
+    t = save.get("tree", {})
+    withers = t.get("withers_on", 0)
+    harvested = t.get("last_harvested", 0)
+    ready = harvested + TREE_PERIOD
+    return {"whistle_tree_count": TREE_WHISTLES if withers > now and now >= ready else 0,
+            "last_watered": t.get("last_watered", 0), "whistle_tree_withers_on": withers,
+            "last_harvested": harvested, "next_harvestable": ready, "harvest_period": TREE_PERIOD}
+
+
+def water_tree(save):
+    now = int(time.time())
+    t = save.setdefault("tree", {})
+    t["last_watered"], t["withers_on"] = now, now + TREE_LIFE
+    t.setdefault("last_harvested", now)  # first whistles one period after the first watering
+    return tree_state(save)
+
+
+def harvest_tree(save):
+    """Returns the number of whistles picked (0 if the tree isn't laden)."""
+    n = tree_state(save)["whistle_tree_count"]
+    if n:
+        save.setdefault("tree", {})["last_harvested"] = int(time.time())
+        inv = save.setdefault("inventory", {})
+        inv["2"] = int(inv.get("2", 0)) + n
+    return n
 
 
 TRIAL_OF = {"204": 110, "206": 112}  # summon trials (Claus, Dexter) top up the full summon
