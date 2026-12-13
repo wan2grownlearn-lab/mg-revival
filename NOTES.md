@@ -257,3 +257,24 @@ the damage section in `server/battle.py` (POWER_SCALE, STAT_EXP, ...), so they'r
   (zodiac moves about 1 hit fewer). Striker vs Striker is about 2-3 hits; Tank vs Tank about 6.
   5 levels up = about 2.7 hits vs 6. Check: scratch scripts sim_damage.py / sim_battle.py (not kept).
 - The battle preview (estimates) uses the same function (`_damage_base`), so the numbers it shows match.
+
+## House buff rules (2026-12-13, replaces the old stat-only guesses)
+What each effect does comes from the game's own text (data/en/buffs.xml <status>); the numbers are ours.
+Code: the "buffs and debuffs" section of `server/battle.py`. L = effect level 1-6. Effects last 3 rounds;
+recasting refreshes, and a new level replaces the old one. Debuff moves hit 80% (plus accuracy/dodge effects).
+- Stats: Strength/Weakness (physical attack), Zodiac Strength/Weakness, Armor/Vulnerability (physical defense),
+  Zodiac Armor/Vulnerability: +/-(10+5L)% = 15-40%.
+- Fast Feet/Clumsy (dodge), Deadeye/Blind (accuracy), Precision/Deaden (crit chance): +/-(4+2L)% = 6-16 points.
+- Swiftness: +(5+5L)% to run away. Slow on the wild Moga: same bonus for you ("can't chase").
+- Poison: loses (3+1.5L)% max HP at the end of each turn. Regenerate: heals the same.
+- Disease / Regrowth: (30+5L)% chance each turn to lose / heal (6+2L)% max HP.
+- Confuse: (10+4L)% chance to lose the turn. Time Warp: same chance of an extra turn (the foe's next turn is skipped;
+  for the wild Moga, your next attack is lost).
+- Vampire Embrace: heals (10+5L)% of damage dealt. Life Tap: (30+5L)% chance to steal (6+2L)% of the foe's max HP.
+- Shield of Thorns / Healing Shield: (30+5L)% chance, when hit, to hit back / heal (20+5L)% of the damage taken.
+- Poison Trap: (30+5L)% chance, when hit, to poison the attacker (Poison of the same level).
+- Stoneskin: heals (5+3L)% max HP when cast (the client can't show HP above max). Cripple: HP limit lowered by the same.
+- Sent to the client as `mod_result` entries (BuffResultVO: on_action 1 hit / 2 attack / 4 turn / 5 round end,
+  result_type 1 damage / 2 heal / 4 apply buff / 5 turn, applies_to = whose HP or turn, recipient 1 = own effect),
+  so the game shows the real animations (damage/heal numbers, "lose turn", "gain turn").
+- Checked by simulation only (every effect fires, 500 random battles, no errors). Not yet watched in the game window.

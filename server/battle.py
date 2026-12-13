@@ -190,28 +190,45 @@ def _damage_base(att_type, att_level, def_type, def_level, slot, att_mods, def_m
     return base, elem, min(MAX_HIT, max(MIN_HIT, acc))
 
 
-# Buff/debuff effects. Names and ids come from the client's buffs.xml; the numbers are GUESSES.
-# Each effect changes stats of the Moga that carries it, per level of the move:
-#   patk/pdef/zatk/zdef: attack/defense multipliers, acc: own hit chance, dodge: chance to be missed.
-# HP-over-time effects (Poison, Regenerate, ...) are approximated as stat changes, because the
-# client animates HP only from attack results.
-EFFECTS = {
-    "Clumsy": {"dodge": -0.10}, "Blind": {"acc": -0.15}, "Confuse": {"acc": -0.20},
-    "Weakness": {"patk": -0.20}, "Zodiac Weakness": {"zatk": -0.20},
-    "Vulnerability": {"pdef": -0.20}, "Zodiac Vulnerability": {"zdef": -0.20},
-    "Slow": {"dodge": -0.08, "acc": -0.05}, "Cripple": {"patk": -0.10, "dodge": -0.05},
-    "Deaden": {"zatk": -0.15, "zdef": -0.10}, "Poison": {"pdef": -0.10, "zdef": -0.10},
-    "Disease": {"patk": -0.10, "zatk": -0.10},
-    "Armor": {"pdef": 0.25}, "Stoneskin": {"pdef": 0.25}, "Zodiac Armor": {"zdef": 0.25},
-    "Strength": {"patk": 0.25}, "Zodiac Strength": {"zatk": 0.25},
-    "Happy Feet": {"dodge": 0.10}, "Fast Feet": {"dodge": 0.10}, "Swiftness": {"dodge": 0.08, "acc": 0.05},
-    "Deadeye": {"acc": 0.10, "patk": 0.05}, "Precision": {"acc": 0.15},
-    "Regenerate": {"pdef": 0.10, "zdef": 0.10}, "Regrowth": {"pdef": 0.10, "zdef": 0.10},
-    "Healing Shield": {"pdef": 0.15, "zdef": 0.15}, "Shield of Thorns": {"pdef": 0.20},
-    "Vampire Embrace": {"patk": 0.10, "zatk": 0.10}, "Life Tap": {"zatk": 0.15},
-    "Poison Trap": {"zdef": 0.20}, "Time Warp": {"dodge": 0.05, "acc": 0.05},
+# ---------------------------------------------------------------- buffs and debuffs
+# HOUSE RULES (2026-12-13). What each effect does comes from the game's own text (data/en/buffs.xml,
+# <status>); the numbers are ours. See NOTES.md "House buff rules". L = the effect's level (1-6).
+BUFF_ROUNDS = 3
+
+
+def _pct(base, step):
+    return lambda L: (base + step * L) / 100.0
+
+
+BIG, SMALL, CHANCE = _pct(10, 5), _pct(4, 2), _pct(30, 5)  # 15-40%, 6-16%, 35-60%
+# Stat effects: name -> (stat, +1 raises / -1 lowers, size by level)
+STAT_RULES = {
+    "Strength": ("patk", 1, BIG), "Weakness": ("patk", -1, BIG),
+    "Zodiac Strength": ("zatk", 1, BIG), "Zodiac Weakness": ("zatk", -1, BIG),
+    "Armor": ("pdef", 1, BIG), "Vulnerability": ("pdef", -1, BIG),
+    "Zodiac Armor": ("zdef", 1, BIG), "Zodiac Vulnerability": ("zdef", -1, BIG),
+    "Fast Feet": ("dodge", 1, SMALL), "Clumsy": ("dodge", -1, SMALL),
+    "Deadeye": ("acc", 1, SMALL), "Blind": ("acc", -1, SMALL),
+    "Precision": ("crit", 1, SMALL), "Deaden": ("crit", -1, SMALL),
+    "Swiftness": ("run", 1, _pct(5, 5)), "Slow": ("chased", 1, _pct(5, 5)),  # Slow: your foe escapes more easily
 }
-BUFF_ROUNDS = 3  # GUESS
+# Everything else is handled by name in the turn code below:
+#   Poison      loses POISON(L) of max HP at the end of each of its turns
+#   Disease     CHANCE(L) to lose SICK(L) of max HP at the end of each turn
+#   Regenerate  heals POISON(L) of max HP at the end of each turn
+#   Regrowth    CHANCE(L) to heal SICK(L) of max HP at the end of each turn
+#   Confuse     TURN(L) chance to lose its turn
+#   Time Warp   TURN(L) chance of an extra turn (the foe's next turn is skipped)
+#   Vampire Embrace  heals BIG(L) of the damage it deals
+#   Life Tap    CHANCE(L) to steal SICK(L) of the foe's max HP when it attacks
+#   Shield of Thorns CHANCE(L) to hit back for BIG(L)+10% of the damage it takes
+#   Healing Shield   CHANCE(L) to heal BIG(L)+10% of the damage it takes
+#   Poison Trap CHANCE(L) to poison the attacker (Poison of the same level) when hit
+#   Stoneskin   heals and raises HP by HP_UP(L) of max HP when cast (the client can't show HP above max)
+#   Cripple     HP limit lowered by HP_UP(L) of max HP while it lasts (HP above it is lost)
+POISON, SICK, TURN, HP_UP = _pct(3, 1.5), _pct(6, 2), _pct(10, 4), _pct(5, 3)
+POISON_BUFF_ID, POISON_ICON = 38, 15  # buffs.xml: Poison 1 = id 38, +2 per level
+RUN_BASE = 0.80
 
 
 def _buff_info(slot):
@@ -219,27 +236,49 @@ def _buff_info(slot):
     return next((b for b in attacks.BUFFS if str(b["id"]) == slot["id"]), None)
 
 
-def _mod_entry(info, rounds):
-    """Buff description in the client's BuffVO shape. result_type 3 (property modifier) needs a
-    mod_function_bundle {f, i: stat, v: value, m: mode}; the client crashes without one."""
-    eff = EFFECTS.get(attacks_name(info), {})
-    stat, val = next(iter(eff.items()), ("pdef", 0))
-    return {"mod_type": 1 if info["kind"] == "buff" else 2, "id": info["buff_id"],
-            "name": f'{attacks_name(info)} {info["level"]}', "duration": rounds, "chance": 100,
-            "on_action": 3, "result_type": 3, "icon_id": info["icon"], "zodiac_id": 0,
-            "mod_function_bundle": {"f": 1, "i": stat, "v": round(val * info["level"], 3), "m": 2}}
-
-
 def attacks_name(info):
     import attacks
     return attacks.ATTACK_TO_BUFF_NAME.get(info["name"], info["name"])
 
 
+def _fam(m):
+    name, _, lvl = m["name"].rpartition(" ")
+    return name, int(lvl or 1)
+
+
+def _mod_entry(name, level, buff_id, icon, kind, rounds, max_hp=0):
+    """Buff description in the client's BuffVO shape. result_type 3 (property modifier) needs a
+    mod_function_bundle {f, i: stat, v: value, m: mode}; the client crashes without one.
+    i "hp" with m 1 makes the client move the HP bar by v when the effect lands (Stoneskin, Cripple)."""
+    if name in ("Stoneskin", "Cripple"):
+        fn = {"f": 1, "i": "hp", "v": round(HP_UP(level) * max_hp) * (1 if name == "Stoneskin" else -1), "m": 1}
+    else:
+        stat, sign, size = STAT_RULES.get(name, ("pdef", 0, BIG))
+        fn = {"f": 1, "i": stat, "v": round(sign * size(level), 3), "m": 2}
+    return {"mod_type": 1 if kind == "buff" else 2, "id": buff_id, "name": f"{name} {level}",
+            "duration": rounds, "chance": 100, "on_action": 3, "result_type": 3, "icon_id": icon,
+            "zodiac_id": 0, "mod_function_bundle": fn}
+
+
 def _stat(mods, key):
     total = 0.0
     for m in mods.values():
-        total += EFFECTS.get(m["name"].rsplit(" ", 1)[0], {}).get(key, 0) * int(m["name"].rsplit(" ", 1)[1])
+        name, L = _fam(m)
+        rule = STAT_RULES.get(name)
+        if rule and rule[0] == key:
+            total += rule[1] * rule[2](L)
     return total
+
+
+def _has(mods, family):
+    return next(((k, m) for k, m in mods.items() if _fam(m)[0] == family), (None, None))
+
+
+def _hp_cap(m, mods):
+    """Max HP, lowered by Cripple."""
+    full = moga.props(m["type"], m["level"])["hp"]
+    _, c = _has(mods, "Cripple")
+    return full - round(HP_UP(_fam(c)[1]) * full) if c else full
 
 
 def _battle_status(mods):
@@ -258,36 +297,134 @@ def _hit(att_type, att_level, def_type, def_level, slot, att_mods, def_mods):
     if random.random() > acc:
         return 0, 0, 1
     dmg *= random.uniform(RANDOM_MIN, 1.0)
-    crit = 1 if random.random() < CRIT_CHANCE else 0
+    crit = 1 if random.random() < max(0.0, CRIT_CHANCE + _stat(att_mods, "crit")) else 0
     if crit:
         dmg *= CRIT_MULT
     return max(1, int(round(dmg))), crit, 0
 
 
-def _act(attacker, defender, slot, mods_self, mods_other, side_self, side_other):
-    """One move by `attacker`. Applies damage or a buff. Returns the result dict (no hp fields)."""
+class _Side:
+    """One fighter during a round: the Moga dict, its effects, and 1 (player) or 2 (wild)."""
+    def __init__(self, m, mods, side):
+        self.m, self.mods, self.side = m, mods, side
+
+
+def _result(mod, on_action, result_type, affected, owner, value=0, mod_applied=None):
+    """A mod_result entry: an existing effect doing something this round (client BuffResultVO).
+    applies_to = whose HP/turn it touches (1 player, 2 wild); recipient 1 = that Moga owns the effect."""
+    e = {k: v for k, v in mod.items() if k != "left"}
+    e.update(on_action=on_action, result_type=result_type, applies_to=affected.side,
+             recipient=1 if owner is affected else 2, value=int(value))
+    if mod_applied:
+        e["mod_applied"] = mod_applied
+    if result_type == 1 and affected.m["hp"] <= 0:
+        e["mod_kill"] = 1
+    return e
+
+
+def _change_hp(who, delta):
+    before = who.m["hp"]
+    if delta > 0:
+        who.m["hp"] = min(max(before, _hp_cap(who.m, who.mods)), before + delta)
+    else:
+        who.m["hp"] = max(0, before + delta)
+    return abs(who.m["hp"] - before)
+
+
+def _act(me, foe, slot, log):
+    """One move by `me` against `foe`. Applies damage or an effect and the effects that react to it
+    (Vampire Embrace, Life Tap, Shield of Thorns, Healing Shield, Poison Trap). Returns the result dict."""
     out = {"attack": slot["id"], "damage": 0, "critical": 0, "attack_miss": 0}
     if int(slot["props"].get("equip_type", 1)) == 1:
-        dmg, crit, miss = _hit(attacker["type"], attacker["level"], defender["type"], defender["level"],
-                               slot, mods_self, mods_other)
-        defender["hp"] = max(0, defender["hp"] - dmg)
+        dmg, crit, miss = _hit(me.m["type"], me.m["level"], foe.m["type"], foe.m["level"], slot, me.mods, foe.mods)
+        dmg = min(dmg, foe.m["hp"])
+        foe.m["hp"] -= dmg
         out.update(damage=dmg, critical=crit, attack_miss=miss)
+        if dmg <= 0:
+            return out
+        k, v = _has(me.mods, "Vampire Embrace")
+        if v and me.m["hp"] > 0:
+            healed = _change_hp(me, round(dmg * BIG(_fam(v)[1])))
+            log.append(_result(v, 2, 2, me, me, healed))
+        k, v = _has(me.mods, "Life Tap")
+        if v and foe.m["hp"] > 0 and random.random() < CHANCE(_fam(v)[1]):
+            steal = round(SICK(_fam(v)[1]) * moga.props(foe.m["type"], foe.m["level"])["hp"])
+            taken = _change_hp(foe, -steal)
+            log.append(_result(v, 2, 1, foe, me, taken))
+            log.append(_result(v, 2, 2, me, me, _change_hp(me, taken)))
+        k, v = _has(foe.mods, "Shield of Thorns")
+        if v and random.random() < CHANCE(_fam(v)[1]):
+            log.append(_result(v, 1, 1, me, foe, _change_hp(me, -round(dmg * (BIG(_fam(v)[1]) + 0.1)))))
+        k, v = _has(foe.mods, "Healing Shield")
+        if v and foe.m["hp"] > 0 and random.random() < CHANCE(_fam(v)[1]):
+            log.append(_result(v, 1, 2, foe, foe, _change_hp(foe, round(dmg * (BIG(_fam(v)[1]) + 0.1)))))
+        k, v = _has(foe.mods, "Poison Trap")
+        if v and me.m["hp"] > 0 and random.random() < CHANCE(_fam(v)[1]):
+            L = _fam(v)[1]
+            pid = POISON_BUFF_ID + 2 * (L - 1)
+            poison = _mod_entry("Poison", L, pid, POISON_ICON, "debuff", BUFF_ROUNDS)
+            if str(pid) in me.mods:
+                poison["already_on"] = 1
+            me.mods[str(pid)] = dict(poison, left=BUFF_ROUNDS)
+            log.append(_result(v, 1, 4, me, foe, 0, mod_applied=poison))
         return out
     info = _buff_info(slot)
     if not info or not info["buff_id"]:
         return out
     if info["kind"] == "debuff" and random.random() > float(slot["props"].get("accuracy", 0.8)) \
-            + _stat(mods_self, "acc") - _stat(mods_other, "dodge"):
+            + _stat(me.mods, "acc") - _stat(foe.mods, "dodge"):
         out["attack_miss"] = 1
         return out
-    entry = _mod_entry(info, BUFF_ROUNDS)
-    target_mods, target_side = (mods_self, side_self) if info["kind"] == "buff" else (mods_other, side_other)
+    target = me if info["kind"] == "buff" else foe
+    name = attacks_name(info)
+    full = moga.props(target.m["type"], target.m["level"])["hp"]
+    entry = _mod_entry(name, info["level"], info["buff_id"], info["icon"], info["kind"], BUFF_ROUNDS, full)
     key = str(info["buff_id"])
-    if key in target_mods:
+    if key in target.mods:
         entry["already_on"] = 1
-    target_mods[key] = dict(entry, left=BUFF_ROUNDS)
-    out["mod_applied"] = {str(target_side): entry}
+    # One effect per family: a new level replaces the old one.
+    old, _ = _has(target.mods, name)
+    if old and old != key:
+        del target.mods[old]
+    target.mods[key] = dict(entry, left=BUFF_ROUNDS)
+    if not entry.get("already_on"):
+        if name == "Stoneskin":
+            _change_hp(target, entry["mod_function_bundle"]["v"])
+        elif name == "Cripple":
+            target.m["hp"] = min(target.m["hp"], _hp_cap(target.m, target.mods))
+    out["mod_applied"] = {str(target.side): entry}
     return out
+
+
+def _round_end(me, log):
+    """Effects that tick at the end of `me`'s turn: Poison, Disease, Regenerate, Regrowth."""
+    full = moga.props(me.m["type"], me.m["level"])["hp"]
+    for fam, sign, size, chance in (("Poison", -1, POISON, None), ("Disease", -1, SICK, CHANCE),
+                                    ("Regenerate", 1, POISON, None), ("Regrowth", 1, SICK, CHANCE)):
+        k, v = _has(me.mods, fam)
+        if not v or me.m["hp"] <= 0:
+            continue
+        L = _fam(v)[1]
+        if chance and random.random() >= chance(L):
+            continue
+        amount = _change_hp(me, sign * max(1, round(size(L) * full)))
+        log.append(_result(v, 5, 1 if sign < 0 else 2, me, me, amount))
+
+
+def _loses_turn(me, log):
+    k, v = _has(me.mods, "Confuse")
+    if v and random.random() < TURN(_fam(v)[1]):
+        log.append(_result(v, 4, 5, me, me))
+        return True
+    return False
+
+
+def _gains_turn(me, log):
+    k, v = _has(me.mods, "Time Warp")
+    if v and random.random() < TURN(_fam(v)[1]):
+        log.append(_result(v, 4, 5, me, me))
+        return True
+    return False
 
 
 def _tick(mods):
@@ -352,7 +489,8 @@ def _award_xp(save, uid, amount):
 def _estimate(att_type, att_level, def_type, def_level, slot, att_mods, def_mods):
     base, elem, acc = _damage_base(att_type, att_level, def_type, def_level, slot, att_mods, def_mods)
     return {"chance": int(acc * 100), "min_damage": max(1, int(base * RANDOM_MIN)),
-            "max_damage": max(1, int(round(base))), "crit_chance": int(CRIT_CHANCE * 100),
+            "max_damage": max(1, int(round(base))),
+            "crit_chance": int(max(0.0, CRIT_CHANCE + _stat(att_mods, "crit")) * 100),
             "zodiac_mod": 0.5 if elem > 1 else -0.5 if elem < 1 else 0}
 
 
@@ -512,8 +650,32 @@ def handle(save, args):
     result = {"success": 1}
     um = {"round_start_hp": me["hp"], "round_start_opponent_hp": w["hp"]}
 
-    if cmd == 4:  # run away
-        ok = random.random() < 0.8  # GUESS
+    U, W = _Side(me, mods_u, 1), _Side(w, mods_w, 2)
+    ulog, wlog = [], []  # effects that act this round (client mod_result), player side and wild side
+    acted = False
+    wild_extra = b.pop("wild_extra", None)  # the wild Moga's Time Warp took this turn from you
+
+    def win():
+        um.update(won_round=1, won_battle=1)
+        result["user_monster"] = um
+        result["rewards"] = _share_xp(save, w, uid)
+        save.setdefault("defeated_log", []).append(w["type"])
+        quests.on_battle_won(save, b["loc"], w["type"])
+        return _finish(save, b, result, True)
+
+    def fainted(nm):
+        nm["won_round"] = 1
+        result["npc_monster"] = nm
+        b["mods"]["user"] = {}
+        b.pop("wild_extra", None)
+        alive = [u for u in save["team"] if save["monsters"][str(u)].get("hp", 1) > 0]
+        if not alive:
+            nm["won_battle"] = 1
+            return _finish(save, b, result, False)
+        return _response(save, b, result)
+
+    if cmd == 4:  # run away (Swiftness on you or Slow on the wild Moga make it easier)
+        ok = random.random() < min(0.99, RUN_BASE + _stat(mods_u, "run") + _stat(mods_w, "chased"))
         um["ran_away"] = 1 if ok else 0
         result["user_monster"] = um
         if ok:
@@ -531,35 +693,51 @@ def handle(save, args):
             return _capture(save, b, um, result)
         um["caught"] = 0
     elif cmd == 2:  # attack or buff move
-        slots = _slots(me["type"], me["level"], me.get("used"))
-        slot = next((s for s in slots.values() if s["id"] == str(data.get("equip_id"))), slots["1"])
-        if slot["quantity"] <= 0:
-            slot = slots["1"]
-        _use(me, slot)
-        um.update(_act(me, w, slot, mods_u, mods_w, 1, 2))
-        if w["hp"] == 0:
-            um.update(won_round=1, won_battle=1)
-            result["user_monster"] = um
-            result["rewards"] = _share_xp(save, w, uid)
-            save.setdefault("defeated_log", []).append(w["type"])
-            quests.on_battle_won(save, b["loc"], w["type"])
-            return _finish(save, b, result, True)
+        if wild_extra:
+            ulog.append(dict(_result(wild_extra, 4, 5, U, W), mod_type=2))  # shown as "lost a turn"
+        elif not _loses_turn(U, ulog):  # Confuse
+            slots = _slots(me["type"], me["level"], me.get("used"))
+            slot = next((s for s in slots.values() if s["id"] == str(data.get("equip_id"))), slots["1"])
+            if slot["quantity"] <= 0:
+                slot = slots["1"]
+            _use(me, slot)
+            um.update(_act(U, W, slot, ulog))
+            acted = True
     elif cmd == 6:  # voluntary switch: the enemy then attacks the new Moga
         um["tap_in"] = {"id": uid}
     # whistles (8): not simulated yet; they just use up the turn
 
-    # Wild Moga's turn.
+    if me["hp"] > 0 and w["hp"] > 0:
+        _round_end(U, ulog)
+    wild_turn = not (acted and me["hp"] > 0 and w["hp"] > 0 and _gains_turn(U, ulog))  # Time Warp
+    if ulog:
+        um["mod_result"] = ulog
     result["user_monster"] = um
-    slot = _wild_move(w, mods_w, mods_u)
-    _use(w, slot)
+    if w["hp"] == 0:
+        return win()
     nm = {"round_start_hp": um["round_start_opponent_hp"], "round_start_opponent_hp": um["round_start_hp"]}
-    nm.update(_act(w, me, slot, mods_w, mods_u, 2, 1))
+    if me["hp"] == 0:  # knocked out by its own effects or the wild Moga's Shield of Thorns
+        return fainted(nm)
+    if not wild_turn:
+        return _response(save, b, result)
+
+    # Wild Moga's turn.
+    wild_acted = False
+    if not _loses_turn(W, wlog):
+        slot = _wild_move(w, mods_w, mods_u)
+        _use(w, slot)
+        nm.update(_act(W, U, slot, wlog))
+        wild_acted = True
+    if me["hp"] > 0 and w["hp"] > 0:
+        _round_end(W, wlog)
+        if wild_acted and _gains_turn(W, wlog):
+            _, tw = _has(mods_w, "Time Warp")
+            b["wild_extra"] = {k: v for k, v in tw.items() if k != "left"}
+    if wlog:
+        nm["mod_result"] = wlog
     result["npc_monster"] = nm
+    if w["hp"] == 0:  # beaten by its own Poison or your Shield of Thorns
+        return win()
     if me["hp"] == 0:
-        nm["won_round"] = 1
-        b["mods"]["user"] = {}
-        alive = [u for u in save["team"] if save["monsters"][str(u)].get("hp", 1) > 0]
-        if not alive:
-            nm["won_battle"] = 1
-            return _finish(save, b, result, False)
+        return fainted(nm)
     return _response(save, b, result)
